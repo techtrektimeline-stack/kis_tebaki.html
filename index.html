@@ -1,19 +1,19 @@
-&lt;!DOCTYPE html&gt;
-&lt;html lang=&quot;am&quot; dir=&quot;ltr&quot;&gt;
-&lt;head&gt;
-  &lt;meta charset=&quot;UTF-8&quot; /&gt;
-  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
-  &lt;title&gt;ኪስ ጠባቂ — Kis Tebaki&lt;/title&gt;
-  &lt;meta name=&quot;theme-color&quot; content=&quot;#0b1a2f&quot; /&gt;
-  &lt;meta name=&quot;mobile-web-app-capable&quot; content=&quot;yes&quot; /&gt;
-  &lt;meta name=&quot;apple-mobile-web-app-capable&quot; content=&quot;yes&quot; /&gt;
-  &lt;meta name=&quot;apple-mobile-web-app-status-bar-style&quot; content=&quot;black-translucent&quot; /&gt;
-  &lt;meta name=&quot;apple-mobile-web-app-title&quot; content=&quot;Kis Tebaki&quot; /&gt;
-  &lt;link rel=&quot;manifest&quot; href=&quot;./manifest.json&quot; /&gt;
-  &lt;link rel=&quot;icon&quot; type=&quot;image/png&quot; href=&quot;./icon-192.png&quot; /&gt;
-  &lt;link rel=&quot;apple-touch-icon&quot; href=&quot;./icon-192.png&quot; /&gt;
-  &lt;script src=&quot;\[suspicious link removed\]&quot;&gt;&lt;/script&gt;
-  &lt;style&gt;
+<!DOCTYPE html>
+<html lang="am" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ኪስ ጠባቂ — Kis Tebaki</title>
+  <meta name="theme-color" content="#0b1a2f" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Kis Tebaki" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
     :root {
       --bg: #f4f7fb;
       --surface: #ffffff;
@@ -111,10 +111,10 @@
       from { opacity: 0; transform: translateY(16px); }
       to { opacity: 1; transform: translateY(0); }
     }
-  &lt;/style&gt;
-&lt;/head&gt;
-&lt;body class=&quot;min-h-screen&quot;&gt;
-  &lt;div class=&quot;flex min-h-screen&quot;&gt;
+  </style>
+</head>
+<body class="min-h-screen">
+  <div class="flex min-h-screen">
 
     <!-- Clean Desktop Sidebar -->
     <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 border-e border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur-md p-5 sticky top-0 h-screen justify-between">
@@ -203,20 +203,20 @@
         <main id="view-goals" class="space-y-4 hidden fade-in"></main>
       </div>
     </div>
-  &lt;/div&gt;
+  </div>
 
-  &lt;!-- Clean 4-Item Mobile Bottom Nav + FAB --&gt;
-  &lt;nav id=&quot;mobile-bottom-nav&quot; class=&quot;lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[var(--surface)]/95 backdrop-blur-md border-t border-[var(--border)] flex items-center justify-around px-2 py-2&quot;&gt;&lt;/nav&gt;
+  <!-- Clean 4-Item Mobile Bottom Nav + FAB -->
+  <nav id="mobile-bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[var(--surface)]/95 backdrop-blur-md border-t border-[var(--border)] flex items-center justify-around px-2 py-2"></nav>
 
-  &lt;!-- Add Transaction Modal --&gt;
-  &lt;div id=&quot;add-modal&quot; class=&quot;fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4&quot;&gt;
-    &lt;div class=&quot;modal-sheet w-full sm:max-w-md bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4 max-h-[92vh] overflow-y-auto&quot;&gt;
-      &lt;div class=&quot;flex items-center justify-between&quot;&gt;
-        &lt;h2 id=&quot;modal-title&quot; class=&quot;text-base font-extrabold&quot;&gt;አዲስ ምዝገባ&lt;/h2&gt;
-        &lt;button id=&quot;close-add-modal&quot; type=&quot;button&quot; aria-label=&quot;Close&quot; class=&quot;p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer&quot;&gt;
-          &lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M18 6 6 18M6 6l12 12&quot;/&gt;&lt;/svg&gt;
-        &lt;/button&gt;
-      &lt;/div&gt;
+  <!-- Add Transaction Modal -->
+  <div id="add-modal" class="fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4">
+    <div class="modal-sheet w-full sm:max-w-md bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h2 id="modal-title" class="text-base font-extrabold">አዲስ ምዝገባ</h2>
+        <button id="close-add-modal" type="button" aria-label="Close" class="p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
 
       <div class="grid grid-cols-2 gap-1 p-1 rounded-2xl bg-[var(--surface-2)]">
         <button type="button" id="type-expense" class="py-2 rounded-xl text-sm font-bold transition cursor-pointer"></button>
@@ -257,260 +257,260 @@
         <button type="submit" id="save-tx-btn" class="btn-primary w-full font-extrabold text-sm py-3.5 rounded-2xl active:scale-[0.99] transition cursor-pointer"></button>
       </form>
     </div>
-  &lt;/div&gt;
+  </div>
 
-  &lt;!-- Custom Category Modal --&gt;
-  &lt;div id=&quot;cat-modal&quot; class=&quot;fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4&quot;&gt;
-    &lt;div class=&quot;modal-sheet w-full sm:max-w-sm bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4&quot;&gt;
-      &lt;div class=&quot;flex items-center justify-between&quot;&gt;
-        &lt;h2 id=&quot;cat-modal-title&quot; class=&quot;text-base font-extrabold&quot;&gt;አዲስ ምድብ ጨምር&lt;/h2&gt;
-        &lt;button id=&quot;close-cat-modal&quot; type=&quot;button&quot; class=&quot;p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer&quot;&gt;✕&lt;/button&gt;
-      &lt;/div&gt;
-      &lt;form id=&quot;custom-cat-form&quot; class=&quot;space-y-3&quot;&gt;
-        &lt;input id=&quot;cc-name&quot; type=&quot;text&quot; required maxlength=&quot;28&quot; placeholder=&quot;ለምሳሌ፡ ዕቃ ግዥ፣ ትምህርት፣ መላኪያ...&quot; class=&quot;w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 outline-none focus:border-[var(--brand)]&quot; /&gt;
-        &lt;select id=&quot;cc-type&quot; class=&quot;w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3 py-2.5 outline-none&quot;&gt;
-          &lt;option value=&quot;expense&quot;&gt;ወጪ (Expense)&lt;/option&gt;
-          &lt;option value=&quot;income&quot;&gt;ገቢ (Income)&lt;/option&gt;
-        &lt;/select&gt;
-        &lt;button type=&quot;submit&quot; class=&quot;btn-primary w-full font-extrabold text-sm py-2.5 rounded-xl cursor-pointer&quot;&gt;+ ምድቡን አስቀምጥ&lt;/button&gt;
-      &lt;/form&gt;
-      &lt;div id=&quot;custom-cat-list&quot; class=&quot;space-y-1.5 max-h-44 overflow-y-auto pt-2 border-t border-[var(--border)]&quot;&gt;&lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+  <!-- Custom Category Modal -->
+  <div id="cat-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4">
+    <div class="modal-sheet w-full sm:max-w-sm bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 id="cat-modal-title" class="text-base font-extrabold">አዲስ ምድብ ጨምር</h2>
+        <button id="close-cat-modal" type="button" class="p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer">✕</button>
+      </div>
+      <form id="custom-cat-form" class="space-y-3">
+        <input id="cc-name" type="text" required maxlength="28" placeholder="ለምሳሌ፡ ዕቃ ግዥ፣ ትምህርት፣ መላኪያ..." class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 outline-none focus:border-[var(--brand)]" />
+        <select id="cc-type" class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3 py-2.5 outline-none">
+          <option value="expense">ወጪ (Expense)</option>
+          <option value="income">ገቢ (Income)</option>
+        </select>
+        <button type="submit" class="btn-primary w-full font-extrabold text-sm py-2.5 rounded-xl cursor-pointer">+ ምድቡን አስቀምጥ</button>
+      </form>
+      <div id="custom-cat-list" class="space-y-1.5 max-h-44 overflow-y-auto pt-2 border-t border-[var(--border)]"></div>
+    </div>
+  </div>
 
-  &lt;!-- Accounts / Detected Banks &amp; Crypto Modal --&gt;
-  &lt;div id=&quot;accounts-modal&quot; class=&quot;fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4&quot;&gt;
-    &lt;div class=&quot;modal-sheet w-full sm:max-w-md bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4 max-h-[90vh] overflow-y-auto&quot;&gt;
-      &lt;div class=&quot;flex items-center justify-between&quot;&gt;
-        &lt;h2 id=&quot;accounts-modal-title&quot; class=&quot;text-base font-extrabold&quot;&gt;አካውንቶች (ባንክ / ሞባይል / ክሪፕቶ)&lt;/h2&gt;
-        &lt;button id=&quot;close-accounts-modal&quot; type=&quot;button&quot; class=&quot;p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer&quot;&gt;✕&lt;/button&gt;
-      &lt;/div&gt;
-      &lt;p class=&quot;text-xs text-[var(--muted)]&quot;&gt;እዚህ የሚታዩት **አንተ የምትጠቀማቸው ብቻ** ናቸው። የትኛውንም ባንክ፣ ሞባይል ባንኪንግ ወይም ክሪፕቶ SMS ስታስገባ ራሱ በአውቶማቲክ ይጨምረዋል!&lt;/p&gt;
-      &lt;div id=&quot;accounts-modal-body&quot; class=&quot;space-y-3&quot;&gt;&lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+  <!-- Accounts / Detected Banks & Crypto Modal -->
+  <div id="accounts-modal" class="fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4">
+    <div class="modal-sheet w-full sm:max-w-md bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h2 id="accounts-modal-title" class="text-base font-extrabold">አካውንቶች (ባንክ / ሞባይል / ክሪፕቶ)</h2>
+        <button id="close-accounts-modal" type="button" class="p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer">✕</button>
+      </div>
+      <p class="text-xs text-[var(--muted)]">እዚህ የሚታዩት **አንተ የምትጠቀማቸው ብቻ** ናቸው። የትኛውንም ባንክ፣ ሞባይል ባንኪንግ ወይም ክሪፕቶ SMS ስታስገባ ራሱ በአውቶማቲክ ይጨምረዋል!</p>
+      <div id="accounts-modal-body" class="space-y-3"></div>
+    </div>
+  </div>
 
-  &lt;!-- Settings Modal --&gt;
-  &lt;div id=&quot;settings-modal&quot; class=&quot;fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4&quot;&gt;
-    &lt;div class=&quot;modal-sheet w-full sm:max-w-sm bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-3 max-h-[90vh] overflow-y-auto&quot;&gt;
-      &lt;div class=&quot;flex items-center justify-between&quot;&gt;
-        &lt;h2 id=&quot;settings-title&quot; class=&quot;text-base font-extrabold&quot;&gt;ቅንብሮች&lt;/h2&gt;
-        &lt;button id=&quot;close-settings-modal&quot; type=&quot;button&quot; class=&quot;p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer&quot;&gt;✕&lt;/button&gt;
-      &lt;/div&gt;
-      &lt;div id=&quot;settings-body&quot; class=&quot;space-y-2.5&quot;&gt;&lt;/div&gt;
-      &lt;input id=&quot;import-json-input&quot; type=&quot;file&quot; accept=&quot;application/json,.json&quot; class=&quot;hidden&quot; /&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+  <!-- Settings Modal -->
+  <div id="settings-modal" class="fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4">
+    <div class="modal-sheet w-full sm:max-w-sm bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-3 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h2 id="settings-title" class="text-base font-extrabold">ቅንብሮች</h2>
+        <button id="close-settings-modal" type="button" class="p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer">✕</button>
+      </div>
+      <div id="settings-body" class="space-y-2.5"></div>
+      <input id="import-json-input" type="file" accept="application/json,.json" class="hidden" />
+    </div>
+  </div>
 
-  &lt;!-- Pro Preview Modal --&gt;
-  &lt;div id=&quot;pro-modal&quot; class=&quot;fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4&quot;&gt;
-    &lt;div class=&quot;modal-sheet w-full sm:max-w-md bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4 max-h-[92vh] overflow-y-auto&quot;&gt;
-      &lt;div class=&quot;flex items-center justify-between&quot;&gt;
-        &lt;h2 id=&quot;pro-modal-title&quot; class=&quot;text-base font-extrabold&quot;&gt;Kis Tebaki Pro&lt;/h2&gt;
-        &lt;button id=&quot;close-pro-modal&quot; type=&quot;button&quot; class=&quot;p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer&quot;&gt;✕&lt;/button&gt;
-      &lt;/div&gt;
-      &lt;div id=&quot;pro-modal-body&quot; class=&quot;space-y-3&quot;&gt;&lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+  <!-- Pro Preview Modal -->
+  <div id="pro-modal" class="fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4">
+    <div class="modal-sheet w-full sm:max-w-md bento-card rounded-t-3xl sm:rounded-3xl p-5 space-y-4 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <h2 id="pro-modal-title" class="text-base font-extrabold">Kis Tebaki Pro</h2>
+        <button id="close-pro-modal" type="button" class="p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer">✕</button>
+      </div>
+      <div id="pro-modal-body" class="space-y-3"></div>
+    </div>
+  </div>
 
-  &lt;!-- Toast --&gt;
-  &lt;div id=&quot;toast&quot; class=&quot;fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 bento-card text-[var(--fg)] text-sm font-semibold px-4 py-2.5 rounded-2xl whitespace-nowrap&quot;&gt;
-    &lt;span id=&quot;toast-msg&quot;&gt;&lt;/span&gt;
-    &lt;button id=&quot;toast-undo&quot; type=&quot;button&quot; class=&quot;hidden text-xs font-extrabold text-[var(--brand)] underline cursor-pointer&quot;&gt;&lt;/button&gt;
-  &lt;/div&gt;
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 bento-card text-[var(--fg)] text-sm font-semibold px-4 py-2.5 rounded-2xl whitespace-nowrap">
+    <span id="toast-msg"></span>
+    <button id="toast-undo" type="button" class="hidden text-xs font-extrabold text-[var(--brand)] underline cursor-pointer"></button>
+  </div>
 
-  &lt;script&gt;
+  <script>
     (function () {
-      const STORAGE_KEY = &#39;kis_tebaki_v6&#39;;
-      const LOGO_DATA_URI = &quot;data:image/jpeg;base64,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&quot;;
+      const STORAGE_KEY = 'kis_tebaki_v6';
+      const LOGO_DATA_URI = "data:image/jpeg;base64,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";
 
       function brandLogoSVG(size = 38) {
-        return `&lt;img src=&quot;${LOGO_DATA_URI}&quot; alt=&quot;Kis Tebaki&quot; width=&quot;${size}&quot; height=&quot;${size}&quot; class=&quot;rounded-xl object-cover shadow-md ring-1 ring-black/10 dark:ring-white/15 shrink-0&quot; style=&quot;width:${size}px;height:${size}px;&quot; /&gt;`;
+        return `<img src="${LOGO_DATA_URI}" alt="Kis Tebaki" width="${size}" height="${size}" class="rounded-xl object-cover shadow-md ring-1 ring-black/10 dark:ring-white/15 shrink-0" style="width:${size}px;height:${size}px;" />`;
       }
 
       const NAV_ICONS = {
-        overview: &#39;&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;rect x=&quot;3&quot; y=&quot;3&quot; width=&quot;7&quot; height=&quot;7&quot; rx=&quot;2&quot;/&gt;&lt;rect x=&quot;14&quot; y=&quot;3&quot; width=&quot;7&quot; height=&quot;7&quot; rx=&quot;2&quot;/&gt;&lt;rect x=&quot;3&quot; y=&quot;14&quot; width=&quot;7&quot; height=&quot;7&quot; rx=&quot;2&quot;/&gt;&lt;rect x=&quot;14&quot; y=&quot;14&quot; width=&quot;7&quot; height=&quot;7&quot; rx=&quot;2&quot;/&gt;&lt;/svg&gt;&#39;,
-        history: &#39;&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;rect x=&quot;3&quot; y=&quot;4&quot; width=&quot;18&quot; height=&quot;18&quot; rx=&quot;3&quot;/&gt;&lt;path d=&quot;M16 2v4M8 2v4M3 10h18&quot;/&gt;&lt;/svg&gt;&#39;,
-        sms: &#39;&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z&quot;/&gt;&lt;/svg&gt;&#39;,
-        budgets: &#39;&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6&quot;/&gt;&lt;/svg&gt;&#39;,
-        goals: &#39;&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;9&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;5&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;1.5&quot;/&gt;&lt;/svg&gt;&#39;
+        overview: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>',
+        history: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+        sms: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+        budgets: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
+        goals: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>'
       };
 
       const ICONS = {
-        taxi: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M5 17h14v-5l-2-5H7l-2 5v5Z&quot;/&gt;&lt;circle cx=&quot;7.5&quot; cy=&quot;17&quot; r=&quot;1.5&quot;/&gt;&lt;circle cx=&quot;16.5&quot; cy=&quot;17&quot; r=&quot;1.5&quot;/&gt;&lt;/svg&gt;&#39;,
-        coffee: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M17 8h1a4 4 0 0 1 0 8h-1&quot;/&gt;&lt;path d=&quot;M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z&quot;/&gt;&lt;/svg&gt;&#39;,
-        food: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2&quot;/&gt;&lt;path d=&quot;M7 2v20&quot;/&gt;&lt;path d=&quot;M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7&quot;/&gt;&lt;/svg&gt;&#39;,
-        groceries: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;circle cx=&quot;9&quot; cy=&quot;21&quot; r=&quot;1&quot;/&gt;&lt;circle cx=&quot;20&quot; cy=&quot;21&quot; r=&quot;1&quot;/&gt;&lt;path d=&quot;M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6&quot;/&gt;&lt;/svg&gt;&#39;,
-        telecom: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;rect x=&quot;6&quot; y=&quot;2&quot; width=&quot;12&quot; height=&quot;20&quot; rx=&quot;2&quot;/&gt;&lt;path d=&quot;M12 18h.01&quot;/&gt;&lt;/svg&gt;&#39;,
-        rent: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M3 10.5 12 3l9 7.5&quot;/&gt;&lt;path d=&quot;M5 10v10h14V10&quot;/&gt;&lt;/svg&gt;&#39;,
-        utilities: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M13 2 3 14h9l-1 8 10-12h-9l1-8z&quot;/&gt;&lt;/svg&gt;&#39;,
-        shopping: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z&quot;/&gt;&lt;path d=&quot;M3 6h18&quot;/&gt;&lt;/svg&gt;&#39;,
-        equb: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2&quot;/&gt;&lt;circle cx=&quot;9&quot; cy=&quot;7&quot; r=&quot;4&quot;/&gt;&lt;path d=&quot;M22 21v-2a4 4 0 0 0-3-3.87&quot;/&gt;&lt;/svg&gt;&#39;,
-        health: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M12 5v14M5 12h14&quot;/&gt;&lt;rect x=&quot;3&quot; y=&quot;3&quot; width=&quot;18&quot; height=&quot;18&quot; rx=&quot;4&quot;/&gt;&lt;/svg&gt;&#39;,
-        family: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.5 1-1a5.5 5.5 0 0 0 0-7.9z&quot;/&gt;&lt;/svg&gt;&#39;,
-        education: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M22 10v6M2 10l10-5 10 5-10 5z&quot;/&gt;&lt;path d=&quot;M6 12v5c3 3 9 3 12 0v-5&quot;/&gt;&lt;/svg&gt;&#39;,
-        other: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;1.2&quot;/&gt;&lt;circle cx=&quot;19&quot; cy=&quot;12&quot; r=&quot;1.2&quot;/&gt;&lt;circle cx=&quot;5&quot; cy=&quot;12&quot; r=&quot;1.2&quot;/&gt;&lt;/svg&gt;&#39;,
-        salary: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;rect x=&quot;2&quot; y=&quot;6&quot; width=&quot;20&quot; height=&quot;12&quot; rx=&quot;2&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;2.5&quot;/&gt;&lt;/svg&gt;&#39;,
-        sales: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M3 3v18h18&quot;/&gt;&lt;path d=&quot;m7 14 4-4 4 4 5-6&quot;/&gt;&lt;/svg&gt;&#39;,
-        crypto: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;9&quot;/&gt;&lt;path d=&quot;M9 8h4a2 2 0 1 1 0 4H9m0 0h5a2 2 0 1 1 0 4H9m2-10v12&quot;/&gt;&lt;/svg&gt;&#39;,
-        side: &#39;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;m12 2 3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7Z&quot;/&gt;&lt;/svg&gt;&#39;
+        taxi: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14v-5l-2-5H7l-2 5v5Z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>',
+        coffee: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/></svg>',
+        food: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>',
+        groceries: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>',
+        telecom: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></svg>',
+        rent: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>',
+        utilities: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>',
+        shopping: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/></svg>',
+        equb: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>',
+        health: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg>',
+        family: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.5 1-1a5.5 5.5 0 0 0 0-7.9z"/></svg>',
+        education: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>',
+        other: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/><circle cx="5" cy="12" r="1.2"/></svg>',
+        salary: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>',
+        sales: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg>',
+        crypto: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 8h4a2 2 0 1 1 0 4H9m0 0h5a2 2 0 1 1 0 4H9m2-10v12"/></svg>',
+        side: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7Z"/></svg>'
       };
 
       const BASE_CATEGORIES = [
-        { id: &#39;taxi&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-1&#39;, quick: [25, 40, 60], names: { am: &#39;ታክሲ/ጉዞ&#39;, om: &#39;Taaksii&#39;, ti: &#39;ታክሲ/ጉዕዞ&#39;, so: &#39;Gaadiid&#39;, en: &#39;Transit&#39;, ar: &#39;مواصلات&#39; } },
-        { id: &#39;coffee&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-2&#39;, quick: [30, 60, 100], names: { am: &#39;ቡና/ሻይ&#39;, om: &#39;Buna/Shaayii&#39;, ti: &#39;ቡን/ሻሂ&#39;, so: &#39;Qaxwo&#39;, en: &#39;Coffee/Tea&#39;, ar: &#39;قهوة/شاي&#39; } },
-        { id: &#39;food&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-3&#39;, quick: [150, 250, 400], names: { am: &#39;ምግብ&#39;, om: &#39;Nyaata&#39;, ti: &#39;መግቢ&#39;, so: &#39;Cunto&#39;, en: &#39;Food&#39;, ar: &#39;طعام&#39; } },
-        { id: &#39;groceries&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-4&#39;, quick: [300, 700, 1500], names: { am: &#39;አስቤዛ&#39;, om: &#39;Shaqaxa&#39;, ti: &#39;ኣስቤዛ&#39;, so: &#39;Raashin&#39;, en: &#39;Groceries&#39;, ar: &#39;بقالة&#39; } },
-        { id: &#39;telecom&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-1&#39;, quick: [50, 100, 200], names: { am: &#39;ካርድ/ኔት&#39;, om: &#39;Kaardii/Net&#39;, ti: &#39;ካርድ/ኔት&#39;, so: &#39;Kaar/Net&#39;, en: &#39;Airtime/Net&#39;, ar: &#39;رصيد/نت&#39; } },
-        { id: &#39;rent&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-6&#39;, quick: [2000, 5000, 8000], names: { am: &#39;ኪራይ&#39;, om: &#39;Kiraa&#39;, ti: &#39;ክራይ&#39;, so: &#39;Kiro&#39;, en: &#39;Rent&#39;, ar: &#39;إيجار&#39; } },
-        { id: &#39;utilities&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-5&#39;, quick: [200, 500, 1000], names: { am: &#39;መብራት/ውሃ&#39;, om: &#39;Ibsaa/Bishaan&#39;, ti: &#39;መብራህቲ/ማይ&#39;, so: &#39;Koronto/Biyo&#39;, en: &#39;Utilities&#39;, ar: &#39;فواتير&#39; } },
-        { id: &#39;shopping&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-3&#39;, quick: [250, 600, 1500], names: { am: &#39;ግብይት&#39;, om: &#39;Bittaa&#39;, ti: &#39;ዕዳጋ&#39;, so: &#39;Wax iibsi&#39;, en: &#39;Shopping&#39;, ar: &#39;تسوق&#39; } },
-        { id: &#39;equb&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-4&#39;, quick: [500, 1000, 2000], names: { am: &#39;ዕቁብ/ዕድር&#39;, om: &#39;Iqqubii&#39;, ti: &#39;ዕቁብ&#39;, so: &#39;Hagbad&#39;, en: &#39;Equb/Idir&#39;, ar: &#39;جمعية&#39; } },
-        { id: &#39;health&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-6&#39;, quick: [150, 400, 800], names: { am: &#39;ጤና&#39;, om: &#39;Fayyaa&#39;, ti: &#39;ጥዕና&#39;, so: &#39;Caafimaad&#39;, en: &#39;Health&#39;, ar: &#39;صحة&#39; } },
-        { id: &#39;family&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-5&#39;, quick: [500, 1500, 5000], names: { am: &#39;ቤተሰብ/መላኪያ&#39;, om: &#39;Maatii&#39;, ti: &#39;ስድራቤት&#39;, so: &#39;Qoyska&#39;, en: &#39;Family&#39;, ar: &#39;العائلة&#39; } },
-        { id: &#39;education&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-2&#39;, quick: [200, 500, 1500], names: { am: &#39;ትምህርት&#39;, om: &#39;Barnoota&#39;, ti: &#39;ትምህርቲ&#39;, so: &#39;Waxbarasho&#39;, en: &#39;Education&#39;, ar: &#39;تعليم&#39; } },
-        { id: &#39;other&#39;, type: &#39;expense&#39;, colorVar: &#39;--chart-1&#39;, quick: [50, 100, 200], names: { am: &#39;ሌላ&#39;, om: &#39;Kan biroo&#39;, ti: &#39;ካልእ&#39;, so: &#39;Kale&#39;, en: &#39;Other&#39;, ar: &#39;أخرى&#39; } },
-        { id: &#39;salary&#39;, type: &#39;income&#39;, colorVar: &#39;--success&#39;, quick: [5000, 10000, 18500], names: { am: &#39;ደመወዝ&#39;, om: &#39;Mindaa&#39;, ti: &#39;ደሞዝ&#39;, so: &#39;Mushahar&#39;, en: &#39;Salary&#39;, ar: &#39;راتب&#39; } },
-        { id: &#39;sales&#39;, type: &#39;income&#39;, colorVar: &#39;--chart-1&#39;, quick: [500, 2000, 5000], names: { am: &#39;ሽያጭ/ንግድ&#39;, om: &#39;Gurgurtaa&#39;, ti: &#39;ሽያጥ/ንግዲ&#39;, so: &#39;Iibka&#39;, en: &#39;Business/Sales&#39;, ar: &#39;مبيعات&#39; } },
-        { id: &#39;crypto&#39;, type: &#39;income&#39;, colorVar: &#39;--chart-5&#39;, quick: [50, 100, 500], names: { am: &#39;ክሪፕቶ&#39;, om: &#39;Crypto&#39;, ti: &#39;ክሪፕቶ&#39;, so: &#39;Crypto&#39;, en: &#39;Crypto&#39;, ar: &#39;كريبتو&#39; } },
-        { id: &#39;side&#39;, type: &#39;income&#39;, colorVar: &#39;--chart-3&#39;, quick: [500, 1500, 3000], names: { am: &#39;ተጨማሪ ገቢ&#39;, om: &#39;Galii dabalataa&#39;, ti: &#39;ተወሳኺ እቶት&#39;, so: &#39;Dakhli kale&#39;, en: &#39;Side Income&#39;, ar: &#39;دخل إضافي&#39; } }
+        { id: 'taxi', type: 'expense', colorVar: '--chart-1', quick: [25, 40, 60], names: { am: 'ታክሲ/ጉዞ', om: 'Taaksii', ti: 'ታክሲ/ጉዕዞ', so: 'Gaadiid', en: 'Transit', ar: 'مواصلات' } },
+        { id: 'coffee', type: 'expense', colorVar: '--chart-2', quick: [30, 60, 100], names: { am: 'ቡና/ሻይ', om: 'Buna/Shaayii', ti: 'ቡን/ሻሂ', so: 'Qaxwo', en: 'Coffee/Tea', ar: 'قهوة/شاي' } },
+        { id: 'food', type: 'expense', colorVar: '--chart-3', quick: [150, 250, 400], names: { am: 'ምግብ', om: 'Nyaata', ti: 'መግቢ', so: 'Cunto', en: 'Food', ar: 'طعام' } },
+        { id: 'groceries', type: 'expense', colorVar: '--chart-4', quick: [300, 700, 1500], names: { am: 'አስቤዛ', om: 'Shaqaxa', ti: 'ኣስቤዛ', so: 'Raashin', en: 'Groceries', ar: 'بقالة' } },
+        { id: 'telecom', type: 'expense', colorVar: '--chart-1', quick: [50, 100, 200], names: { am: 'ካርድ/ኔት', om: 'Kaardii/Net', ti: 'ካርድ/ኔት', so: 'Kaar/Net', en: 'Airtime/Net', ar: 'رصيد/نت' } },
+        { id: 'rent', type: 'expense', colorVar: '--chart-6', quick: [2000, 5000, 8000], names: { am: 'ኪራይ', om: 'Kiraa', ti: 'ክራይ', so: 'Kiro', en: 'Rent', ar: 'إيجار' } },
+        { id: 'utilities', type: 'expense', colorVar: '--chart-5', quick: [200, 500, 1000], names: { am: 'መብራት/ውሃ', om: 'Ibsaa/Bishaan', ti: 'መብራህቲ/ማይ', so: 'Koronto/Biyo', en: 'Utilities', ar: 'فواتير' } },
+        { id: 'shopping', type: 'expense', colorVar: '--chart-3', quick: [250, 600, 1500], names: { am: 'ግብይት', om: 'Bittaa', ti: 'ዕዳጋ', so: 'Wax iibsi', en: 'Shopping', ar: 'تسوق' } },
+        { id: 'equb', type: 'expense', colorVar: '--chart-4', quick: [500, 1000, 2000], names: { am: 'ዕቁብ/ዕድር', om: 'Iqqubii', ti: 'ዕቁብ', so: 'Hagbad', en: 'Equb/Idir', ar: 'جمعية' } },
+        { id: 'health', type: 'expense', colorVar: '--chart-6', quick: [150, 400, 800], names: { am: 'ጤና', om: 'Fayyaa', ti: 'ጥዕና', so: 'Caafimaad', en: 'Health', ar: 'صحة' } },
+        { id: 'family', type: 'expense', colorVar: '--chart-5', quick: [500, 1500, 5000], names: { am: 'ቤተሰብ/መላኪያ', om: 'Maatii', ti: 'ስድራቤት', so: 'Qoyska', en: 'Family', ar: 'العائلة' } },
+        { id: 'education', type: 'expense', colorVar: '--chart-2', quick: [200, 500, 1500], names: { am: 'ትምህርት', om: 'Barnoota', ti: 'ትምህርቲ', so: 'Waxbarasho', en: 'Education', ar: 'تعليم' } },
+        { id: 'other', type: 'expense', colorVar: '--chart-1', quick: [50, 100, 200], names: { am: 'ሌላ', om: 'Kan biroo', ti: 'ካልእ', so: 'Kale', en: 'Other', ar: 'أخرى' } },
+        { id: 'salary', type: 'income', colorVar: '--success', quick: [5000, 10000, 18500], names: { am: 'ደመወዝ', om: 'Mindaa', ti: 'ደሞዝ', so: 'Mushahar', en: 'Salary', ar: 'راتب' } },
+        { id: 'sales', type: 'income', colorVar: '--chart-1', quick: [500, 2000, 5000], names: { am: 'ሽያጭ/ንግድ', om: 'Gurgurtaa', ti: 'ሽያጥ/ንግዲ', so: 'Iibka', en: 'Business/Sales', ar: 'مبيعات' } },
+        { id: 'crypto', type: 'income', colorVar: '--chart-5', quick: [50, 100, 500], names: { am: 'ክሪፕቶ', om: 'Crypto', ti: 'ክሪፕቶ', so: 'Crypto', en: 'Crypto', ar: 'كريبتو' } },
+        { id: 'side', type: 'income', colorVar: '--chart-3', quick: [500, 1500, 3000], names: { am: 'ተጨማሪ ገቢ', om: 'Galii dabalataa', ti: 'ተወሳኺ እቶት', so: 'Dakhli kale', en: 'Side Income', ar: 'دخل إضافي' } }
       ];
 
-      // Only start with Cash — ALL banks, mobile-money &amp; crypto wallets appear ONLY when used/detected!
+      // Only start with Cash — ALL banks, mobile-money & crypto wallets appear ONLY when used/detected!
       const DEFAULT_WALLETS = [
-        { id: &#39;cash&#39;, scope: &#39;personal&#39;, label: &#39;ጥሬ ገንዘብ (Cash)&#39;, kind: &#39;cash&#39; }
+        { id: 'cash', scope: 'personal', label: 'ጥሬ ገንዘብ (Cash)', kind: 'cash' }
       ];
 
       const SAMPLE_SMS = [
-        { id: &#39;tb&#39;, label: &#39;Telebirr&#39;, text: &#39;Dear Customer, you have transferred ETB 45.00 to Abebe Kebede on 29/12/2026 08:42. Your current telebirr balance is ETB 1,840.50. Transaction number CEB8K291LQ.&#39; },
-        { id: &#39;cbe&#39;, label: &#39;CBE&#39;, text: &#39;Dear Customer, your Account 1000****4512 has been Credited with ETB 12,500.00 by Sekela Studio. Your Current Balance is ETB 19,240.00. Ref: FT26362ABCD.&#39; },
-        { id: &#39;rajhi&#39;, label: &#39;Al Rajhi (SAR)&#39;, text: &#39;Purchase of SAR 35.00 at Albaik Restaurant. Available balance SAR 2,410.00. Ref: RAJ994821.&#39; },
-        { id: &#39;binance&#39;, label: &#39;Binance (USDT)&#39;, text: &#39;Binance: You received 120.50 USDT via P2P Deposit at 14:22. Spot Balance: 540.50 USDT. Ref: BNB883920.&#39; },
-        { id: &#39;revolut&#39;, label: &#39;Revolut (USD)&#39;, text: &#39;Revolut: Paid $14.50 at Starbucks Coffee at 10:15. New balance $620.30.&#39; }
+        { id: 'tb', label: 'Telebirr', text: 'Dear Customer, you have transferred ETB 45.00 to Abebe Kebede on 29/12/2026 08:42. Your current telebirr balance is ETB 1,840.50. Transaction number CEB8K291LQ.' },
+        { id: 'cbe', label: 'CBE', text: 'Dear Customer, your Account 1000****4512 has been Credited with ETB 12,500.00 by Sekela Studio. Your Current Balance is ETB 19,240.00. Ref: FT26362ABCD.' },
+        { id: 'rajhi', label: 'Al Rajhi (SAR)', text: 'Purchase of SAR 35.00 at Albaik Restaurant. Available balance SAR 2,410.00. Ref: RAJ994821.' },
+        { id: 'binance', label: 'Binance (USDT)', text: 'Binance: You received 120.50 USDT via P2P Deposit at 14:22. Spot Balance: 540.50 USDT. Ref: BNB883920.' },
+        { id: 'revolut', label: 'Revolut (USD)', text: 'Revolut: Paid $14.50 at Starbucks Coffee at 10:15. New balance $620.30.' }
       ];
 
       const BASE_I18N = {
         am: {
-          title: &#39;Kis Tebaki&#39;, tagline: &#39;ብልህ የኪስ ዘበኛ&#39;,
-          tabs: { overview: &#39;መነሻ&#39;, history: &#39;ቀናትና ታሪክ&#39;, sms: &#39;SMS / ክሪፕቶ&#39;, budgets: &#39;በጀትና ክፍያ&#39;, goals: &#39;ግብና ዕዳ&#39; },
-          fab: &#39;ምዝገባ&#39;, remaining: &#39;የቀረ ገንዘብ&#39;, income: &#39;ገቢ&#39;, expense: &#39;ወጪ&#39;,
-          safeDaily: &#39;በቀን የሚፈቀድ&#39;, daysLeft: (n) =&gt; `${n} ቀን ቀረ`, savingsRate: &#39;ቁጠባ&#39;,
-          walletsTitle: &#39;የተገኙ አካውንቶች&#39;, walletsHint: &#39;የምትጠቀማቸው ባንኮችና ክሪፕቶ እዚህ በራሳቸው ይመጣሉ።&#39;,
-          weekTitle: &#39;የ7 ቀን እንቅስቃሴ&#39;, allDays: &#39;ሁሉም&#39;, pickDate: &#39;ቀን ምረጥ&#39;,
-          selectedDaySummary: (d) =&gt; `${d} — የዕለቱ እንቅስቃሴ`, noDayTx: &#39;በዚህ ቀን ምንም እንቅስቃሴ የለም።&#39;,
-          whereMoneyWent: &#39;ገንዘቤ የት ሄደ?&#39;, noExpenseYet: &#39;ገና ወጪ አልተመዘገበም።&#39;,
-          recent: &#39;የቅርብ ጊዜ&#39;, seeAll: &#39;ሁሉንም እይ&#39;,
-          smsTitle: &#39;ዓለም አቀፍ SMS / ክሪፕቶ አንባቢ&#39;,
-          smsSub: &#39;የየትኛውንም ሀገር ባንክ፣ ሞባይል ባንኪንግ (Telebirr, CBE, M-Pesa, Revolut, Al Rajhi…) ወይም ክሪፕቶ (Binance, USDT, BTC…) መልዕክት እዚህ ይለጥፉ። አካውንቱ በራሱ ይጨመራል!&#39;,
-          smsPlaceholder: &#39;SMS ወይም notification እዚህ Paste አድርግ...&#39;, parseBtn: &#39;ተንትንና አግኝ&#39;, sampleSmsLabel: &#39;ምሳሌ፡&#39;,
-          parsedResultTitle: &#39;የተገኘው መረጃ&#39;, detectedWallet: &#39;የተገኘ አካውንት&#39;, merchantLabel: &#39;ቦታ / ሰው&#39;, balanceDetected: &#39;ቀሪ ሚዛን&#39;,
-          rememberMerchant: &#39;ይህን ቦታ አስታውስ&#39;, saveParsedBtn: &#39;ወደ መዝገብ አስገባ&#39;,
-          smsNoMatch: &#39;መጠን ማግኘት አልተቻለም። ሙሉውን መልዕክት ይለጥፉ።&#39;,
-          modalAdd: &#39;አዲስ ምዝገባ&#39;, amount: &#39;መጠን&#39;, category: &#39;ምድብ&#39;, wallet: &#39;አካውንት&#39;, date: &#39;ቀን&#39;, time: &#39;ሰዓት&#39;, note: &#39;ማስታወሻ&#39;,
-          notePlaceholder: &#39;አማራጭ ማስታወሻ...&#39;, save: &#39;አስቀምጥ&#39;, searchPlaceholder: &#39;ፈልግ...&#39;, all: &#39;ሁሉም&#39;, exportCsv: &#39;CSV&#39;,
-          emptyHistory: &#39;ምንም አልተገኘም።&#39;, delete: &#39;ሰርዝ&#39;, deletedMsg: &#39;ተሰርዟል።&#39;, undo: &#39;መልስ&#39;, savedMsg: &#39;ተመዝግቧል!&#39;,
-          recurringTitle: &#39;ተደጋጋሚ ክፍያዎች&#39;, recurringSub: &#39;ኪራይ፣ ዋይፋይ፣ ዕቁብ ቀን ቆጣሪ።&#39;,
-          addBillBtn: &#39;ጨምር&#39;, billNamePlaceholder: &#39;የክፍያ ስም&#39;, markPaid: &#39;ተከፍሏል&#39;,
-          dueInDays: (n) =&gt; n === 0 ? &#39;ዛሬ!&#39; : (n &lt; 0 ? `${Math.abs(n)} ቀን አልፏል` : `${n} ቀን ቀረ`),
-          budgetsTitle: &#39;ወርሃዊ በጀት&#39;, budgetsSub: &#39;በየምድቡ ገደብ አስቀምጥ።&#39;, of: &#39;ከ&#39;,
-          overBudget: &#39;አልፏል&#39;, nearBudget: &#39;ተቃርቧል&#39;, onTrack: &#39;ጥሩ&#39;,
-          goalsTitle: &#39;የቁጠባ ግቦች&#39;, goalsSub: &#39;በፐርሰንት እድገትህን እይ።&#39;, addGoalBtn: &#39;ግብ ጨምር&#39;,
-          goalNamePlaceholder: &#39;የግብ ስም&#39;, targetPlaceholder: &#39;ግብ መጠን&#39;,
-          debtsTitle: &#39;ብድርና ዕዳ&#39;, debtsSub: &#39;የሚከፍሉህና የምትከፍልባቸው።&#39;, owedToMe: &#39;የሚከፍሉኝ&#39;, iOwe: &#39;የምከፍልበት&#39;,
-          personPlaceholder: &#39;ስም&#39;, addDebtBtn: &#39;መዝግብ&#39;, settled: &#39;ተዘጋ&#39;,
-          settingsTitle: &#39;ቅንብሮችና Backup&#39;, manageCats: &#39;ምድቦችን አስተዳድር&#39;, manageAccounts: &#39;አካውንቶችን አስተዳድር&#39;,
-          exportJson: &#39;JSON Backup አውርድ&#39;, importJson: &#39;JSON መልስ&#39;, loadDemo: &#39;ምሳሌ ጫን&#39;,
-          clearAll: &#39;ሁሉንም አጥፋ (ከ0 ጀምር)&#39;, clearConfirm: &#39;እርግጠኛ ነህ? ሁሉም ዳታ ይጠፋል።&#39;, confirmClearBtn: &#39;አጥፋ&#39;, cancelBtn: &#39;ተው&#39;,
-          offlineNote: &#39;ዳታህ በዚህ መሳሪያ ላይ ብቻ ይቀመጣል። ማንኛውንም የማትጠቀመው ባንክ አንጭንብህም — SMS ስታስገባ ብቻ ራሱ ይጨመራል።&#39;,
-          proSub: &#39;አውቶማቲክ SMS እና Cloud Backup&#39;, proTitle: &#39;Kis Tebaki Pro (Demo)&#39;,
-          proDemoNote: &#39;ይህ የTelebirr TxID ማረጋገጫ ሙከራ (Demo) ነው — እውነተኛ ክፍያ የለም።&#39;,
-          proActivateDemo: &#39;Pro ክፈት (Demo)&#39;, proActiveBadge: &#39;PRO ንቁ ነው&#39;, proResetFree: &#39;ወደ Free መልስ&#39;
+          title: 'Kis Tebaki', tagline: 'ብልህ የኪስ ዘበኛ',
+          tabs: { overview: 'መነሻ', history: 'ቀናትና ታሪክ', sms: 'SMS / ክሪፕቶ', budgets: 'በጀትና ክፍያ', goals: 'ግብና ዕዳ' },
+          fab: 'ምዝገባ', remaining: 'የቀረ ገንዘብ', income: 'ገቢ', expense: 'ወጪ',
+          safeDaily: 'በቀን የሚፈቀድ', daysLeft: (n) => `${n} ቀን ቀረ`, savingsRate: 'ቁጠባ',
+          walletsTitle: 'የተገኙ አካውንቶች', walletsHint: 'የምትጠቀማቸው ባንኮችና ክሪፕቶ እዚህ በራሳቸው ይመጣሉ።',
+          weekTitle: 'የ7 ቀን እንቅስቃሴ', allDays: 'ሁሉም', pickDate: 'ቀን ምረጥ',
+          selectedDaySummary: (d) => `${d} — የዕለቱ እንቅስቃሴ`, noDayTx: 'በዚህ ቀን ምንም እንቅስቃሴ የለም።',
+          whereMoneyWent: 'ገንዘቤ የት ሄደ?', noExpenseYet: 'ገና ወጪ አልተመዘገበም።',
+          recent: 'የቅርብ ጊዜ', seeAll: 'ሁሉንም እይ',
+          smsTitle: 'ዓለም አቀፍ SMS / ክሪፕቶ አንባቢ',
+          smsSub: 'የየትኛውንም ሀገር ባንክ፣ ሞባይል ባንኪንግ (Telebirr, CBE, M-Pesa, Revolut, Al Rajhi…) ወይም ክሪፕቶ (Binance, USDT, BTC…) መልዕክት እዚህ ይለጥፉ። አካውንቱ በራሱ ይጨመራል!',
+          smsPlaceholder: 'SMS ወይም notification እዚህ Paste አድርግ...', parseBtn: 'ተንትንና አግኝ', sampleSmsLabel: 'ምሳሌ፡',
+          parsedResultTitle: 'የተገኘው መረጃ', detectedWallet: 'የተገኘ አካውንት', merchantLabel: 'ቦታ / ሰው', balanceDetected: 'ቀሪ ሚዛን',
+          rememberMerchant: 'ይህን ቦታ አስታውስ', saveParsedBtn: 'ወደ መዝገብ አስገባ',
+          smsNoMatch: 'መጠን ማግኘት አልተቻለም። ሙሉውን መልዕክት ይለጥፉ።',
+          modalAdd: 'አዲስ ምዝገባ', amount: 'መጠን', category: 'ምድብ', wallet: 'አካውንት', date: 'ቀን', time: 'ሰዓት', note: 'ማስታወሻ',
+          notePlaceholder: 'አማራጭ ማስታወሻ...', save: 'አስቀምጥ', searchPlaceholder: 'ፈልግ...', all: 'ሁሉም', exportCsv: 'CSV',
+          emptyHistory: 'ምንም አልተገኘም።', delete: 'ሰርዝ', deletedMsg: 'ተሰርዟል።', undo: 'መልስ', savedMsg: 'ተመዝግቧል!',
+          recurringTitle: 'ተደጋጋሚ ክፍያዎች', recurringSub: 'ኪራይ፣ ዋይፋይ፣ ዕቁብ ቀን ቆጣሪ።',
+          addBillBtn: 'ጨምር', billNamePlaceholder: 'የክፍያ ስም', markPaid: 'ተከፍሏል',
+          dueInDays: (n) => n === 0 ? 'ዛሬ!' : (n < 0 ? `${Math.abs(n)} ቀን አልፏል` : `${n} ቀን ቀረ`),
+          budgetsTitle: 'ወርሃዊ በጀት', budgetsSub: 'በየምድቡ ገደብ አስቀምጥ።', of: 'ከ',
+          overBudget: 'አልፏል', nearBudget: 'ተቃርቧል', onTrack: 'ጥሩ',
+          goalsTitle: 'የቁጠባ ግቦች', goalsSub: 'በፐርሰንት እድገትህን እይ።', addGoalBtn: 'ግብ ጨምር',
+          goalNamePlaceholder: 'የግብ ስም', targetPlaceholder: 'ግብ መጠን',
+          debtsTitle: 'ብድርና ዕዳ', debtsSub: 'የሚከፍሉህና የምትከፍልባቸው።', owedToMe: 'የሚከፍሉኝ', iOwe: 'የምከፍልበት',
+          personPlaceholder: 'ስም', addDebtBtn: 'መዝግብ', settled: 'ተዘጋ',
+          settingsTitle: 'ቅንብሮችና Backup', manageCats: 'ምድቦችን አስተዳድር', manageAccounts: 'አካውንቶችን አስተዳድር',
+          exportJson: 'JSON Backup አውርድ', importJson: 'JSON መልስ', loadDemo: 'ምሳሌ ጫን',
+          clearAll: 'ሁሉንም አጥፋ (ከ0 ጀምር)', clearConfirm: 'እርግጠኛ ነህ? ሁሉም ዳታ ይጠፋል።', confirmClearBtn: 'አጥፋ', cancelBtn: 'ተው',
+          offlineNote: 'ዳታህ በዚህ መሳሪያ ላይ ብቻ ይቀመጣል። ማንኛውንም የማትጠቀመው ባንክ አንጭንብህም — SMS ስታስገባ ብቻ ራሱ ይጨመራል።',
+          proSub: 'አውቶማቲክ SMS እና Cloud Backup', proTitle: 'Kis Tebaki Pro (Demo)',
+          proDemoNote: 'ይህ የTelebirr TxID ማረጋገጫ ሙከራ (Demo) ነው — እውነተኛ ክፍያ የለም።',
+          proActivateDemo: 'Pro ክፈት (Demo)', proActiveBadge: 'PRO ንቁ ነው', proResetFree: 'ወደ Free መልስ'
         },
         en: {
-          title: &#39;Kis Tebaki&#39;, tagline: &#39;Smart Pocket Guard&#39;,
-          tabs: { overview: &#39;Home&#39;, history: &#39;Days &amp; History&#39;, sms: &#39;SMS / Crypto&#39;, budgets: &#39;Budgets&#39;, goals: &#39;Goals &amp; Debt&#39; },
-          fab: &#39;Log&#39;, remaining: &#39;Remaining Balance&#39;, income: &#39;Income&#39;, expense: &#39;Expenses&#39;,
-          safeDaily: &#39;Safe daily&#39;, daysLeft: (n) =&gt; `${n}d left`, savingsRate: &#39;Savings&#39;,
-          walletsTitle: &#39;Active Wallets&#39;, walletsHint: &#39;Only banks, mobile wallets &amp; crypto you actually use appear here.&#39;,
-          weekTitle: &#39;7-Day Activity&#39;, allDays: &#39;All&#39;, pickDate: &#39;Pick date&#39;,
-          selectedDaySummary: (d) =&gt; `${d} — Daily Activity`, noDayTx: &#39;No transactions on this date.&#39;,
-          whereMoneyWent: &#39;Spending Breakdown&#39;, noExpenseYet: &#39;No expenses logged yet.&#39;,
-          recent: &#39;Recent Activity&#39;, seeAll: &#39;See all&#39;,
-          smsTitle: &#39;Global Bank &amp; Crypto Reader&#39;,
-          smsSub: &#39;Paste any bank, mobile money (Telebirr, CBE, M-Pesa, Revolut, Al Rajhi…) or crypto (Binance, USDT, BTC…) alert. Your wallet is added automatically!&#39;,
-          smsPlaceholder: &#39;Paste SMS or notification text here...&#39;, parseBtn: &#39;Detect &amp; Parse&#39;, sampleSmsLabel: &#39;Try:&#39;,
-          parsedResultTitle: &#39;Detected Transaction&#39;, detectedWallet: &#39;Detected Wallet&#39;, merchantLabel: &#39;Merchant / Sender&#39;, balanceDetected: &#39;Balance&#39;,
-          rememberMerchant: &#39;Remember merchant category&#39;, saveParsedBtn: &#39;Save to Ledger&#39;,
-          smsNoMatch: &#39;Could not detect an amount. Paste the full alert.&#39;,
-          modalAdd: &#39;New Entry&#39;, amount: &#39;Amount&#39;, category: &#39;Category&#39;, wallet: &#39;Wallet&#39;, date: &#39;Date&#39;, time: &#39;Time&#39;, note: &#39;Note&#39;,
-          notePlaceholder: &#39;Optional note...&#39;, save: &#39;Save&#39;, searchPlaceholder: &#39;Search...&#39;, all: &#39;All&#39;, exportCsv: &#39;CSV&#39;,
-          emptyHistory: &#39;No matching entries.&#39;, delete: &#39;Delete&#39;, deletedMsg: &#39;Deleted.&#39;, undo: &#39;Undo&#39;, savedMsg: &#39;Saved!&#39;,
-          recurringTitle: &#39;Recurring Bills&#39;, recurringSub: &#39;Rent, Wi-Fi, Equb countdown alerts.&#39;,
-          addBillBtn: &#39;Add&#39;, billNamePlaceholder: &#39;Bill name&#39;, markPaid: &#39;Paid&#39;,
-          dueInDays: (n) =&gt; n === 0 ? &#39;Today!&#39; : (n &lt; 0 ? `${Math.abs(n)}d overdue` : `${n}d left`),
-          budgetsTitle: &#39;Monthly Budgets&#39;, budgetsSub: &#39;Set limits per category.&#39;, of: &#39;of&#39;,
-          overBudget: &#39;Over limit&#39;, nearBudget: &#39;Near limit&#39;, onTrack: &#39;On track&#39;,
-          goalsTitle: &#39;Savings Goals&#39;, goalsSub: &#39;Track progress by percentage.&#39;, addGoalBtn: &#39;Add Goal&#39;,
-          goalNamePlaceholder: &#39;Goal name&#39;, targetPlaceholder: &#39;Target&#39;,
-          debtsTitle: &#39;Debt &amp; Loans&#39;, debtsSub: &#39;Who owes you &amp; who you owe.&#39;, owedToMe: &#39;Owed to me&#39;, iOwe: &#39;I owe&#39;,
-          personPlaceholder: &#39;Name&#39;, addDebtBtn: &#39;Add&#39;, settled: &#39;Settle&#39;,
-          settingsTitle: &#39;Settings &amp; Backup&#39;, manageCats: &#39;Manage Categories&#39;, manageAccounts: &#39;Manage Accounts&#39;,
-          exportJson: &#39;Export JSON Backup&#39;, importJson: &#39;Restore JSON Backup&#39;, loadDemo: &#39;Load Demo Data&#39;,
-          clearAll: &#39;Clear All (Start from 0)&#39;, clearConfirm: &#39;Erase all saved data?&#39;, confirmClearBtn: &#39;Yes, Erase&#39;, cancelBtn: &#39;Cancel&#39;,
-          offlineNote: &#39;Stored locally on this device. No unused banks are forced — wallets auto-appear from your SMS.&#39;,
-          proSub: &#39;Live SMS sync &amp; cloud backup&#39;, proTitle: &#39;Kis Tebaki Pro (Demo)&#39;,
-          proDemoNote: &#39;Demo UI preview of Telebirr TxID verification — no real charge.&#39;,
-          proActivateDemo: &#39;Unlock Pro (Demo)&#39;, proActiveBadge: &#39;PRO Active (Demo)&#39;, proResetFree: &#39;Back to Free&#39;
+          title: 'Kis Tebaki', tagline: 'Smart Pocket Guard',
+          tabs: { overview: 'Home', history: 'Days & History', sms: 'SMS / Crypto', budgets: 'Budgets', goals: 'Goals & Debt' },
+          fab: 'Log', remaining: 'Remaining Balance', income: 'Income', expense: 'Expenses',
+          safeDaily: 'Safe daily', daysLeft: (n) => `${n}d left`, savingsRate: 'Savings',
+          walletsTitle: 'Active Wallets', walletsHint: 'Only banks, mobile wallets & crypto you actually use appear here.',
+          weekTitle: '7-Day Activity', allDays: 'All', pickDate: 'Pick date',
+          selectedDaySummary: (d) => `${d} — Daily Activity`, noDayTx: 'No transactions on this date.',
+          whereMoneyWent: 'Spending Breakdown', noExpenseYet: 'No expenses logged yet.',
+          recent: 'Recent Activity', seeAll: 'See all',
+          smsTitle: 'Global Bank & Crypto Reader',
+          smsSub: 'Paste any bank, mobile money (Telebirr, CBE, M-Pesa, Revolut, Al Rajhi…) or crypto (Binance, USDT, BTC…) alert. Your wallet is added automatically!',
+          smsPlaceholder: 'Paste SMS or notification text here...', parseBtn: 'Detect & Parse', sampleSmsLabel: 'Try:',
+          parsedResultTitle: 'Detected Transaction', detectedWallet: 'Detected Wallet', merchantLabel: 'Merchant / Sender', balanceDetected: 'Balance',
+          rememberMerchant: 'Remember merchant category', saveParsedBtn: 'Save to Ledger',
+          smsNoMatch: 'Could not detect an amount. Paste the full alert.',
+          modalAdd: 'New Entry', amount: 'Amount', category: 'Category', wallet: 'Wallet', date: 'Date', time: 'Time', note: 'Note',
+          notePlaceholder: 'Optional note...', save: 'Save', searchPlaceholder: 'Search...', all: 'All', exportCsv: 'CSV',
+          emptyHistory: 'No matching entries.', delete: 'Delete', deletedMsg: 'Deleted.', undo: 'Undo', savedMsg: 'Saved!',
+          recurringTitle: 'Recurring Bills', recurringSub: 'Rent, Wi-Fi, Equb countdown alerts.',
+          addBillBtn: 'Add', billNamePlaceholder: 'Bill name', markPaid: 'Paid',
+          dueInDays: (n) => n === 0 ? 'Today!' : (n < 0 ? `${Math.abs(n)}d overdue` : `${n}d left`),
+          budgetsTitle: 'Monthly Budgets', budgetsSub: 'Set limits per category.', of: 'of',
+          overBudget: 'Over limit', nearBudget: 'Near limit', onTrack: 'On track',
+          goalsTitle: 'Savings Goals', goalsSub: 'Track progress by percentage.', addGoalBtn: 'Add Goal',
+          goalNamePlaceholder: 'Goal name', targetPlaceholder: 'Target',
+          debtsTitle: 'Debt & Loans', debtsSub: 'Who owes you & who you owe.', owedToMe: 'Owed to me', iOwe: 'I owe',
+          personPlaceholder: 'Name', addDebtBtn: 'Add', settled: 'Settle',
+          settingsTitle: 'Settings & Backup', manageCats: 'Manage Categories', manageAccounts: 'Manage Accounts',
+          exportJson: 'Export JSON Backup', importJson: 'Restore JSON Backup', loadDemo: 'Load Demo Data',
+          clearAll: 'Clear All (Start from 0)', clearConfirm: 'Erase all saved data?', confirmClearBtn: 'Yes, Erase', cancelBtn: 'Cancel',
+          offlineNote: 'Stored locally on this device. No unused banks are forced — wallets auto-appear from your SMS.',
+          proSub: 'Live SMS sync & cloud backup', proTitle: 'Kis Tebaki Pro (Demo)',
+          proDemoNote: 'Demo UI preview of Telebirr TxID verification — no real charge.',
+          proActivateDemo: 'Unlock Pro (Demo)', proActiveBadge: 'PRO Active (Demo)', proResetFree: 'Back to Free'
         }
       };
 
       const WEEKDAYS = {
-        am: [&#39;እሁድ&#39;, &#39;ሰኞ&#39;, &#39;ማክሰ&#39;, &#39;ረቡዕ&#39;, &#39;ሐሙስ&#39;, &#39;ዓርብ&#39;, &#39;ቅዳሜ&#39;],
-        om: [&#39;Dil&#39;, &#39;Wix&#39;, &#39;Qib&#39;, &#39;Rob&#39;, &#39;Kam&#39;, &#39;Jim&#39;, &#39;San&#39;],
-        ti: [&#39;ሰንበ&#39;, &#39;ሰኑይ&#39;, &#39;ሰሉስ&#39;, &#39;ረቡዕ&#39;, &#39;ሓሙስ&#39;, &#39;ዓርቢ&#39;, &#39;ቀዳም&#39;],
-        so: [&#39;Axa&#39;, &#39;Isn&#39;, &#39;Tal&#39;, &#39;Arb&#39;, &#39;Kha&#39;, &#39;Jim&#39;, &#39;Sab&#39;],
-        en: [&#39;Sun&#39;, &#39;Mon&#39;, &#39;Tue&#39;, &#39;Wed&#39;, &#39;Thu&#39;, &#39;Fri&#39;, &#39;Sat&#39;],
-        ar: [&#39;أحد&#39;, &#39;اثن&#39;, &#39;ثلا&#39;, &#39;أرب&#39;, &#39;خمي&#39;, &#39;جمع&#39;, &#39;سبت&#39;]
+        am: ['እሁድ', 'ሰኞ', 'ማክሰ', 'ረቡዕ', 'ሐሙስ', 'ዓርብ', 'ቅዳሜ'],
+        om: ['Dil', 'Wix', 'Qib', 'Rob', 'Kam', 'Jim', 'San'],
+        ti: ['ሰንበ', 'ሰኑይ', 'ሰሉስ', 'ረቡዕ', 'ሓሙስ', 'ዓርቢ', 'ቀዳም'],
+        so: ['Axa', 'Isn', 'Tal', 'Arb', 'Kha', 'Jim', 'Sab'],
+        en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+        ar: ['أحد', 'اثن', 'ثلا', 'أرب', 'خمي', 'جمع', 'سبت']
       };
 
       function t() { return BASE_I18N[state.lang] || BASE_I18N.en; }
       function todayISO(offset = 0) {
         const d = new Date(); d.setDate(d.getDate() + offset);
-        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, &#39;0&#39;)}-${String(d.getDate()).padStart(2, &#39;0&#39;)}`;
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
       }
       function nowTime() {
         const d = new Date();
-        return `${String(d.getHours()).padStart(2, &#39;0&#39;)}:${String(d.getMinutes()).padStart(2, &#39;0&#39;)}`;
+        return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
       }
       function daysDiff(iso) {
         const n = new Date(); const today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
-        const p = (iso || todayISO()).split(&#39;-&#39;).map(Number);
+        const p = (iso || todayISO()).split('-').map(Number);
         return Math.round((new Date(p[0], (p[1] || 1) - 1, p[2] || 1) - today) / 86400000);
       }
       function addMonthISO(iso) {
-        const p = (iso || todayISO()).split(&#39;-&#39;).map(Number);
+        const p = (iso || todayISO()).split('-').map(Number);
         const d = new Date(p[0], p[1] || 1, p[2] || 1);
-        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, &#39;0&#39;)}-${String(d.getDate()).padStart(2, &#39;0&#39;)}`;
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
       }
       function daysLeftInMonth() {
         const n = new Date();
         return Math.max(new Date(n.getFullYear(), n.getMonth() + 1, 0).getDate() - n.getDate() + 1, 1);
       }
       function dayNameOf(iso) {
-        const p = iso.split(&#39;-&#39;).map(Number);
+        const p = iso.split('-').map(Number);
         const d = new Date(p[0], p[1] - 1, p[2]);
         const list = WEEKDAYS[state.lang] || WEEKDAYS.en;
         return list[d.getDay()];
       }
-      function esc(s) { return String(s || &#39;&#39;).replace(/[&amp;&lt;&gt;&quot;&#39;]/g, ch =&gt; ({ &#39;&amp;&#39;:&#39;&amp;amp;&#39;,&#39;&lt;&#39;:&#39;&amp;lt;&#39;,&#39;&gt;&#39;:&#39;&amp;gt;&#39;,&#39;&quot;&#39;:&#39;&amp;quot;&#39;,&quot;&#39;&quot;:&#39;&amp;#39;&#39; })[ch]); }
+      function esc(s) { return String(s || '').replace(/[&<>"']/g, ch => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[ch]); }
 
       function makeDemoData() {
         return {
           wallets: [
-            { id: &#39;cash&#39;, scope: &#39;personal&#39;, label: &#39;ጥሬ ገንዘብ (Cash)&#39;, kind: &#39;cash&#39; }
+            { id: 'cash', scope: 'personal', label: 'ጥሬ ገንዘብ (Cash)', kind: 'cash' }
           ],
           customCategories: [],
-          activeScope: &#39;all&#39;,
+          activeScope: 'all',
           selectedDate: null,
           transactions: [],
           budgets: {},
@@ -519,9 +519,9 @@
           debts: [],
           merchantMemory: {},
           isPro: false,
-          lang: &#39;am&#39;,
-          currency: &#39;ETB&#39;,
-          theme: &#39;light&#39;
+          lang: 'am',
+          currency: 'ETB',
+          theme: 'light'
         };
       }
 
@@ -540,30 +540,30 @@
       function saveState(next = state) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)); } catch (e) {} }
 
       let state = loadState();
-      let activeTab = &#39;overview&#39;;
-      let modalType = &#39;expense&#39;;
-      let modalCategory = &#39;taxi&#39;;
-      let historyFilter = { type: &#39;all&#39;, category: &#39;all&#39;, query: &#39;&#39; };
+      let activeTab = 'overview';
+      let modalType = 'expense';
+      let modalCategory = 'taxi';
+      let historyFilter = { type: 'all', category: 'all', query: '' };
       let lastDeleted = null;
       let toastTimer = null;
       let confirmingClear = false;
       let parsedSmsDraft = null;
-      let smsInputText = &#39;&#39;;
+      let smsInputText = '';
 
       function allCategories() {
-        const customs = (state.customCategories || []).map(cc =&gt; ({
-          id: cc.id, type: cc.type, colorVar: cc.colorVar || &#39;--chart-2&#39;, quick: [50, 100, 500],
+        const customs = (state.customCategories || []).map(cc => ({
+          id: cc.id, type: cc.type, colorVar: cc.colorVar || '--chart-2', quick: [50, 100, 500],
           custom: true, names: { am: cc.name, om: cc.name, ti: cc.name, so: cc.name, en: cc.name, ar: cc.name }
         }));
         return [...BASE_CATEGORIES, ...customs];
       }
-      function catObj(id) { return allCategories().find(c =&gt; c.id === id) || BASE_CATEGORIES.find(c =&gt; c.id === &#39;other&#39;); }
+      function catObj(id) { return allCategories().find(c => c.id === id) || BASE_CATEGORIES.find(c => c.id === 'other'); }
       function catName(id) { const c = catObj(id); return c.names[state.lang] || c.names.en; }
-      function getWallets() { return Array.isArray(state.wallets) &amp;&amp; state.wallets.length ? state.wallets : DEFAULT_WALLETS; }
-      function walletObj(id) { return getWallets().find(x =&gt; x.id === id) || getWallets()[0]; }
+      function getWallets() { return Array.isArray(state.wallets) && state.wallets.length ? state.wallets : DEFAULT_WALLETS; }
+      function walletObj(id) { return getWallets().find(x => x.id === id) || getWallets()[0]; }
       function walletName(id) { return walletObj(id).label; }
-      function ensureWallet(id, label, kind = &#39;bank&#39;, scope = &#39;personal&#39;) {
-        const existing = getWallets().find(w =&gt; w.id === id || w.label.toLowerCase() === label.toLowerCase());
+      function ensureWallet(id, label, kind = 'bank', scope = 'personal') {
+        const existing = getWallets().find(w => w.id === id || w.label.toLowerCase() === label.toLowerCase());
         if (existing) return existing.id;
         const newW = { id, scope, label, kind };
         state.wallets = [...getWallets(), newW];
@@ -574,165 +574,165 @@
       function fmt(amount) {
         const val = Number(amount) || 0;
         const formatted = Math.abs(val).toLocaleString(undefined, { minimumFractionDigits: val % 1 === 0 ? 0 : 2, maximumFractionDigits: 2 });
-        const sign = val &lt; 0 ? &#39;-&#39; : &#39;&#39;;
+        const sign = val < 0 ? '-' : '';
         const cur = state.currency;
-        if (cur === &#39;USD&#39;) return `${sign}$${formatted}`;
-        if (cur === &#39;EUR&#39;) return `${sign}€${formatted}`;
-        if (cur === &#39;GBP&#39;) return `${sign}£${formatted}`;
-        if ([&#39;SAR&#39;, &#39;AED&#39;, &#39;QAR&#39;, &#39;KWD&#39;, &#39;KES&#39;].includes(cur)) return `${sign}${formatted} ${cur}`;
-        return (state.lang === &#39;am&#39; || state.lang === &#39;ti&#39;) ? `${sign}${formatted} ብር` : `${sign}${formatted} ETB`;
+        if (cur === 'USD') return `${sign}$${formatted}`;
+        if (cur === 'EUR') return `${sign}€${formatted}`;
+        if (cur === 'GBP') return `${sign}£${formatted}`;
+        if (['SAR', 'AED', 'QAR', 'KWD', 'KES'].includes(cur)) return `${sign}${formatted} ${cur}`;
+        return (state.lang === 'am' || state.lang === 'ti') ? `${sign}${formatted} ብር` : `${sign}${formatted} ETB`;
       }
 
       function showToast(msg, withUndo = false) {
-        const el = document.getElementById(&#39;toast&#39;);
-        document.getElementById(&#39;toast-msg&#39;).textContent = msg;
-        const u = document.getElementById(&#39;toast-undo&#39;);
-        if (withUndo) { u.textContent = t().undo; u.classList.remove(&#39;hidden&#39;); } else { u.classList.add(&#39;hidden&#39;); }
-        el.classList.remove(&#39;hidden&#39;); el.classList.add(&#39;flex&#39;);
+        const el = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        const u = document.getElementById('toast-undo');
+        if (withUndo) { u.textContent = t().undo; u.classList.remove('hidden'); } else { u.classList.add('hidden'); }
+        el.classList.remove('hidden'); el.classList.add('flex');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() =&gt; { el.classList.add(&#39;hidden&#39;); el.classList.remove(&#39;flex&#39;); }, withUndo ? 4500 : 2200);
+        toastTimer = setTimeout(() => { el.classList.add('hidden'); el.classList.remove('flex'); }, withUndo ? 4500 : 2200);
       }
 
       function scopedTxs() {
-        if (!state.activeScope || state.activeScope === &#39;all&#39;) return state.transactions;
-        return state.transactions.filter(tx =&gt; walletObj(tx.wallet).scope === state.activeScope);
+        if (!state.activeScope || state.activeScope === 'all') return state.transactions;
+        return state.transactions.filter(tx => walletObj(tx.wallet).scope === state.activeScope);
       }
       function getMonthTxs() {
         const d = new Date();
-        const prefix = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, &#39;0&#39;)}`;
-        return scopedTxs().filter(tx =&gt; (tx.date || &#39;&#39;).startsWith(prefix));
+        const prefix = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+        return scopedTxs().filter(tx => (tx.date || '').startsWith(prefix));
       }
       function computeTotals(txs) {
         let income = 0, expense = 0;
         const byCat = {}, byWallet = {};
-        getWallets().forEach(w =&gt; { byWallet[w.id] = 0; });
-        txs.forEach(tx =&gt; {
+        getWallets().forEach(w => { byWallet[w.id] = 0; });
+        txs.forEach(tx => {
           const amt = Number(tx.amount) || 0;
-          if (tx.type === &#39;income&#39;) { income += amt; byWallet[tx.wallet] = (byWallet[tx.wallet] || 0) + amt; }
+          if (tx.type === 'income') { income += amt; byWallet[tx.wallet] = (byWallet[tx.wallet] || 0) + amt; }
           else { expense += amt; byCat[tx.category] = (byCat[tx.category] || 0) + amt; byWallet[tx.wallet] = (byWallet[tx.wallet] || 0) - amt; }
         });
-        const catEntries = Object.entries(byCat).map(([id, total]) =&gt; ({ id, total, pct: expense &gt; 0 ? Math.round((total / expense) * 100) : 0 })).sort((a, b) =&gt; b.total - a.total);
+        const catEntries = Object.entries(byCat).map(([id, total]) => ({ id, total, pct: expense > 0 ? Math.round((total / expense) * 100) : 0 })).sort((a, b) => b.total - a.total);
         return { income, expense, balance: income - expense, byCat, byWallet, catEntries };
       }
 
-      // GLOBAL AUTO-DETECTING BANK, MOBILE MONEY &amp; CRYPTO PARSER
+      // GLOBAL AUTO-DETECTING BANK, MOBILE MONEY & CRYPTO PARSER
       function parseBankSms(rawText) {
-        const text = (rawText || &#39;&#39;).trim();
+        const text = (rawText || '').trim();
         if (!text) return null;
         const lower = text.toLowerCase();
 
         // Detect exact provider dynamically (zero hardcoded unused banks!)
         const PROVIDERS = [
-          { re: /telebirr|ቴሌብር/i, id: &#39;telebirr&#39;, label: &#39;Telebirr&#39;, kind: &#39;mobile&#39; },
-          { re: /m-?pesa|safaricom|vodacom/i, id: &#39;mpesa&#39;, label: &#39;M-Pesa&#39;, kind: &#39;mobile&#39; },
-          { re: /\bcbe\b|commercial bank of ethiopia|account\s*1000/i, id: &#39;cbe&#39;, label: &#39;CBE&#39;, kind: &#39;bank&#39; },
-          { re: /cbe\s*birr/i, id: &#39;cbebirr&#39;, label: &#39;CBE Birr&#39;, kind: &#39;mobile&#39; },
-          { re: /ahadu/i, id: &#39;ahadu&#39;, label: &#39;Ahadu Bank&#39;, kind: &#39;bank&#39; },
-          { re: /awash/i, id: &#39;awash&#39;, label: &#39;Awash Bank&#39;, kind: &#39;bank&#39; },
-          { re: /dashen|amole/i, id: &#39;dashen&#39;, label: &#39;Dashen Bank&#39;, kind: &#39;bank&#39; },
-          { re: /abyssinia|\bboa\b/i, id: &#39;abyssinia&#39;, label: &#39;Abyssinia Bank&#39;, kind: &#39;bank&#39; },
-          { re: /zemen/i, id: &#39;zemen&#39;, label: &#39;Zemen Bank&#39;, kind: &#39;bank&#39; },
-          { re: /coop|cooperative bank|ebirr/i, id: &#39;coop&#39;, label: &#39;Coopbank / eBirr&#39;, kind: &#39;bank&#39; },
-          { re: /binance/i, id: &#39;binance&#39;, label: &#39;Binance&#39;, kind: &#39;crypto&#39; },
-          { re: /bybit/i, id: &#39;bybit&#39;, label: &#39;Bybit&#39;, kind: &#39;crypto&#39; },
-          { re: /okx/i, id: &#39;okx&#39;, label: &#39;OKX&#39;, kind: &#39;crypto&#39; },
-          { re: /coinbase/i, id: &#39;coinbase&#39;, label: &#39;Coinbase&#39;, kind: &#39;crypto&#39; },
-          { re: /trust\s*wallet/i, id: &#39;trustwallet&#39;, label: &#39;Trust Wallet&#39;, kind: &#39;crypto&#39; },
-          { re: /metamask/i, id: &#39;metamask&#39;, label: &#39;MetaMask&#39;, kind: &#39;crypto&#39; },
-          { re: /al\s?rajhi/i, id: &#39;alrajhi&#39;, label: &#39;Al Rajhi Bank&#39;, kind: &#39;bank&#39; },
-          { re: /stc\s?pay/i, id: &#39;stcpay&#39;, label: &#39;STC Pay&#39;, kind: &#39;mobile&#39; },
-          { re: /urpay/i, id: &#39;urpay&#39;, label: &#39;urpay&#39;, kind: &#39;mobile&#39; },
-          { re: /emirates\s?nbd/i, id: &#39;enbd&#39;, label: &#39;Emirates NBD&#39;, kind: &#39;bank&#39; },
-          { re: /revolut/i, id: &#39;revolut&#39;, label: &#39;Revolut&#39;, kind: &#39;bank&#39; },
-          { re: /monzo/i, id: &#39;monzo&#39;, label: &#39;Monzo&#39;, kind: &#39;bank&#39; },
-          { re: /\bwise\b/i, id: &#39;wise&#39;, label: &#39;Wise&#39;, kind: &#39;bank&#39; },
-          { re: /chase/i, id: &#39;chase&#39;, label: &#39;Chase&#39;, kind: &#39;bank&#39; },
-          { re: /paypal/i, id: &#39;paypal&#39;, label: &#39;PayPal&#39;, kind: &#39;mobile&#39; },
-          { re: /cash\s*app/i, id: &#39;cashapp&#39;, label: &#39;Cash App&#39;, kind: &#39;mobile&#39; },
-          { re: /zelle/i, id: &#39;zelle&#39;, label: &#39;Zelle&#39;, kind: &#39;mobile&#39; },
-          { re: /opay/i, id: &#39;opay&#39;, label: &#39;OPay&#39;, kind: &#39;mobile&#39; },
-          { re: /mtn\s*momo/i, id: &#39;mtn&#39;, label: &#39;MTN MoMo&#39;, kind: &#39;mobile&#39; },
-          { re: /airtel\s*money/i, id: &#39;airtel&#39;, label: &#39;Airtel Money&#39;, kind: &#39;mobile&#39; }
+          { re: /telebirr|ቴሌብር/i, id: 'telebirr', label: 'Telebirr', kind: 'mobile' },
+          { re: /m-?pesa|safaricom|vodacom/i, id: 'mpesa', label: 'M-Pesa', kind: 'mobile' },
+          { re: /\bcbe\b|commercial bank of ethiopia|account\s*1000/i, id: 'cbe', label: 'CBE', kind: 'bank' },
+          { re: /cbe\s*birr/i, id: 'cbebirr', label: 'CBE Birr', kind: 'mobile' },
+          { re: /ahadu/i, id: 'ahadu', label: 'Ahadu Bank', kind: 'bank' },
+          { re: /awash/i, id: 'awash', label: 'Awash Bank', kind: 'bank' },
+          { re: /dashen|amole/i, id: 'dashen', label: 'Dashen Bank', kind: 'bank' },
+          { re: /abyssinia|\bboa\b/i, id: 'abyssinia', label: 'Abyssinia Bank', kind: 'bank' },
+          { re: /zemen/i, id: 'zemen', label: 'Zemen Bank', kind: 'bank' },
+          { re: /coop|cooperative bank|ebirr/i, id: 'coop', label: 'Coopbank / eBirr', kind: 'bank' },
+          { re: /binance/i, id: 'binance', label: 'Binance', kind: 'crypto' },
+          { re: /bybit/i, id: 'bybit', label: 'Bybit', kind: 'crypto' },
+          { re: /okx/i, id: 'okx', label: 'OKX', kind: 'crypto' },
+          { re: /coinbase/i, id: 'coinbase', label: 'Coinbase', kind: 'crypto' },
+          { re: /trust\s*wallet/i, id: 'trustwallet', label: 'Trust Wallet', kind: 'crypto' },
+          { re: /metamask/i, id: 'metamask', label: 'MetaMask', kind: 'crypto' },
+          { re: /al\s?rajhi/i, id: 'alrajhi', label: 'Al Rajhi Bank', kind: 'bank' },
+          { re: /stc\s?pay/i, id: 'stcpay', label: 'STC Pay', kind: 'mobile' },
+          { re: /urpay/i, id: 'urpay', label: 'urpay', kind: 'mobile' },
+          { re: /emirates\s?nbd/i, id: 'enbd', label: 'Emirates NBD', kind: 'bank' },
+          { re: /revolut/i, id: 'revolut', label: 'Revolut', kind: 'bank' },
+          { re: /monzo/i, id: 'monzo', label: 'Monzo', kind: 'bank' },
+          { re: /\bwise\b/i, id: 'wise', label: 'Wise', kind: 'bank' },
+          { re: /chase/i, id: 'chase', label: 'Chase', kind: 'bank' },
+          { re: /paypal/i, id: 'paypal', label: 'PayPal', kind: 'mobile' },
+          { re: /cash\s*app/i, id: 'cashapp', label: 'Cash App', kind: 'mobile' },
+          { re: /zelle/i, id: 'zelle', label: 'Zelle', kind: 'mobile' },
+          { re: /opay/i, id: 'opay', label: 'OPay', kind: 'mobile' },
+          { re: /mtn\s*momo/i, id: 'mtn', label: 'MTN MoMo', kind: 'mobile' },
+          { re: /airtel\s*money/i, id: 'airtel', label: 'Airtel Money', kind: 'mobile' }
         ];
-        const foundProv = PROVIDERS.find(p =&gt; p.re.test(text));
+        const foundProv = PROVIDERS.find(p => p.re.test(text));
         let walletId = foundProv ? foundProv.id : null;
         let walletLabel = foundProv ? foundProv.label : null;
-        let walletKind = foundProv ? foundProv.kind : &#39;bank&#39;;
+        let walletKind = foundProv ? foundProv.kind : 'bank';
 
         if (!walletId) {
           // Fallback: if crypto token mentioned, label it Crypto Wallet
           if (/\b(USDT|USDC|BTC|ETH|BNB|SOL)\b/i.test(text)) {
-            walletId = &#39;crypto_auto&#39;; walletLabel = &#39;Crypto Wallet&#39;; walletKind = &#39;crypto&#39;;
+            walletId = 'crypto_auto'; walletLabel = 'Crypto Wallet'; walletKind = 'crypto';
           } else {
-            // Try grabbing bank name from start like &quot;MyBank: ...&quot;
+            // Try grabbing bank name from start like "MyBank: ..."
             const prefix = text.match(/^([A-Za-z][A-Za-z0-9\s]{1,22}):\s+/);
-            if (prefix &amp;&amp; !/(dear|you|your|alert|info|confirmed)/i.test(prefix[1])) {
+            if (prefix && !/(dear|you|your|alert|info|confirmed)/i.test(prefix[1])) {
               walletLabel = prefix[1].trim();
-              walletId = &#39;w_&#39; + walletLabel.toLowerCase().replace(/[^a-z0-9]/g, &#39;_&#39;);
+              walletId = 'w_' + walletLabel.toLowerCase().replace(/[^a-z0-9]/g, '_');
             } else {
-              walletId = &#39;detected_bank&#39;; walletLabel = &#39;Bank Alert&#39;; walletKind = &#39;bank&#39;;
+              walletId = 'detected_bank'; walletLabel = 'Bank Alert'; walletKind = 'bank';
             }
           }
         }
 
         const isCredit = /(credited|received|deposited|refund(?:ed)?|cashback|transfer\s+from|sent\s+you|paid\s+you|deposit|salary\s+credit|inward|ተቀብለዋል|ገቢ|ተመልሷል|إيداع|تحويل\s*وارد|استلمت|تم\s*إيداع|umepokea)/i.test(text);
         const isDebit = /(debited|spent|paid\s+to|transferred\s+to|withdrawn|withdrawal|purchase|charged|sent\s+to|payment\s+to|pos\s+purchase|atm\s+withdrawal|ተከፍሏል|ወጪ|ተልኳል|ተቀንሷል|سحب|خصم|شراء|مدفوعات|umetuma)/i.test(text);
-        const type = (isCredit &amp;&amp; !isDebit) ? &#39;income&#39; : (isCredit &amp;&amp; isDebit &amp;&amp; /(credited|received|ተቀብለዋል|إيداع|استلمت)/i.test(text) ? &#39;income&#39; : &#39;expense&#39;);
+        const type = (isCredit && !isDebit) ? 'income' : (isCredit && isDebit && /(credited|received|ተቀብለዋል|إيداع|استلمت)/i.test(text) ? 'income' : 'expense');
 
-        const CUR_CODES = &#39;ETB|Birr|ብር|SAR|AED|QAR|KWD|BHD|OMR|JOD|EGP|USD|EUR|GBP|CAD|AUD|NZD|CHF|JPY|CNY|INR|KES|NGN|GHS|ZAR|UGX|TZS|RWF|TRY|USDT|USDC|BTC|ETH|BNB|SOL|KSh|Shs|ر\\.س|د\\.إ&#39;;
-        const CUR_SYMS = &#39;\\$|€|£|¥|₹|₦|₺|₵&#39;;
+        const CUR_CODES = 'ETB|Birr|ብር|SAR|AED|QAR|KWD|BHD|OMR|JOD|EGP|USD|EUR|GBP|CAD|AUD|NZD|CHF|JPY|CNY|INR|KES|NGN|GHS|ZAR|UGX|TZS|RWF|TRY|USDT|USDC|BTC|ETH|BNB|SOL|KSh|Shs|ر\\.س|د\\.إ';
+        const CUR_SYMS = '\\$|€|£|¥|₹|₦|₺|₵';
         const amtMatch =
-          text.match(new RegExp(`(?:${CUR_CODES})\\s*[:.]?\\s*([0-9][0-9,]*(?:\\.[0-9]{1,8})?)`, &#39;i&#39;))
+          text.match(new RegExp(`(?:${CUR_CODES})\\s*[:.]?\\s*([0-9][0-9,]*(?:\\.[0-9]{1,8})?)`, 'i'))
           || text.match(new RegExp(`(?:${CUR_SYMS})\\s*([0-9][0-9,]*(?:\\.[0-9]{1,2})?)`))
-          || text.match(new RegExp(`([0-9][0-9,]*(?:\\.[0-9]{1,8})?)\\s*(?:${CUR_CODES}|${CUR_SYMS})`, &#39;i&#39;));
+          || text.match(new RegExp(`([0-9][0-9,]*(?:\\.[0-9]{1,8})?)\\s*(?:${CUR_CODES}|${CUR_SYMS})`, 'i'));
         if (!amtMatch) return null;
-        const amount = parseFloat(amtMatch[1].replace(/,/g, &#39;&#39;));
-        if (!amount || amount &lt;= 0) return null;
+        const amount = parseFloat(amtMatch[1].replace(/,/g, ''));
+        if (!amount || amount <= 0) return null;
 
         const balMatch = text.match(/(?:(?:available|current|new|spot|ending)\s+balance|balance(?:\s+is)?|ቀሪ\s*ሂሳብ|الرصيد)[^0-9]{0,20}([0-9][0-9,]*(?:\.[0-9]{1,4})?)/i);
-        const balance = balMatch ? parseFloat(balMatch[1].replace(/,/g, &#39;&#39;)) : null;
+        const balance = balMatch ? parseFloat(balMatch[1].replace(/,/g, '')) : null;
 
         const timeMatch = text.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
-        const time = timeMatch ? `${timeMatch[1].padStart(2, &#39;0&#39;)}:${timeMatch[2]}` : nowTime();
+        const time = timeMatch ? `${timeMatch[1].padStart(2, '0')}:${timeMatch[2]}` : nowTime();
 
         const txMatch = text.match(/(?:transaction\s*(?:number|id)|ref(?:erence)?\s*(?:no|id|#)?|receipt\s*no)[^A-Z0-9]{0,5}([A-Z0-9-]{6,22})/i);
-        const txId = txMatch ? txMatch[1] : &#39;&#39;;
+        const txId = txMatch ? txMatch[1] : '';
 
-        const mMatch = text.match(/(?:transferred\s+[^\n]{1,20}?\bto\b|paid\s+[^\n]{0,20}?\bto\b|sent\s+[^\n]{0,20}?\bto\b|credited\s+with\s+[^\n]{1,20}?\bby\b|received\s+[^\n]{0,20}?\bfrom\b|purchase\s+(?:of\s+[^\n]{1,18}?\s+)?at|spent\s+[^\n]{0,18}?\bat\b|\bfor\b)\s+([A-Za-z0-9\u1200-\u137F\u0600-\u06FF\s.&#39;&amp;-]{2,34}?)(?:\s*\(|\s+on\s+|\s+at\s+\d|\s+ref|\s+bal|\s*\.|,|\n|$)/i);
-        const merchant = mMatch ? mMatch[1].trim() : &#39;&#39;;
+        const mMatch = text.match(/(?:transferred\s+[^\n]{1,20}?\bto\b|paid\s+[^\n]{0,20}?\bto\b|sent\s+[^\n]{0,20}?\bto\b|credited\s+with\s+[^\n]{1,20}?\bby\b|received\s+[^\n]{0,20}?\bfrom\b|purchase\s+(?:of\s+[^\n]{1,18}?\s+)?at|spent\s+[^\n]{0,18}?\bat\b|\bfor\b)\s+([A-Za-z0-9\u1200-\u137F\u0600-\u06FF\s.'&-]{2,34}?)(?:\s*\(|\s+on\s+|\s+at\s+\d|\s+ref|\s+bal|\s*\.|,|\n|$)/i);
+        const merchant = mMatch ? mMatch[1].trim() : '';
 
-        let category = type === &#39;income&#39; ? (walletKind === &#39;crypto&#39; ? &#39;crypto&#39; : &#39;side&#39;) : &#39;other&#39;;
-        const memKey = Object.keys(state.merchantMemory || {}).find(k =&gt; lower.includes(k));
+        let category = type === 'income' ? (walletKind === 'crypto' ? 'crypto' : 'side') : 'other';
+        const memKey = Object.keys(state.merchantMemory || {}).find(k => lower.includes(k));
         if (memKey) category = state.merchantMemory[memKey];
-        else if (type === &#39;income&#39; &amp;&amp; /salary|payroll|ደመወዝ|راتب/i.test(text)) category = &#39;salary&#39;;
-        else if (/coffee|cafe|starbucks|tomoca|kaldi|ቡና|قهوة/i.test(text)) category = &#39;coffee&#39;;
-        else if (/taxi|ride|feres|uber|bolt|careem|fuel|ታክሲ|أوبر/i.test(text)) category = &#39;taxi&#39;;
-        else if (/food|restaurant|albaik|lunch|dinner|ምግብ|مطعم/i.test(text)) category = &#39;food&#39;;
-        else if (/grocery|supermarket|carrefour|አስቤዛ|بقالة/i.test(text)) category = &#39;groceries&#39;;
-        else if (/airtime|data|wifi|internet|telecom|ethio\s*telecom|stc|ካርድ/i.test(text)) category = &#39;telecom&#39;;
-        else if (/rent|ኪራይ|إيجار/i.test(text)) category = &#39;rent&#39;;
+        else if (type === 'income' && /salary|payroll|ደመወዝ|راتب/i.test(text)) category = 'salary';
+        else if (/coffee|cafe|starbucks|tomoca|kaldi|ቡና|قهوة/i.test(text)) category = 'coffee';
+        else if (/taxi|ride|feres|uber|bolt|careem|fuel|ታክሲ|أوبر/i.test(text)) category = 'taxi';
+        else if (/food|restaurant|albaik|lunch|dinner|ምግብ|مطعم/i.test(text)) category = 'food';
+        else if (/grocery|supermarket|carrefour|አስቤዛ|بقالة/i.test(text)) category = 'groceries';
+        else if (/airtime|data|wifi|internet|telecom|ethio\s*telecom|stc|ካርድ/i.test(text)) category = 'telecom';
+        else if (/rent|ኪራይ|إيجار/i.test(text)) category = 'rent';
 
         return {
           walletId, walletLabel, walletKind,
           type, amount, balance, txId, merchant, category,
           date: todayISO(), time,
-          note: merchant ? `${merchant}${txId ? ` (${txId})` : &#39;&#39;}` : (txId || walletLabel)
+          note: merchant ? `${merchant}${txId ? ` (${txId})` : ''}` : (txId || walletLabel)
         };
       }
 
       function addTransaction({ type, amount, category, wallet, date, time, note }) {
         state.transactions.unshift({
-          id: &#39;tx_&#39; + Date.now() + &#39;_&#39; + Math.random().toString(36).slice(2, 6),
+          id: 'tx_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
           type, amount: Number(amount), category, wallet,
           date: date || todayISO(),
           time: time || nowTime(),
-          note: (note || &#39;&#39;).trim()
+          note: (note || '').trim()
         });
         saveState(); renderAll(); showToast(t().savedMsg, false);
       }
 
       function deleteTransaction(id) {
-        const idx = state.transactions.findIndex(x =&gt; x.id === id);
+        const idx = state.transactions.findIndex(x => x.id === id);
         if (idx === -1) return;
         const [removed] = state.transactions.splice(idx, 1);
         lastDeleted = { tx: removed, idx };
@@ -742,284 +742,284 @@
       function renderSevenDayStrip() {
         const activeAll = !state.selectedDate;
         return `
-          &lt;div class=&quot;flex items-center justify-end gap-2&quot;&gt;
-            ${!activeAll ? `&lt;button type=&quot;button&quot; data-pick-day=&quot;ALL&quot; class=&quot;text-[11px] font-bold px-3 py-1.5 rounded-full bg-[var(--surface)] border border-[var(--border)] text-[var(--muted)] hover:text-[var(--fg)] transition cursor-pointer&quot;&gt;✕ ${t().allDays}&lt;/button&gt;` : &#39;&#39;}
-            &lt;label class=&quot;inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full cursor-pointer transition border ${!activeAll ? &#39;bg-[var(--brand)] text-[#07111f] border-transparent shadow-sm&#39; : &#39;bg-[var(--surface)] border-[var(--border)] text-[var(--fg)] hover:border-[var(--brand)]&#39;}&quot;&gt;
-              &lt;span&gt;📅 ${!activeAll ? state.selectedDate : t().pickDate}&lt;/span&gt;
-              &lt;input type=&quot;date&quot; id=&quot;jump-date-input&quot; value=&quot;${state.selectedDate || todayISO()}&quot; class=&quot;sr-only&quot; /&gt;
-            &lt;/label&gt;
-          &lt;/div&gt;`;
+          <div class="flex items-center justify-end gap-2">
+            ${!activeAll ? `<button type="button" data-pick-day="ALL" class="text-[11px] font-bold px-3 py-1.5 rounded-full bg-[var(--surface)] border border-[var(--border)] text-[var(--muted)] hover:text-[var(--fg)] transition cursor-pointer">✕ ${t().allDays}</button>` : ''}
+            <label class="inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full cursor-pointer transition border ${!activeAll ? 'bg-[var(--brand)] text-[#07111f] border-transparent shadow-sm' : 'bg-[var(--surface)] border-[var(--border)] text-[var(--fg)] hover:border-[var(--brand)]'}">
+              <span>📅 ${!activeAll ? state.selectedDate : t().pickDate}</span>
+              <input type="date" id="jump-date-input" value="${state.selectedDate || todayISO()}" class="sr-only" />
+            </label>
+          </div>`;
       }
 
       function bindDayStripEvents(container) {
-        container.querySelectorAll(&#39;[data-pick-day]&#39;).forEach(btn =&gt; btn.addEventListener(&#39;click&#39;, () =&gt; {
-          state.selectedDate = btn.dataset.pickDay === &#39;ALL&#39; ? null : btn.dataset.pickDay;
+        container.querySelectorAll('[data-pick-day]').forEach(btn => btn.addEventListener('click', () => {
+          state.selectedDate = btn.dataset.pickDay === 'ALL' ? null : btn.dataset.pickDay;
           saveState(); renderAll();
         }));
-        const jump = container.querySelector(&#39;#jump-date-input&#39;);
+        const jump = container.querySelector('#jump-date-input');
         if (jump) {
-          jump.addEventListener(&#39;change&#39;, (e) =&gt; {
+          jump.addEventListener('change', (e) => {
             if (e.target.value) { state.selectedDate = e.target.value; saveState(); renderAll(); }
           });
         }
       }
 
       function renderTxRow(tx) {
-        const cat = catObj(tx.category), isInc = tx.type === &#39;income&#39;;
+        const cat = catObj(tx.category), isInc = tx.type === 'income';
         const w = walletObj(tx.wallet);
         return `
-          &lt;div class=&quot;flex items-center justify-between gap-3 py-3 border-b border-[var(--border)] last:border-b-0&quot;&gt;
-            &lt;div class=&quot;flex items-center gap-3 min-w-0&quot;&gt;
-              &lt;div class=&quot;w-10 h-10 rounded-2xl flex items-center justify-center shrink-0&quot; style=&quot;background: color-mix(in srgb, var(${cat.colorVar}) 15%, transparent); color: var(${cat.colorVar});&quot;&gt;
+          <div class="flex items-center justify-between gap-3 py-3 border-b border-[var(--border)] last:border-b-0">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0" style="background: color-mix(in srgb, var(${cat.colorVar}) 15%, transparent); color: var(${cat.colorVar});">
                 ${ICONS[tx.category] || ICONS.other}
-              &lt;/div&gt;
-              &lt;div class=&quot;min-w-0&quot;&gt;
-                &lt;div class=&quot;text-sm font-bold truncate&quot;&gt;${esc(tx.note || catName(tx.category))}&lt;/div&gt;
-                &lt;div class=&quot;text-[11px] text-[var(--muted)] truncate mt-0.5&quot;&gt;
-                  ${catName(tx.category)} · &lt;span class=&quot;font-semibold text-[var(--fg)]/80&quot;&gt;${esc(w.label)}&lt;/span&gt; · ${esc(tx.date)}${tx.time ? ` &lt;span class=&quot;font-mono opacity-80&quot;&gt;${esc(tx.time)}&lt;/span&gt;` : &#39;&#39;}
-                &lt;/div&gt;
-              &lt;/div&gt;
-            &lt;/div&gt;
-            &lt;div class=&quot;flex items-center gap-1.5 shrink-0&quot;&gt;
-              &lt;span class=&quot;text-sm font-extrabold tabular-nums ${isInc ? &#39;text-[var(--success)]&#39; : &#39;&#39;}&quot;&gt;${isInc ? &#39;+&#39; : &#39;-&#39;}${fmt(tx.amount)}&lt;/span&gt;
-              &lt;button type=&quot;button&quot; data-del-id=&quot;${esc(tx.id)}&quot; aria-label=&quot;${t().delete}&quot; class=&quot;p-1.5 rounded-lg text-[var(--muted)] hover:text-[var(--error)] hover:bg-[var(--surface-2)] cursor-pointer&quot;&gt;
-                &lt;svg width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;&lt;path d=&quot;M3 6h18&quot;/&gt;&lt;path d=&quot;M8 6V4h8v2&quot;/&gt;&lt;path d=&quot;M19 6l-1 14H6L5 6&quot;/&gt;&lt;/svg&gt;
-              &lt;/button&gt;
-            &lt;/div&gt;
-          &lt;/div&gt;`;
+              </div>
+              <div class="min-w-0">
+                <div class="text-sm font-bold truncate">${esc(tx.note || catName(tx.category))}</div>
+                <div class="text-[11px] text-[var(--muted)] truncate mt-0.5">
+                  ${catName(tx.category)} · <span class="font-semibold text-[var(--fg)]/80">${esc(w.label)}</span> · ${esc(tx.date)}${tx.time ? ` <span class="font-mono opacity-80">${esc(tx.time)}</span>` : ''}
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span class="text-sm font-extrabold tabular-nums ${isInc ? 'text-[var(--success)]' : ''}">${isInc ? '+' : '-'}${fmt(tx.amount)}</span>
+              <button type="button" data-del-id="${esc(tx.id)}" aria-label="${t().delete}" class="p-1.5 rounded-lg text-[var(--muted)] hover:text-[var(--error)] hover:bg-[var(--surface-2)] cursor-pointer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>
+              </button>
+            </div>
+          </div>`;
       }
 
       function buildDonutSVG(entries, total) {
         const size = 144, stroke = 17, r = (size - stroke) / 2, cx = size / 2, cy = size / 2, circ = 2 * Math.PI * r;
-        if (!entries.length || total &lt;= 0) {
-          return `&lt;svg width=&quot;${size}&quot; height=&quot;${size}&quot; viewBox=&quot;0 0 ${size} ${size}&quot; class=&quot;shrink-0&quot;&gt;&lt;circle cx=&quot;${cx}&quot; cy=&quot;${cy}&quot; r=&quot;${r}&quot; fill=&quot;none&quot; stroke=&quot;var(--border)&quot; stroke-width=&quot;${stroke}&quot;/&gt;&lt;text x=&quot;${cx}&quot; y=&quot;${cy + 5}&quot; text-anchor=&quot;middle&quot; fill=&quot;var(--muted)&quot; font-size=&quot;13&quot;&gt;0&lt;/text&gt;&lt;/svg&gt;`;
+        if (!entries.length || total <= 0) {
+          return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" class="shrink-0"><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--border)" stroke-width="${stroke}"/><text x="${cx}" y="${cy + 5}" text-anchor="middle" fill="var(--muted)" font-size="13">0</text></svg>`;
         }
         let off = 0;
-        const arcs = entries.map(item =&gt; {
+        const arcs = entries.map(item => {
           const dash = Math.max((item.total / total) * circ, 2);
-          const s = `&lt;circle cx=&quot;${cx}&quot; cy=&quot;${cy}&quot; r=&quot;${r}&quot; fill=&quot;none&quot; stroke=&quot;var(${catObj(item.id).colorVar})&quot; stroke-width=&quot;${stroke}&quot; stroke-dasharray=&quot;${dash} ${circ - dash}&quot; stroke-dashoffset=&quot;${-off}&quot; transform=&quot;rotate(-90 ${cx} ${cy})&quot; /&gt;`;
+          const s = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(${catObj(item.id).colorVar})" stroke-width="${stroke}" stroke-dasharray="${dash} ${circ - dash}" stroke-dashoffset="${-off}" transform="rotate(-90 ${cx} ${cy})" />`;
           off += dash; return s;
-        }).join(&#39;&#39;);
-        return `&lt;svg width=&quot;${size}&quot; height=&quot;${size}&quot; viewBox=&quot;0 0 ${size} ${size}&quot; class=&quot;shrink-0&quot;&gt;
-          &lt;circle cx=&quot;${cx}&quot; cy=&quot;${cy}&quot; r=&quot;${r}&quot; fill=&quot;none&quot; stroke=&quot;var(--border)&quot; stroke-width=&quot;${stroke}&quot; opacity=&quot;0.28&quot;/&gt;
+        }).join('');
+        return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" class="shrink-0">
+          <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--border)" stroke-width="${stroke}" opacity="0.28"/>
           ${arcs}
-          &lt;text x=&quot;${cx}&quot; y=&quot;${cy - 4}&quot; text-anchor=&quot;middle&quot; fill=&quot;var(--muted)&quot; font-size=&quot;10&quot;&gt;${t().expense}&lt;/text&gt;
-          &lt;text x=&quot;${cx}&quot; y=&quot;${cy + 14}&quot; text-anchor=&quot;middle&quot; fill=&quot;var(--fg)&quot; font-size=&quot;13&quot; font-weight=&quot;800&quot;&gt;${Math.round(total).toLocaleString()}&lt;/text&gt;
-        &lt;/svg&gt;`;
+          <text x="${cx}" y="${cy - 4}" text-anchor="middle" fill="var(--muted)" font-size="10">${t().expense}</text>
+          <text x="${cx}" y="${cy + 14}" text-anchor="middle" fill="var(--fg)" font-size="13" font-weight="800">${Math.round(total).toLocaleString()}</text>
+        </svg>`;
       }
 
       function renderChrome() {
-        const isRtl = state.lang === &#39;ar&#39;;
+        const isRtl = state.lang === 'ar';
         document.documentElement.lang = state.lang;
-        document.documentElement.dir = isRtl ? &#39;rtl&#39; : &#39;ltr&#39;;
-        document.documentElement.classList.toggle(&#39;dark&#39;, state.theme === &#39;dark&#39;);
+        document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
+        document.documentElement.classList.toggle('dark', state.theme === 'dark');
 
-        document.getElementById(&#39;brand-logo-desktop&#39;).innerHTML = brandLogoSVG(40);
-        document.getElementById(&#39;brand-logo-mobile&#39;).innerHTML = brandLogoSVG(34);
-        document.getElementById(&#39;app-tagline-desktop&#39;).textContent = t().tagline;
-        document.getElementById(&#39;sidebar-add-label&#39;).textContent = t().fab;
-        document.getElementById(&#39;desktop-page-title&#39;).textContent = t().tabs[activeTab];
-        document.getElementById(&#39;desktop-page-sub&#39;).textContent = t().tagline;
-        document.getElementById(&#39;lang-select&#39;).value = state.lang;
-        document.getElementById(&#39;currency-select&#39;).value = state.currency;
-        document.getElementById(&#39;sidebar-plan-badge&#39;).textContent = state.isPro ? &#39;PRO ACTIVE&#39; : &#39;FREE PLAN&#39;;
-        document.getElementById(&#39;sidebar-plan-sub&#39;).textContent = t().proSub;
-        document.getElementById(&#39;mobile-pro-btn&#39;).textContent = state.isPro ? &#39;PRO ★&#39; : &#39;FREE&#39;;
+        document.getElementById('brand-logo-desktop').innerHTML = brandLogoSVG(40);
+        document.getElementById('brand-logo-mobile').innerHTML = brandLogoSVG(34);
+        document.getElementById('app-tagline-desktop').textContent = t().tagline;
+        document.getElementById('sidebar-add-label').textContent = t().fab;
+        document.getElementById('desktop-page-title').textContent = t().tabs[activeTab];
+        document.getElementById('desktop-page-sub').textContent = t().tagline;
+        document.getElementById('lang-select').value = state.lang;
+        document.getElementById('currency-select').value = state.currency;
+        document.getElementById('sidebar-plan-badge').textContent = state.isPro ? 'PRO ACTIVE' : 'FREE PLAN';
+        document.getElementById('sidebar-plan-sub').textContent = t().proSub;
+        document.getElementById('mobile-pro-btn').textContent = state.isPro ? 'PRO ★' : 'FREE';
 
-        document.getElementById(&#39;theme-icon&#39;).innerHTML = state.theme === &#39;dark&#39;
-          ? &#39;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;5&quot;/&gt;&lt;path d=&quot;M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42&quot;/&gt;&#39;
-          : &#39;&lt;path d=&quot;M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z&quot;/&gt;&#39;;
+        document.getElementById('theme-icon').innerHTML = state.theme === 'dark'
+          ? '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
 
-        const navOrder = [&#39;overview&#39;, &#39;history&#39;, &#39;sms&#39;, &#39;budgets&#39;, &#39;goals&#39;];
-        document.getElementById(&#39;sidebar-nav&#39;).innerHTML = navOrder.map(id =&gt; {
+        const navOrder = ['overview', 'history', 'sms', 'budgets', 'goals'];
+        document.getElementById('sidebar-nav').innerHTML = navOrder.map(id => {
           const active = id === activeTab;
-          return `&lt;button type=&quot;button&quot; data-tab=&quot;${id}&quot; class=&quot;w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl text-sm transition cursor-pointer ${
-            active ? &#39;bg-[var(--brand-soft)] text-[var(--brand)] font-bold&#39; : &#39;text-[var(--muted)] hover:bg-[var(--surface-2)] hover:text-[var(--fg)] font-medium&#39;
-          }&quot;&gt;${NAV_ICONS[id]}&lt;span class=&quot;truncate&quot;&gt;${t().tabs[id]}&lt;/span&gt;&lt;/button&gt;`;
-        }).join(&#39;&#39;);
+          return `<button type="button" data-tab="${id}" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl text-sm transition cursor-pointer ${
+            active ? 'bg-[var(--brand-soft)] text-[var(--brand)] font-bold' : 'text-[var(--muted)] hover:bg-[var(--surface-2)] hover:text-[var(--fg)] font-medium'
+          }">${NAV_ICONS[id]}<span class="truncate">${t().tabs[id]}</span></button>`;
+        }).join('');
 
-        const bottomLeft = [&#39;overview&#39;, &#39;history&#39;], bottomRight = [&#39;sms&#39;, &#39;budgets&#39;];
-        const navBtn = id =&gt; {
+        const bottomLeft = ['overview', 'history'], bottomRight = ['sms', 'budgets'];
+        const navBtn = id => {
           const active = id === activeTab;
-          return `&lt;button type=&quot;button&quot; data-tab=&quot;${id}&quot; class=&quot;flex flex-col items-center gap-0.5 text-[10px] font-bold px-2.5 py-1 rounded-xl cursor-pointer ${active ? &#39;text-[var(--brand)]&#39; : &#39;text-[var(--muted)]&#39;}&quot;&gt;${NAV_ICONS[id]}&lt;span class=&quot;truncate max-w-[66px]&quot;&gt;${t().tabs[id]}&lt;/span&gt;&lt;/button&gt;`;
+          return `<button type="button" data-tab="${id}" class="flex flex-col items-center gap-0.5 text-[10px] font-bold px-2.5 py-1 rounded-xl cursor-pointer ${active ? 'text-[var(--brand)]' : 'text-[var(--muted)]'}">${NAV_ICONS[id]}<span class="truncate max-w-[66px]">${t().tabs[id]}</span></button>`;
         };
-        document.getElementById(&#39;mobile-bottom-nav&#39;).innerHTML =
-          bottomLeft.map(navBtn).join(&#39;&#39;) +
-          `&lt;button type=&quot;button&quot; id=&quot;mobile-fab-btn&quot; class=&quot;btn-primary w-12 h-12 rounded-2xl flex items-center justify-center -mt-4 cursor-pointer&quot;&gt;&lt;svg width=&quot;22&quot; height=&quot;22&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.6&quot;&gt;&lt;path d=&quot;M12 5v14M5 12h14&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;` +
-          bottomRight.map(navBtn).join(&#39;&#39;);
+        document.getElementById('mobile-bottom-nav').innerHTML =
+          bottomLeft.map(navBtn).join('') +
+          `<button type="button" id="mobile-fab-btn" class="btn-primary w-12 h-12 rounded-2xl flex items-center justify-center -mt-4 cursor-pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></button>` +
+          bottomRight.map(navBtn).join('');
 
-        document.querySelectorAll(&#39;[data-tab]&#39;).forEach(btn =&gt; btn.addEventListener(&#39;click&#39;, () =&gt; switchTab(btn.dataset.tab)));
-        document.getElementById(&#39;mobile-fab-btn&#39;)?.addEventListener(&#39;click&#39;, openAddModal);
+        document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+        document.getElementById('mobile-fab-btn')?.addEventListener('click', openAddModal);
       }
 
       function renderOverview() {
         const displayTxs = state.selectedDate
-          ? scopedTxs().filter(tx =&gt; tx.date === state.selectedDate)
+          ? scopedTxs().filter(tx => tx.date === state.selectedDate)
           : getMonthTxs();
         const stats = computeTotals(displayTxs);
         const allWalletBal = computeTotals(scopedTxs()).byWallet;
         const leftDays = daysLeftInMonth();
-        const safeDaily = stats.balance &gt; 0 ? Math.floor(stats.balance / leftDays) : 0;
-        const savRate = stats.income &gt; 0 ? Math.round(((stats.income - stats.expense) / stats.income) * 100) : 0;
-        const recent = [...displayTxs].sort((a, b) =&gt; (b.date || &#39;&#39;).localeCompare(a.date || &#39;&#39;) || (b.time || &#39;&#39;).localeCompare(a.time || &#39;&#39;) || b.id.localeCompare(a.id)).slice(0, 6);
+        const safeDaily = stats.balance > 0 ? Math.floor(stats.balance / leftDays) : 0;
+        const savRate = stats.income > 0 ? Math.round(((stats.income - stats.expense) / stats.income) * 100) : 0;
+        const recent = [...displayTxs].sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.time || '').localeCompare(a.time || '') || b.id.localeCompare(a.id)).slice(0, 6);
 
-        const c = document.getElementById(&#39;view-overview&#39;);
+        const c = document.getElementById('view-overview');
         c.innerHTML = `
           ${renderSevenDayStrip()}
 
-          &lt;section class=&quot;grid grid-cols-1 lg:grid-cols-5 gap-4&quot;&gt;
-            &lt;div class=&quot;lg:col-span-3 hero-card rounded-3xl p-6 flex flex-col justify-between gap-5&quot;&gt;
-              &lt;div class=&quot;flex items-start justify-between gap-3&quot;&gt;
-                &lt;div&gt;
-                  &lt;div class=&quot;text-xs font-semibold text-sky-100/75 uppercase tracking-wider&quot;&gt;
+          <section class="grid grid-cols-1 lg:grid-cols-5 gap-4">
+            <div class="lg:col-span-3 hero-card rounded-3xl p-6 flex flex-col justify-between gap-5">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <div class="text-xs font-semibold text-sky-100/75 uppercase tracking-wider">
                     ${state.selectedDate ? t().selectedDaySummary(state.selectedDate) : t().remaining}
-                  &lt;/div&gt;
-                  &lt;div class=&quot;text-3xl sm:text-4xl font-extrabold tabular-nums tracking-tight mt-1.5&quot;&gt;${fmt(stats.balance)}&lt;/div&gt;
-                &lt;/div&gt;
-                &lt;span class=&quot;text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-white/15 text-cyan-300 border border-cyan-300/30 shrink-0&quot;&gt;
+                  </div>
+                  <div class="text-3xl sm:text-4xl font-extrabold tabular-nums tracking-tight mt-1.5">${fmt(stats.balance)}</div>
+                </div>
+                <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-white/15 text-cyan-300 border border-cyan-300/30 shrink-0">
                   ${t().savingsRate} ${savRate}%
-                &lt;/span&gt;
-              &lt;/div&gt;
+                </span>
+              </div>
 
-              &lt;div class=&quot;grid grid-cols-2 gap-3&quot;&gt;
-                &lt;div class=&quot;rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10 p-3&quot;&gt;
-                  &lt;div class=&quot;text-[11px] text-sky-100/75&quot;&gt;${t().income}&lt;/div&gt;
-                  &lt;div class=&quot;text-base sm:text-lg font-extrabold tabular-nums text-emerald-300 mt-0.5&quot;&gt;+${fmt(stats.income)}&lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10 p-3&quot;&gt;
-                  &lt;div class=&quot;text-[11px] text-sky-100/75&quot;&gt;${t().expense}&lt;/div&gt;
-                  &lt;div class=&quot;text-base sm:text-lg font-extrabold tabular-nums text-white mt-0.5&quot;&gt;-${fmt(stats.expense)}&lt;/div&gt;
-                &lt;/div&gt;
-              &lt;/div&gt;
+              <div class="grid grid-cols-2 gap-3">
+                <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10 p-3">
+                  <div class="text-[11px] text-sky-100/75">${t().income}</div>
+                  <div class="text-base sm:text-lg font-extrabold tabular-nums text-emerald-300 mt-0.5">+${fmt(stats.income)}</div>
+                </div>
+                <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10 p-3">
+                  <div class="text-[11px] text-sky-100/75">${t().expense}</div>
+                  <div class="text-base sm:text-lg font-extrabold tabular-nums text-white mt-0.5">-${fmt(stats.expense)}</div>
+                </div>
+              </div>
 
-              &lt;div class=&quot;flex items-center justify-between gap-2 pt-1&quot;&gt;
-                &lt;div class=&quot;flex gap-2&quot;&gt;
-                  &lt;button type=&quot;button&quot; id=&quot;qa-add&quot; class=&quot;btn-primary px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer&quot;&gt;+ ${t().fab}&lt;/button&gt;
-                  &lt;button type=&quot;button&quot; id=&quot;qa-sms&quot; class=&quot;px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition cursor-pointer&quot;&gt;SMS / Crypto&lt;/button&gt;
-                &lt;/div&gt;
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <div class="flex gap-2">
+                  <button type="button" id="qa-add" class="btn-primary px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">+ ${t().fab}</button>
+                  <button type="button" id="qa-sms" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition cursor-pointer">SMS / Crypto</button>
+                </div>
                 ${!state.selectedDate ? `
-                &lt;div class=&quot;text-end&quot;&gt;
-                  &lt;div class=&quot;text-[10px] text-sky-100/70&quot;&gt;${t().safeDaily}&lt;/div&gt;
-                  &lt;div class=&quot;text-xs font-bold text-cyan-300 tabular-nums&quot;&gt;${fmt(safeDaily)} · ${t().daysLeft(leftDays)}&lt;/div&gt;
-                &lt;/div&gt;` : &#39;&#39;}
-              &lt;/div&gt;
-            &lt;/div&gt;
+                <div class="text-end">
+                  <div class="text-[10px] text-sky-100/70">${t().safeDaily}</div>
+                  <div class="text-xs font-bold text-cyan-300 tabular-nums">${fmt(safeDaily)} · ${t().daysLeft(leftDays)}</div>
+                </div>` : ''}
+              </div>
+            </div>
 
-            &lt;!-- Only Active / Auto-Detected Wallets --&gt;
-            &lt;div class=&quot;lg:col-span-2 bento-card rounded-3xl p-5 flex flex-col justify-between gap-3&quot;&gt;
-              &lt;div class=&quot;flex items-center justify-between gap-2&quot;&gt;
-                &lt;h2 class=&quot;text-sm font-extrabold&quot;&gt;${t().walletsTitle}&lt;/h2&gt;
-                &lt;button type=&quot;button&quot; id=&quot;ov-manage-wallets&quot; class=&quot;text-[11px] font-bold text-[var(--brand)] hover:underline cursor-pointer&quot;&gt;+ Add&lt;/button&gt;
-              &lt;/div&gt;
-              &lt;div class=&quot;space-y-2 max-h-44 overflow-y-auto&quot;&gt;
-                ${getWallets().map(w =&gt; `
-                  &lt;div class=&quot;flex items-center justify-between bg-[var(--surface-2)] rounded-2xl px-3.5 py-2 text-sm gap-2&quot;&gt;
-                    &lt;div class=&quot;min-w-0 flex items-center gap-2&quot;&gt;
-                      &lt;span class=&quot;w-2 h-2 rounded-full shrink-0 ${w.kind === &#39;crypto&#39; ? &#39;bg-amber-400&#39; : (w.kind === &#39;mobile&#39; ? &#39;bg-[var(--cyan)]&#39; : (w.kind === &#39;cash&#39; ? &#39;bg-emerald-400&#39; : &#39;bg-sky-500&#39;))}&quot;&gt;&lt;/span&gt;
-                      &lt;span class=&quot;font-bold truncate&quot;&gt;${esc(w.label)}&lt;/span&gt;
-                    &lt;/div&gt;
-                    &lt;span class=&quot;font-extrabold tabular-nums shrink-0 ${(allWalletBal[w.id] || 0) &lt; 0 ? &#39;text-[var(--error)]&#39; : &#39;&#39;}&quot;&gt;${fmt(allWalletBal[w.id] || 0)}&lt;/span&gt;
-                  &lt;/div&gt;`).join(&#39;&#39;)}
-              &lt;/div&gt;
-              &lt;p class=&quot;text-[11px] text-[var(--muted)] leading-snug&quot;&gt;${t().walletsHint}&lt;/p&gt;
-            &lt;/div&gt;
-          &lt;/section&gt;
+            <!-- Only Active / Auto-Detected Wallets -->
+            <div class="lg:col-span-2 bento-card rounded-3xl p-5 flex flex-col justify-between gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="text-sm font-extrabold">${t().walletsTitle}</h2>
+                <button type="button" id="ov-manage-wallets" class="text-[11px] font-bold text-[var(--brand)] hover:underline cursor-pointer">+ Add</button>
+              </div>
+              <div class="space-y-2 max-h-44 overflow-y-auto">
+                ${getWallets().map(w => `
+                  <div class="flex items-center justify-between bg-[var(--surface-2)] rounded-2xl px-3.5 py-2 text-sm gap-2">
+                    <div class="min-w-0 flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full shrink-0 ${w.kind === 'crypto' ? 'bg-amber-400' : (w.kind === 'mobile' ? 'bg-[var(--cyan)]' : (w.kind === 'cash' ? 'bg-emerald-400' : 'bg-sky-500'))}"></span>
+                      <span class="font-bold truncate">${esc(w.label)}</span>
+                    </div>
+                    <span class="font-extrabold tabular-nums shrink-0 ${(allWalletBal[w.id] || 0) < 0 ? 'text-[var(--error)]' : ''}">${fmt(allWalletBal[w.id] || 0)}</span>
+                  </div>`).join('')}
+              </div>
+              <p class="text-[11px] text-[var(--muted)] leading-snug">${t().walletsHint}</p>
+            </div>
+          </section>
 
-          &lt;section class=&quot;grid grid-cols-1 lg:grid-cols-2 gap-4&quot;&gt;
-            &lt;div class=&quot;bento-card rounded-3xl p-5 space-y-4&quot;&gt;
-              &lt;h2 class=&quot;text-sm font-extrabold&quot;&gt;${t().whereMoneyWent}&lt;/h2&gt;
-              &lt;div class=&quot;flex flex-col sm:flex-row items-center gap-5&quot;&gt;
+          <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="bento-card rounded-3xl p-5 space-y-4">
+              <h2 class="text-sm font-extrabold">${t().whereMoneyWent}</h2>
+              <div class="flex flex-col sm:flex-row items-center gap-5">
                 ${buildDonutSVG(stats.catEntries, stats.expense)}
-                &lt;div class=&quot;w-full space-y-2.5 min-w-0&quot;&gt;
-                  ${stats.catEntries.length ? stats.catEntries.slice(0, 5).map(item =&gt; `
-                    &lt;div class=&quot;space-y-1&quot;&gt;
-                      &lt;div class=&quot;flex items-center justify-between text-xs gap-2&quot;&gt;
-                        &lt;span class=&quot;flex items-center gap-1.5 truncate&quot;&gt;
-                          &lt;span class=&quot;w-2.5 h-2.5 rounded-full shrink-0&quot; style=&quot;background: var(${catObj(item.id).colorVar});&quot;&gt;&lt;/span&gt;
-                          &lt;span class=&quot;truncate font-semibold&quot;&gt;${catName(item.id)}&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span class=&quot;font-bold tabular-nums shrink-0&quot;&gt;${fmt(item.total)} (${item.pct}%)&lt;/span&gt;
-                      &lt;/div&gt;
-                      &lt;div class=&quot;h-1.5 rounded-full bg-[var(--surface-2)] overflow-hidden&quot;&gt;
-                        &lt;div class=&quot;h-full rounded-full&quot; style=&quot;width:${Math.max(item.pct, 3)}%; background: var(${catObj(item.id).colorVar});&quot;&gt;&lt;/div&gt;
-                      &lt;/div&gt;
-                    &lt;/div&gt;`).join(&#39;&#39;) : `&lt;p class=&quot;text-xs text-[var(--muted)]&quot;&gt;${t().noExpenseYet}&lt;/p&gt;`}
-                &lt;/div&gt;
-              &lt;/div&gt;
-            &lt;/div&gt;
+                <div class="w-full space-y-2.5 min-w-0">
+                  ${stats.catEntries.length ? stats.catEntries.slice(0, 5).map(item => `
+                    <div class="space-y-1">
+                      <div class="flex items-center justify-between text-xs gap-2">
+                        <span class="flex items-center gap-1.5 truncate">
+                          <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: var(${catObj(item.id).colorVar});"></span>
+                          <span class="truncate font-semibold">${catName(item.id)}</span>
+                        </span>
+                        <span class="font-bold tabular-nums shrink-0">${fmt(item.total)} (${item.pct}%)</span>
+                      </div>
+                      <div class="h-1.5 rounded-full bg-[var(--surface-2)] overflow-hidden">
+                        <div class="h-full rounded-full" style="width:${Math.max(item.pct, 3)}%; background: var(${catObj(item.id).colorVar});"></div>
+                      </div>
+                    </div>`).join('') : `<p class="text-xs text-[var(--muted)]">${t().noExpenseYet}</p>`}
+                </div>
+              </div>
+            </div>
 
-            &lt;div class=&quot;bento-card rounded-3xl p-5&quot;&gt;
-              &lt;div class=&quot;flex items-center justify-between mb-2&quot;&gt;
-                &lt;h2 class=&quot;text-sm font-extrabold&quot;&gt;${state.selectedDate ? state.selectedDate : t().recent}&lt;/h2&gt;
-                &lt;button type=&quot;button&quot; id=&quot;see-all-btn&quot; class=&quot;text-xs font-bold text-[var(--brand)] hover:underline cursor-pointer&quot;&gt;${t().seeAll}&lt;/button&gt;
-              &lt;/div&gt;
-              ${recent.length ? recent.map(renderTxRow).join(&#39;&#39;) : `&lt;p class=&quot;text-sm text-[var(--muted)] py-8 text-center&quot;&gt;${state.selectedDate ? t().noDayTx : t().emptyHistory}&lt;/p&gt;`}
-            &lt;/div&gt;
-          &lt;/section&gt;
+            <div class="bento-card rounded-3xl p-5">
+              <div class="flex items-center justify-between mb-2">
+                <h2 class="text-sm font-extrabold">${state.selectedDate ? state.selectedDate : t().recent}</h2>
+                <button type="button" id="see-all-btn" class="text-xs font-bold text-[var(--brand)] hover:underline cursor-pointer">${t().seeAll}</button>
+              </div>
+              ${recent.length ? recent.map(renderTxRow).join('') : `<p class="text-sm text-[var(--muted)] py-8 text-center">${state.selectedDate ? t().noDayTx : t().emptyHistory}</p>`}
+            </div>
+          </section>
         `;
 
         bindDayStripEvents(c);
-        c.querySelector(&#39;#qa-add&#39;).addEventListener(&#39;click&#39;, openAddModal);
-        c.querySelector(&#39;#qa-sms&#39;).addEventListener(&#39;click&#39;, () =&gt; switchTab(&#39;sms&#39;));
-        c.querySelector(&#39;#ov-manage-wallets&#39;).addEventListener(&#39;click&#39;, () =&gt; { renderAccountsModal(); openModal(&#39;accounts-modal&#39;); });
-        c.querySelector(&#39;#see-all-btn&#39;).addEventListener(&#39;click&#39;, () =&gt; switchTab(&#39;history&#39;));
-        c.querySelectorAll(&#39;[data-del-id]&#39;).forEach(b =&gt; b.addEventListener(&#39;click&#39;, () =&gt; deleteTransaction(b.dataset.delId)));
+        c.querySelector('#qa-add').addEventListener('click', openAddModal);
+        c.querySelector('#qa-sms').addEventListener('click', () => switchTab('sms'));
+        c.querySelector('#ov-manage-wallets').addEventListener('click', () => { renderAccountsModal(); openModal('accounts-modal'); });
+        c.querySelector('#see-all-btn').addEventListener('click', () => switchTab('history'));
+        c.querySelectorAll('[data-del-id]').forEach(b => b.addEventListener('click', () => deleteTransaction(b.dataset.delId)));
       }
 
       function renderHistory() {
-        const c = document.getElementById(&#39;view-history&#39;);
+        const c = document.getElementById('view-history');
         const q = historyFilter.query.trim().toLowerCase();
         const filtered = [...scopedTxs()]
-          .filter(tx =&gt; !state.selectedDate || tx.date === state.selectedDate)
-          .filter(tx =&gt; historyFilter.type === &#39;all&#39; || tx.type === historyFilter.type)
-          .filter(tx =&gt; historyFilter.category === &#39;all&#39; || tx.category === historyFilter.category)
-          .filter(tx =&gt; !q || `${tx.note || &#39;&#39;} ${catName(tx.category)} ${walletName(tx.wallet)} ${tx.date || &#39;&#39;} ${tx.time || &#39;&#39;}`.toLowerCase().includes(q))
-          .sort((a, b) =&gt; (b.date || &#39;&#39;).localeCompare(a.date || &#39;&#39;) || (b.time || &#39;&#39;).localeCompare(a.time || &#39;&#39;) || b.id.localeCompare(a.id));
+          .filter(tx => !state.selectedDate || tx.date === state.selectedDate)
+          .filter(tx => historyFilter.type === 'all' || tx.type === historyFilter.type)
+          .filter(tx => historyFilter.category === 'all' || tx.category === historyFilter.category)
+          .filter(tx => !q || `${tx.note || ''} ${catName(tx.category)} ${walletName(tx.wallet)} ${tx.date || ''} ${tx.time || ''}`.toLowerCase().includes(q))
+          .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.time || '').localeCompare(a.time || '') || b.id.localeCompare(a.id));
 
         const dayTotals = computeTotals(filtered);
         c.innerHTML = `
           ${renderSevenDayStrip()}
-          &lt;section class=&quot;bento-card rounded-3xl p-4 space-y-3&quot;&gt;
-            &lt;div class=&quot;flex flex-col sm:flex-row gap-2.5&quot;&gt;
-              &lt;input id=&quot;h-search&quot; type=&quot;search&quot; value=&quot;${esc(historyFilter.query)}&quot; placeholder=&quot;${t().searchPlaceholder}&quot; class=&quot;flex-1 text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2 outline-none focus:border-[var(--brand)]&quot; /&gt;
-              &lt;select id=&quot;h-cat&quot; class=&quot;text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3 py-2 outline-none&quot;&gt;
-                &lt;option value=&quot;all&quot;&gt;${t().all}&lt;/option&gt;
-                ${allCategories().map(cat =&gt; `&lt;option value=&quot;${cat.id}&quot; ${historyFilter.category === cat.id ? &#39;selected&#39; : &#39;&#39;}&gt;${catName(cat.id)}&lt;/option&gt;`).join(&#39;&#39;)}
-              &lt;/select&gt;
-              &lt;button type=&quot;button&quot; id=&quot;h-csv&quot; class=&quot;text-sm font-bold bg-[var(--surface-2)] border border-[var(--border)] px-4 py-2 rounded-xl cursor-pointer&quot;&gt;${t().exportCsv}&lt;/button&gt;
-            &lt;/div&gt;
-            &lt;div class=&quot;flex items-center justify-between flex-wrap gap-2&quot;&gt;
-              &lt;div class=&quot;flex gap-1.5&quot;&gt;
-                ${[&#39;all&#39;, &#39;expense&#39;, &#39;income&#39;].map(tp =&gt; `&lt;button type=&quot;button&quot; data-htype=&quot;${tp}&quot; class=&quot;text-xs font-bold px-3.5 py-1.5 rounded-full cursor-pointer ${historyFilter.type === tp ? &#39;bg-[var(--brand)] text-[#07111f]&#39; : &#39;bg-[var(--surface-2)] text-[var(--muted)]&#39;}&quot;&gt;${tp === &#39;all&#39; ? t().all : (tp === &#39;expense&#39; ? t().expense : t().income)}&lt;/button&gt;`).join(&#39;&#39;)}
-              &lt;/div&gt;
-              &lt;div class=&quot;text-xs font-bold tabular-nums flex gap-3&quot;&gt;
-                &lt;span class=&quot;text-[var(--success)]&quot;&gt;+${fmt(dayTotals.income)}&lt;/span&gt;
-                &lt;span class=&quot;text-[var(--fg)]&quot;&gt;-${fmt(dayTotals.expense)}&lt;/span&gt;
-              &lt;/div&gt;
-            &lt;/div&gt;
-          &lt;/section&gt;
-          &lt;section class=&quot;bento-card rounded-3xl px-5 py-2&quot;&gt;${filtered.length ? filtered.map(renderTxRow).join(&#39;&#39;) : `&lt;p class=&quot;text-sm text-[var(--muted)] py-8 text-center&quot;&gt;${state.selectedDate ? t().noDayTx : t().emptyHistory}&lt;/p&gt;`}&lt;/section&gt;
+          <section class="bento-card rounded-3xl p-4 space-y-3">
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input id="h-search" type="search" value="${esc(historyFilter.query)}" placeholder="${t().searchPlaceholder}" class="flex-1 text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2 outline-none focus:border-[var(--brand)]" />
+              <select id="h-cat" class="text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3 py-2 outline-none">
+                <option value="all">${t().all}</option>
+                ${allCategories().map(cat => `<option value="${cat.id}" ${historyFilter.category === cat.id ? 'selected' : ''}>${catName(cat.id)}</option>`).join('')}
+              </select>
+              <button type="button" id="h-csv" class="text-sm font-bold bg-[var(--surface-2)] border border-[var(--border)] px-4 py-2 rounded-xl cursor-pointer">${t().exportCsv}</button>
+            </div>
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <div class="flex gap-1.5">
+                ${['all', 'expense', 'income'].map(tp => `<button type="button" data-htype="${tp}" class="text-xs font-bold px-3.5 py-1.5 rounded-full cursor-pointer ${historyFilter.type === tp ? 'bg-[var(--brand)] text-[#07111f]' : 'bg-[var(--surface-2)] text-[var(--muted)]'}">${tp === 'all' ? t().all : (tp === 'expense' ? t().expense : t().income)}</button>`).join('')}
+              </div>
+              <div class="text-xs font-bold tabular-nums flex gap-3">
+                <span class="text-[var(--success)]">+${fmt(dayTotals.income)}</span>
+                <span class="text-[var(--fg)]">-${fmt(dayTotals.expense)}</span>
+              </div>
+            </div>
+          </section>
+          <section class="bento-card rounded-3xl px-5 py-2">${filtered.length ? filtered.map(renderTxRow).join('') : `<p class="text-sm text-[var(--muted)] py-8 text-center">${state.selectedDate ? t().noDayTx : t().emptyHistory}</p>`}</section>
         `;
         bindDayStripEvents(c);
-        c.querySelector(&#39;#h-search&#39;).addEventListener(&#39;input&#39;, e =&gt; {
+        c.querySelector('#h-search').addEventListener('input', e => {
           historyFilter.query = e.target.value; const pos = e.target.selectionStart; renderHistory();
-          const el = document.getElementById(&#39;h-search&#39;); if (el) { el.focus(); el.setSelectionRange(pos, pos); }
+          const el = document.getElementById('h-search'); if (el) { el.focus(); el.setSelectionRange(pos, pos); }
         });
-        c.querySelector(&#39;#h-cat&#39;).addEventListener(&#39;change&#39;, e =&gt; { historyFilter.category = e.target.value; renderHistory(); });
-        c.querySelectorAll(&#39;[data-htype]&#39;).forEach(b =&gt; b.addEventListener(&#39;click&#39;, () =&gt; { historyFilter.type = b.dataset.htype; renderHistory(); }));
-        c.querySelectorAll(&#39;[data-del-id]&#39;).forEach(b =&gt; b.addEventListener(&#39;click&#39;, () =&gt; deleteTransaction(b.dataset.delId)));
-        c.querySelector(&#39;#h-csv&#39;).addEventListener(&#39;click&#39;, () =&gt; exportCSV(filtered));
+        c.querySelector('#h-cat').addEventListener('change', e => { historyFilter.category = e.target.value; renderHistory(); });
+        c.querySelectorAll('[data-htype]').forEach(b => b.addEventListener('click', () => { historyFilter.type = b.dataset.htype; renderHistory(); }));
+        c.querySelectorAll('[data-del-id]').forEach(b => b.addEventListener('click', () => deleteTransaction(b.dataset.delId)));
+        c.querySelector('#h-csv').addEventListener('click', () => exportCSV(filtered));
       }
 
       function renderSmsView() {
-        const c = document.getElementById(&#39;view-sms&#39;);
+        const c = document.getElementById('view-sms');
         c.innerHTML = `
-          &lt;section class=&quot;bento-card rounded-3xl p-5 space-y-4&quot;&gt;
-            &lt;div&gt;
-              &lt;h2 class=&quot;text-base font-extrabold&quot;&gt;${t().smsTitle}&lt;/h2&gt;
-              &lt;p class=&quot;text-xs text-[var(--muted)] mt-1 leading-relaxed&quot;&gt;${t().smsSub}&lt;/p&gt;
-            &lt;/div&gt;
-            &lt;textarea id=&quot;sms-textarea&quot; rows=&quot;4&quot; placeholder=&quot;${t().smsPlaceholder}&quot; class=&quot;w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-2xl p-3.5 outline-none focus:border-[var(--brand)]&quot;&gt;${esc(smsInputText)}&lt;/textarea&gt;
+          <section class="bento-card rounded-3xl p-5 space-y-4">
+            <div>
+              <h2 class="text-base font-extrabold">${t().smsTitle}</h2>
+              <p class="text-xs text-[var(--muted)] mt-1 leading-relaxed">${t().smsSub}</p>
+            </div>
+            <textarea id="sms-textarea" rows="4" placeholder="${t().smsPlaceholder}" class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-2xl p-3.5 outline-none focus:border-[var(--brand)]">${esc(smsInputText)}</textarea>
             <button type="button" id="parse-sms-btn" class="btn-primary font-extrabold text-sm px-6 py-2.5 rounded-xl cursor-pointer">${t().parseBtn}</button>
           </section>
 
@@ -1415,11 +1415,11 @@
 
       renderAll();
     })();
-  &lt;/script&gt;
-  &lt;script&gt;
-    if (&#39;serviceWorker&#39; in navigator &amp;&amp; (location.protocol === &#39;https:&#39; || location.hostname === &#39;localhost&#39;)) {
-      window.addEventListener(&#39;load&#39;, () =&gt; { navigator.serviceWorker.register(&#39;./sw.js&#39;).catch(() =&gt; {}); });
+  </script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+      window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => {}); });
     }
-  &lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+  </script>
+</body>
+</html>
