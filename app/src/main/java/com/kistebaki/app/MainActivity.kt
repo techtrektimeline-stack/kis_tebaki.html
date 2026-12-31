@@ -54,9 +54,23 @@ class MainActivity : AppCompatActivity() {
         ws.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
 
         webView.webChromeClient = WebChromeClient()
-        webView.webViewClient = WebViewClient()
+        val liveUrl = "https://techtrektimeline-stack.github.io/kis_tebaki.html/"
+        val localFallback = "file:///android_asset/www/index.html"
+        webView.webViewClient = object : WebViewClient() {
+            override fun onReceivedError(
+                view: WebView?,
+                errorCode: Int,
+                description: String?,
+                failingUrl: String?
+            ) {
+                if (failingUrl == liveUrl) {
+                    view?.loadUrl(localFallback)
+                }
+            }
+        }
         webView.addJavascriptInterface(KisBridge(this), "KisAndroid")
-        webView.loadUrl("file:///android_asset/www/index.html")
+        webView.clearCache(false)
+        webView.loadUrl(liveUrl)
     }
 
     override fun onResume() {
