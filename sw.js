@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kis-tebaki-pwa-v2';
+const CACHE_NAME = 'kis-tebaki-pwa-v3';
 const ASSETS = [
   './',
   './index.html',

@@ -172,6 +172,12 @@
               <option value="so">Soomaali</option>
               <option value="en">English</option>
               <option value="ar">العربية</option>
+              <option value="fr">Français</option>
+              <option value="es">Español</option>
+              <option value="pt">Português</option>
+              <option value="sw">Kiswahili</option>
+              <option value="hi">हिन्दी</option>
+              <option value="zh">中文</option>
             </select>
             <select id="currency-select" aria-label="Currency" class="text-xs font-semibold bg-[var(--surface)] border border-[var(--border)] text-[var(--fg)] rounded-xl px-2 py-1.5 outline-none focus:border-[var(--brand)] cursor-pointer">
               <option value="ETB">ETB</option>
@@ -200,7 +206,6 @@
         <main id="view-sms" class="space-y-4 hidden fade-in"></main>
         <main id="view-history" class="space-y-4 hidden fade-in"></main>
         <main id="view-budgets" class="space-y-4 hidden fade-in"></main>
-        <main id="view-goals" class="space-y-4 hidden fade-in"></main>
       </div>
     </div>
   </div>
@@ -321,7 +326,7 @@
 
   <script>
     (function () {
-      const STORAGE_KEY = 'kis_tebaki_v6';
+      const STORAGE_KEY = 'kis_tebaki_v7';
       const LOGO_DATA_URI = "data:image/jpeg;base64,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";
 
       function brandLogoSVG(size = 38) {
@@ -473,7 +478,147 @@
         ar: ['أحد', 'اثن', 'ثلا', 'أرب', 'خمي', 'جمع', 'سبت']
       };
 
-      function t() { return BASE_I18N[state.lang] || BASE_I18N.en; }
+
+      const GLOBAL_LANG_PATCH = {
+        fr: {
+          tagline: 'Garde de poche intelligent',
+          tabs: { overview: 'Accueil', history: 'Historique', sms: 'SMS / Banques', budgets: 'Budget' },
+          fab: 'Ajouter', remaining: 'Solde restant', income: 'Revenus', expense: 'Dépenses',
+          safeDaily: 'Par jour', daysLeft: (n) => `${n}j restants`, savingsRate: 'Épargne',
+          walletsTitle: 'Comptes actifs', walletsHint: 'Seules vos banques et crypto utilisées apparaissent ici.',
+          allDays: 'Tous', pickDate: 'Choisir une date', selectedDaySummary: (d) => `${d} — Activité du jour`,
+          noDayTx: 'Aucune transaction ce jour.', whereMoneyWent: 'Où va mon argent ?', noExpenseYet: 'Aucune dépense.',
+          recent: 'Récent', seeAll: 'Tout voir', smsTitle: 'SMS / Suivi bancaire',
+          smsSub: 'Sur le web, collez un SMS pour tester. Sur Android APK, les alertes bancaires sont lues automatiquement.',
+          smsPlaceholder: 'Collez un SMS bancaire ici...', parseBtn: 'Analyser', parsedResultTitle: 'Détails détectés',
+          detectedWallet: 'Compte', merchantLabel: 'Marchand', balanceDetected: 'Solde', rememberMerchant: 'Mémoriser',
+          saveParsedBtn: 'Enregistrer', smsNoMatch: 'Montant introuvable.', modalAdd: 'Nouvelle opération',
+          amount: 'Montant', category: 'Catégorie', wallet: 'Compte', date: 'Date', time: 'Heure',
+          note: 'Note', notePlaceholder: 'Note optionnelle...', save: 'Enregistrer', searchPlaceholder: 'Rechercher...',
+          all: 'Tous', exportCsv: 'CSV', emptyHistory: 'Aucun élément.', delete: 'Supprimer', deletedMsg: 'Supprimé.',
+          undo: 'Annuler', savedMsg: 'Enregistré !', recurringTitle: 'Factures fixes', recurringSub: 'Loyer, transport, abonnements.',
+          addBillBtn: 'Ajouter', billNamePlaceholder: 'Nom de la facture', markPaid: 'Payé',
+          dueInDays: (n) => n === 0 ? "Aujourd'hui !" : (n < 0 ? `${Math.abs(n)}j de retard` : `Dans ${n}j`),
+          budgetsTitle: 'Plan de budget mensuel', budgetsSub: 'Définissez votre salaire et vos limites pour recevoir des alertes avant dépassement.',
+          of: 'sur', overBudget: 'Dépassé', nearBudget: 'Presque plein', onTrack: 'Bien', settingsTitle: 'Paramètres & Sauvegarde'
+        },
+        es: {
+          tagline: 'Guardián inteligente',
+          tabs: { overview: 'Inicio', history: 'Historial', sms: 'SMS / Bancos', budgets: 'Presupuesto' },
+          fab: 'Registrar', remaining: 'Saldo restante', income: 'Ingresos', expense: 'Gastos',
+          safeDaily: 'Diario seguro', daysLeft: (n) => `${n}d restantes`, savingsRate: 'Ahorro',
+          walletsTitle: 'Cuentas activas', walletsHint: 'Solo aparecen los bancos y cripto que realmente usas.',
+          allDays: 'Todos', pickDate: 'Elegir fecha', selectedDaySummary: (d) => `${d} — Actividad del día`,
+          noDayTx: 'Sin movimientos en esta fecha.', whereMoneyWent: '¿A dónde fue mi dinero?', noExpenseYet: 'Sin gastos aún.',
+          recent: 'Recientes', seeAll: 'Ver todo', smsTitle: 'SMS / Rastreo bancario',
+          smsSub: 'En la web pega un SMS para probar. En la app Android se detectan notificaciones automáticamente.',
+          smsPlaceholder: 'Pega un SMS bancario aquí...', parseBtn: 'Analizar', parsedResultTitle: 'Datos detectados',
+          detectedWallet: 'Cuenta', merchantLabel: 'Comercio', balanceDetected: 'Saldo', rememberMerchant: 'Recordar',
+          saveParsedBtn: 'Guardar', smsNoMatch: 'No se encontró un monto.', modalAdd: 'Nuevo registro',
+          amount: 'Monto', category: 'Categoría', wallet: 'Cuenta', date: 'Fecha', time: 'Hora',
+          note: 'Nota', notePlaceholder: 'Nota opcional...', save: 'Guardar', searchPlaceholder: 'Buscar...',
+          all: 'Todos', exportCsv: 'CSV', emptyHistory: 'Nada aún.', delete: 'Eliminar', deletedMsg: 'Eliminado.',
+          undo: 'Deshacer', savedMsg: '¡Guardado!', recurringTitle: 'Pagos fijos', recurringSub: 'Renta, transporte y suscripciones.',
+          addBillBtn: 'Añadir', billNamePlaceholder: 'Nombre del pago', markPaid: 'Pagado',
+          dueInDays: (n) => n === 0 ? '¡Hoy!' : (n < 0 ? `${Math.abs(n)}d vencido` : `En ${n}d`),
+          budgetsTitle: 'Plan mensual inteligente', budgetsSub: 'Define tu sueldo y límites para recibir alertas antes de excederte.',
+          of: 'de', overBudget: 'Excedido', nearBudget: 'Cerca del límite', onTrack: 'Bien', settingsTitle: 'Ajustes y Respaldo'
+        },
+        pt: {
+          tagline: 'Guardião inteligente',
+          tabs: { overview: 'Início', history: 'Histórico', sms: 'SMS / Bancos', budgets: 'Orçamento' },
+          fab: 'Registrar', remaining: 'Saldo restante', income: 'Receitas', expense: 'Despesas',
+          safeDaily: 'Diário seguro', daysLeft: (n) => `${n}d restantes`, savingsRate: 'Poupança',
+          walletsTitle: 'Contas ativas', walletsHint: 'Apenas bancos e cripto que você usa aparecem aqui.',
+          allDays: 'Todos', pickDate: 'Escolher data', selectedDaySummary: (d) => `${d} — Atividade do dia`,
+          noDayTx: 'Sem transações nesta data.', whereMoneyWent: 'Para onde foi o dinheiro?', noExpenseYet: 'Sem gastos ainda.',
+          recent: 'Recentes', seeAll: 'Ver tudo', smsTitle: 'SMS / Bancos',
+          smsSub: 'Na web cole um SMS para testar. No Android APK os alertas são lidos automaticamente.',
+          smsPlaceholder: 'Cole um SMS bancário aqui...', parseBtn: 'Analisar', parsedResultTitle: 'Dados detectados',
+          detectedWallet: 'Conta', merchantLabel: 'Local', balanceDetected: 'Saldo', rememberMerchant: 'Lembrar',
+          saveParsedBtn: 'Salvar', smsNoMatch: 'Valor não encontrado.', modalAdd: 'Novo registro',
+          amount: 'Valor', category: 'Categoria', wallet: 'Conta', date: 'Data', time: 'Hora',
+          note: 'Nota', notePlaceholder: 'Nota opcional...', save: 'Salvar', searchPlaceholder: 'Buscar...',
+          all: 'Todos', exportCsv: 'CSV', emptyHistory: 'Nada encontrado.', delete: 'Excluir', deletedMsg: 'Excluído.',
+          undo: 'Desfazer', savedMsg: 'Salvo!', recurringTitle: 'Contas fixas', recurringSub: 'Aluguel, transporte e assinaturas.',
+          addBillBtn: 'Adicionar', billNamePlaceholder: 'Nome da conta', markPaid: 'Pago',
+          dueInDays: (n) => n === 0 ? 'Hoje!' : (n < 0 ? `${Math.abs(n)}d atrasado` : `Em ${n}d`),
+          budgetsTitle: 'Plano mensal', budgetsSub: 'Defina seu salário e limites para receber alertas antes de estourar.',
+          of: 'de', overBudget: 'Acima', nearBudget: 'Perto do limite', onTrack: 'Ok', settingsTitle: 'Configurações'
+        },
+        sw: {
+          tagline: 'Mlinzi wa mfuko wako',
+          tabs: { overview: 'Nyumbani', history: 'Historia', sms: 'SMS / Benki', budgets: 'Bajeti' },
+          fab: 'Andika', remaining: 'Salio lililobaki', income: 'Mapato', expense: 'Matumizi',
+          safeDaily: 'Kwa siku', daysLeft: (n) => `Siku ${n} zimebaki`, savingsRate: 'Akiba',
+          walletsTitle: 'Akaunti zinazotumika', walletsHint: 'Benki na crypto unazotumia tu ndizo zinazoonekana hapa.',
+          allDays: 'Zote', pickDate: 'Chagua tarehe', selectedDaySummary: (d) => `${d} — Matumizi ya siku`,
+          noDayTx: 'Hakuna muamala tarehe hii.', whereMoneyWent: 'Pesa zimeenda wapi?', noExpenseYet: 'Hakuna matumizi bado.',
+          recent: 'Za hivi karibuni', seeAll: 'Ona zote', smsTitle: 'SMS / Benki',
+          smsSub: 'Kwenye wavuti bandika SMS kujaribu. Kwenye Android APK arifa husomwa kiotomatiki.',
+          smsPlaceholder: 'Bandika SMS ya benki hapa...', parseBtn: 'Chambua', parsedResultTitle: 'Taarifa zilizopatikana',
+          detectedWallet: 'Akaunti', merchantLabel: 'Sehemu', balanceDetected: 'Salio', rememberMerchant: 'Kumbuka',
+          saveParsedBtn: 'Hifadhi', smsNoMatch: 'Kiasi hakikupatikana.', modalAdd: 'Rekodi mpya',
+          amount: 'Kiasi', category: 'Kategoria', wallet: 'Akaunti', date: 'Tarehe', time: 'Saa',
+          note: 'Maelezo', notePlaceholder: 'Hiari...', save: 'Hifadhi', searchPlaceholder: 'Tafuta...',
+          all: 'Zote', exportCsv: 'CSV', emptyHistory: 'Hakuna kitu.', delete: 'Futa', deletedMsg: 'Imefutwa.',
+          undo: 'Rudisha', savedMsg: 'Imehifadhiwa!', recurringTitle: 'Malipo ya kudumu', recurringSub: 'Kodi, usafiri na bili.',
+          addBillBtn: 'Ongeza', billNamePlaceholder: 'Jina la bili', markPaid: 'Imelipwa',
+          dueInDays: (n) => n === 0 ? 'Leo!' : (n < 0 ? `Imepita siku ${Math.abs(n)}` : `Baada ya siku ${n}`),
+          budgetsTitle: 'Mpango wa bajeti', budgetsSub: 'Weka mshahara na mipaka upate onyo kabla ya kuvuka.',
+          of: 'kati ya', overBudget: 'Imevuka', nearBudget: 'Inakaribia', onTrack: 'Nzuri', settingsTitle: 'Mipangilio'
+        },
+        hi: {
+          tagline: 'स्मार्ट पॉकेट गार्ड',
+          tabs: { overview: 'होम', history: 'इतिहास', sms: 'SMS / बैंक', budgets: 'बजट' },
+          fab: 'जोड़ें', remaining: 'शेष राशि', income: 'आय', expense: 'खर्च',
+          safeDaily: 'दैनिक सीमा', daysLeft: (n) => `${n} दिन बाकी`, savingsRate: 'बचत',
+          walletsTitle: 'सक्रिय खाते', walletsHint: 'केवल आपके उपयोग किए गए बैंक और क्रिप्टो यहाँ दिखते हैं।',
+          allDays: 'सभी', pickDate: 'तारीख चुनें', selectedDaySummary: (d) => `${d} — आज का विवरण`,
+          noDayTx: 'इस तारीख को कोई लेनदेन नहीं।', whereMoneyWent: 'पैसा कहाँ गया?', noExpenseYet: 'अभी कोई खर्च नहीं।',
+          recent: 'हाल का', seeAll: 'सभी देखें', smsTitle: 'SMS / बैंक ट्रैकर',
+          smsSub: 'वेब पर परीक्षण के लिए SMS पेस्ट करें। Android APK में बैंक अलर्ट अपने-आप पढ़े जाते हैं।',
+          smsPlaceholder: 'बैंक SMS यहाँ पेस्ट करें...', parseBtn: 'विश्लेषण करें', parsedResultTitle: 'मिली जानकारी',
+          detectedWallet: 'खाता', merchantLabel: 'स्थान', balanceDetected: 'शेष', rememberMerchant: 'याद रखें',
+          saveParsedBtn: 'सहेजें', smsNoMatch: 'राशि नहीं मिली।', modalAdd: 'नया रिकॉर्ड',
+          amount: 'राशि', category: 'श्रेणी', wallet: 'खाता', date: 'तारीख', time: 'समय',
+          note: 'नोट', notePlaceholder: 'वैकल्पिक नोट...', save: 'सहेजें', searchPlaceholder: 'खोजें...',
+          all: 'सभी', exportCsv: 'CSV', emptyHistory: 'कुछ नहीं मिला।', delete: 'हटाएं', deletedMsg: 'हटाया गया।',
+          undo: 'वापस', savedMsg: 'सहेजा गया!', recurringTitle: 'नियमित बिल', recurringSub: 'किराया, यात्रा और बिल।',
+          addBillBtn: 'जोड़ें', billNamePlaceholder: 'बिल का नाम', markPaid: 'भुगतान हुआ',
+          dueInDays: (n) => n === 0 ? 'आज!' : (n < 0 ? `${Math.abs(n)} दिन लेट` : `${n} दिन में`),
+          budgetsTitle: 'मासिक बजट योजना', budgetsSub: 'वेतन और सीमा तय करें, खर्च बढ़ने से पहले चेतावनी पाएं।',
+          of: 'में से', overBudget: 'सीमा पार', nearBudget: 'करीब', onTrack: 'ठीक', settingsTitle: 'सेटिंग्स'
+        },
+        zh: {
+          tagline: '智能记账管家',
+          tabs: { overview: '首页', history: '账单', sms: '短信/银行', budgets: '预算' },
+          fab: '记一笔', remaining: '剩余余额', income: '收入', expense: '支出',
+          safeDaily: '每日可用', daysLeft: (n) => `剩 ${n} 天`, savingsRate: '储蓄率',
+          walletsTitle: '已识别账户', walletsHint: '仅显示您实际使用的银行、钱包和加密账户。',
+          allDays: '全部', pickDate: '选择日期', selectedDaySummary: (d) => `${d} — 当日明细`,
+          noDayTx: '当日暂无记录。', whereMoneyWent: '钱花去哪了？', noExpenseYet: '暂无支出。',
+          recent: '最近记录', seeAll: '查看全部', smsTitle: '短信 / 银行追踪',
+          smsSub: '网页版可粘贴短信测试；Android APK 可自动读取银行通知。',
+          smsPlaceholder: '在此粘贴银行短信...', parseBtn: '智能识别', parsedResultTitle: '识别结果',
+          detectedWallet: '账户', merchantLabel: '商户', balanceDetected: '余额', rememberMerchant: '记住此商户',
+          saveParsedBtn: '保存到账本', smsNoMatch: '未识别到金额。', modalAdd: '新增记录',
+          amount: '金额', category: '分类', wallet: '账户', date: '日期', time: '时间',
+          note: '备注', notePlaceholder: '可选备注...', save: '保存', searchPlaceholder: '搜索...',
+          all: '全部', exportCsv: '导出 CSV', emptyHistory: '暂无记录。', delete: '删除', deletedMsg: '已删除。',
+          undo: '撤销', savedMsg: '已保存！', recurringTitle: '固定账单', recurringSub: '房租、交通、订阅提醒。',
+          addBillBtn: '添加', billNamePlaceholder: '账单名称', markPaid: '已付',
+          dueInDays: (n) => n === 0 ? '今天!' : (n < 0 ? `逾期 ${Math.abs(n)} 天` : `${n} 天后`),
+          budgetsTitle: '月度智能预算', budgetsSub: '设置月薪与分类上限，超支前提前提醒。',
+          of: '/', overBudget: '已超支', nearBudget: '接近上限', onTrack: '正常', settingsTitle: '设置与备份'
+        }
+      };
+      function t() {
+        const g = GLOBAL_LANG_PATCH[state.lang];
+        if (g) return { ...BASE_I18N.en, ...g, tabs: g.tabs };
+        const base = BASE_I18N[state.lang] || BASE_I18N.en;
+        return { ...base, tabs: { overview: base.tabs.overview, history: base.tabs.history, sms: base.tabs.sms, budgets: base.tabs.budgets } };
+      }
       function todayISO(offset = 0) {
         const d = new Date(); d.setDate(d.getDate() + offset);
         return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -513,6 +658,7 @@
           activeScope: 'all',
           selectedDate: null,
           transactions: [],
+          monthlySalary: 0,
           budgets: {},
           bills: [],
           goals: [],
@@ -527,7 +673,7 @@
 
       function loadState() {
         try {
-          const raw = localStorage.getItem(STORAGE_KEY);
+          const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('kis_tebaki_v6');
           if (raw) {
             const p = JSON.parse(raw);
             if (Array.isArray(p.transactions)) return { ...makeDemoData(), ...p };
@@ -543,7 +689,7 @@
       let activeTab = 'overview';
       let modalType = 'expense';
       let modalCategory = 'taxi';
-      let historyFilter = { type: 'all', category: 'all', query: '' };
+      let historyFilter = { type: 'all', category: 'all', wallet: 'all', query: '' };
       let lastDeleted = null;
       let toastTimer = null;
       let confirmingClear = false;
@@ -744,10 +890,10 @@
         return `
           <div class="flex items-center justify-end gap-2">
             ${!activeAll ? `<button type="button" data-pick-day="ALL" class="text-[11px] font-bold px-3 py-1.5 rounded-full bg-[var(--surface)] border border-[var(--border)] text-[var(--muted)] hover:text-[var(--fg)] transition cursor-pointer">✕ ${t().allDays}</button>` : ''}
-            <label class="inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full cursor-pointer transition border ${!activeAll ? 'bg-[var(--brand)] text-[#07111f] border-transparent shadow-sm' : 'bg-[var(--surface)] border-[var(--border)] text-[var(--fg)] hover:border-[var(--brand)]'}">
-              <span>📅 ${!activeAll ? state.selectedDate : t().pickDate}</span>
-              <input type="date" id="jump-date-input" value="${state.selectedDate || todayISO()}" class="sr-only" />
-            </label>
+            <div class="relative inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full transition border ${!activeAll ? 'bg-[var(--brand)] text-[#07111f] border-transparent shadow-sm' : 'bg-[var(--surface)] border-[var(--border)] text-[var(--fg)] hover:border-[var(--brand)]'}">
+              <span class="pointer-events-none select-none">📅 ${!activeAll ? state.selectedDate : t().pickDate}</span>
+              <input type="date" id="jump-date-input" value="${state.selectedDate || todayISO()}" aria-label="${t().pickDate}" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" style="color-scheme: light dark;" />
+            </div>
           </div>`;
       }
 
@@ -758,6 +904,11 @@
         }));
         const jump = container.querySelector('#jump-date-input');
         if (jump) {
+          jump.addEventListener('click', () => {
+            if (typeof jump.showPicker === 'function') {
+              try { jump.showPicker(); } catch (err) {}
+            }
+          });
           jump.addEventListener('change', (e) => {
             if (e.target.value) { state.selectedDate = e.target.value; saveState(); renderAll(); }
           });
@@ -830,7 +981,7 @@
           ? '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>'
           : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
 
-        const navOrder = ['overview', 'history', 'sms', 'budgets', 'goals'];
+        const navOrder = ['overview', 'history', 'sms', 'budgets'];
         document.getElementById('sidebar-nav').innerHTML = navOrder.map(id => {
           const active = id === activeTab;
           return `<button type="button" data-tab="${id}" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-2xl text-sm transition cursor-pointer ${
@@ -852,6 +1003,37 @@
         document.getElementById('mobile-fab-btn')?.addEventListener('click', openAddModal);
       }
 
+
+      function getBudgetAlerts() {
+        const now = new Date();
+        const totalDays = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
+        const monthPct = Math.round((now.getDate() / totalDays) * 100);
+        const { byCat } = computeTotals(getMonthTxs());
+        const alerts = [];
+        allCategories().filter(x => x.type === 'expense').forEach(cat => {
+          const limit = Number(state.budgets[cat.id]) || 0;
+          const spent = byCat[cat.id] || 0;
+          if (limit <= 0 || spent <= 0) return;
+          const pct = Math.round((spent / limit) * 100);
+          if (spent > limit) {
+            alerts.push({ level: 'error', cat: catName(cat.id), msg: state.lang === 'am' ? `${catName(cat.id)} ከበጀቱ በ${fmt(spent - limit)} አልፏል (${pct}%)` : `${catName(cat.id)}: over budget by ${fmt(spent - limit)} (${pct}%)` });
+          } else if (pct >= 80) {
+            alerts.push({ level: 'warn', cat: catName(cat.id), msg: state.lang === 'am' ? `${catName(cat.id)} የበጀቱን ${pct}% ደርሷል — ቀሪ ${fmt(limit - spent)}` : `${catName(cat.id)}: ${pct}% used (${fmt(limit - spent)} left)` });
+          } else if (pct > monthPct + 25 && now.getDate() >= 3) {
+            alerts.push({ level: 'pace', cat: catName(cat.id), msg: state.lang === 'am' ? `${catName(cat.id)} በፍጥነት እየወጣ ነው (${pct}% በ${now.getDate()} ቀን)` : `${catName(cat.id)}: fast pace (${pct}% in ${now.getDate()} days)` });
+          }
+        });
+        return alerts;
+      }
+      function renderCoachBanner() {
+        const alerts = getBudgetAlerts();
+        if (!alerts.length) return '';
+        return `<section class="bento-card rounded-3xl p-4 space-y-2 border-l-4 ${alerts.some(a => a.level === 'error') ? 'border-l-[var(--error)]' : 'border-l-[var(--warning)]'}">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-[var(--muted)]">${state.lang === 'am' ? '⚠️ ብልህ የበጀት መካሪ' : '⚠️ Smart Budget Coach'}</div>
+          ${alerts.slice(0, 3).map(a => `<div class="text-xs font-bold flex items-center justify-between gap-2 px-3 py-2 rounded-xl ${a.level === 'error' ? 'bg-red-500/10 text-[var(--error)]' : (a.level === 'warn' ? 'bg-amber-500/10 text-[var(--warning)]' : 'bg-sky-500/10 text-[var(--brand)]')}"><span>${esc(a.msg)}</span></div>`).join('')}
+        </section>`;
+      }
+
       function renderOverview() {
         const displayTxs = state.selectedDate
           ? scopedTxs().filter(tx => tx.date === state.selectedDate)
@@ -866,6 +1048,7 @@
         const c = document.getElementById('view-overview');
         c.innerHTML = `
           ${renderSevenDayStrip()}
+          ${renderCoachBanner()}
 
           <section class="grid grid-cols-1 lg:grid-cols-5 gap-4">
             <div class="lg:col-span-3 hero-card rounded-3xl p-6 flex flex-col justify-between gap-5">
@@ -973,6 +1156,7 @@
           .filter(tx => !state.selectedDate || tx.date === state.selectedDate)
           .filter(tx => historyFilter.type === 'all' || tx.type === historyFilter.type)
           .filter(tx => historyFilter.category === 'all' || tx.category === historyFilter.category)
+          .filter(tx => historyFilter.wallet === 'all' || tx.wallet === historyFilter.wallet)
           .filter(tx => !q || `${tx.note || ''} ${catName(tx.category)} ${walletName(tx.wallet)} ${tx.date || ''} ${tx.time || ''}`.toLowerCase().includes(q))
           .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.time || '').localeCompare(a.time || '') || b.id.localeCompare(a.id));
 
@@ -989,8 +1173,12 @@
               <button type="button" id="h-csv" class="text-sm font-bold bg-[var(--surface-2)] border border-[var(--border)] px-4 py-2 rounded-xl cursor-pointer">${t().exportCsv}</button>
             </div>
             <div class="flex items-center justify-between flex-wrap gap-2">
-              <div class="flex gap-1.5">
+              <div class="flex gap-1.5 flex-wrap">
                 ${['all', 'expense', 'income'].map(tp => `<button type="button" data-htype="${tp}" class="text-xs font-bold px-3.5 py-1.5 rounded-full cursor-pointer ${historyFilter.type === tp ? 'bg-[var(--brand)] text-[#07111f]' : 'bg-[var(--surface-2)] text-[var(--muted)]'}">${tp === 'all' ? t().all : (tp === 'expense' ? t().expense : t().income)}</button>`).join('')}
+              </div>
+              <div class="flex gap-1.5 flex-wrap">
+                <button type="button" data-hwallet="all" class="text-[11px] font-bold px-3 py-1 rounded-full cursor-pointer border ${historyFilter.wallet === 'all' ? 'bg-[var(--surface)] border-[var(--brand)] text-[var(--brand)]' : 'bg-[var(--surface-2)] border-transparent text-[var(--muted)]'}">${t().all}</button>
+                ${getWallets().map(w => `<button type="button" data-hwallet="${esc(w.id)}" class="text-[11px] font-bold px-3 py-1 rounded-full cursor-pointer border ${historyFilter.wallet === w.id ? 'bg-[var(--surface)] border-[var(--brand)] text-[var(--brand)]' : 'bg-[var(--surface-2)] border-transparent text-[var(--muted)]'}">${esc(w.label)}</button>`).join('')}
               </div>
               <div class="text-xs font-bold tabular-nums flex gap-3">
                 <span class="text-[var(--success)]">+${fmt(dayTotals.income)}</span>
@@ -1007,6 +1195,7 @@
         });
         c.querySelector('#h-cat').addEventListener('change', e => { historyFilter.category = e.target.value; renderHistory(); });
         c.querySelectorAll('[data-htype]').forEach(b => b.addEventListener('click', () => { historyFilter.type = b.dataset.htype; renderHistory(); }));
+        c.querySelectorAll('[data-hwallet]').forEach(b => b.addEventListener('click', () => { historyFilter.wallet = b.dataset.hwallet; renderHistory(); }));
         c.querySelectorAll('[data-del-id]').forEach(b => b.addEventListener('click', () => deleteTransaction(b.dataset.delId)));
         c.querySelector('#h-csv').addEventListener('click', () => exportCSV(filtered));
       }
@@ -1014,6 +1203,16 @@
       function renderSmsView() {
         const c = document.getElementById('view-sms');
         c.innerHTML = `
+          <section class="hero-card rounded-3xl p-5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-cyan-400/20 text-cyan-300 border border-cyan-300/30">${state.lang === 'am' ? '🌐 ዌብ ሙከራ (Web Preview)' : '🌐 Web Preview'}</span>
+              <span class="text-[11px] font-semibold text-sky-100/75">${state.lang === 'am' ? 'Android APK → ሙሉ አውቶማቲክ' : 'Android APK → Auto-Track'}</span>
+            </div>
+            <p class="text-xs text-sky-100/90 leading-relaxed">${state.lang === 'am'
+              ? 'በዌብሳይት ላይ የስልክ SMS በራሱ ማንበብ በብራውዘር ሴኪዩሪቲ የተከለከለ ነው። ወደፊት ወደ <strong>Android APK (NotificationListenerService)</strong> ስንቀይረው አንድ ጊዜ Connect አድርገህ የምትፈልገውን ባንክ ብቻ በመምረጥ በራሱ ይመዘግባል። አሁን ከታች መልዕክት በመለጠፍ ሞክረው!'
+              : 'Web browsers block silent SMS reading for security. When packaged as an <strong>Android APK (NotificationListenerService)</strong>, it auto-reads your chosen bank & wallet alerts locally. Test the parser below anytime!'}</p>
+          </section>
+
           <section class="bento-card rounded-3xl p-5 space-y-4">
             <div>
               <h2 class="text-base font-extrabold">${t().smsTitle}</h2>
@@ -1086,8 +1285,41 @@
 
       function renderBudgets() {
         const c = document.getElementById('view-budgets');
-        const { byCat } = computeTotals(getMonthTxs());
+        const monthStats = computeTotals(getMonthTxs());
+        const { byCat } = monthStats;
+        const plannedTotal = Object.values(state.budgets || {}).reduce((s, v) => s + (Number(v) || 0), 0);
+        const salary = Number(state.monthlySalary) || 0;
+        const effectiveIncome = salary > 0 ? salary : monthStats.income;
+        const safeUnallocated = effectiveIncome - plannedTotal;
+        const safeRemaining = effectiveIncome - monthStats.expense;
         c.innerHTML = `
+          <section class="hero-card rounded-3xl p-5 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-semibold text-sky-100/75 uppercase tracking-wider">${state.lang === 'am' ? 'ወርሃዊ ደመወዝ / ገቢ እቅድ' : 'Monthly Salary / Income Plan'}</div>
+                <div class="text-2xl font-extrabold tabular-nums mt-0.5">${fmt(effectiveIncome)}</div>
+              </div>
+              <form id="salary-form" class="flex items-center gap-2">
+                <input id="salary-input" type="number" min="0" step="100" value="${salary || ''}" placeholder="${state.lang === 'am' ? 'ለምሳሌ 15000' : 'e.g. 15000'}" class="w-36 text-sm font-bold text-slate-900 bg-white rounded-xl px-3 py-2 outline-none" />
+                <button type="submit" class="btn-primary text-xs font-extrabold px-4 py-2 rounded-xl cursor-pointer">${t().save}</button>
+              </form>
+            </div>
+            <div class="grid grid-cols-3 gap-2.5">
+              <div class="bg-white/10 rounded-2xl p-3">
+                <div class="text-[10px] text-sky-100/75">${state.lang === 'am' ? 'የታቀደ ወጪ' : 'Planned'}</div>
+                <div class="text-sm font-extrabold tabular-nums mt-0.5">${fmt(plannedTotal)}</div>
+              </div>
+              <div class="bg-white/10 rounded-2xl p-3">
+                <div class="text-[10px] text-sky-100/75">${state.lang === 'am' ? 'ያልተመደበ (Safe)' : 'Unallocated'}</div>
+                <div class="text-sm font-extrabold tabular-nums mt-0.5 ${safeUnallocated < 0 ? 'text-red-300' : 'text-cyan-300'}">${fmt(safeUnallocated)}</div>
+              </div>
+              <div class="bg-white/10 rounded-2xl p-3">
+                <div class="text-[10px] text-sky-100/75">${state.lang === 'am' ? 'በእጅ የቀረ' : 'Left Now'}</div>
+                <div class="text-sm font-extrabold tabular-nums mt-0.5 ${safeRemaining < 0 ? 'text-red-300' : 'text-emerald-300'}">${fmt(safeRemaining)}</div>
+              </div>
+            </div>
+          </section>
+          ${renderCoachBanner()}
           <section class="bento-card rounded-3xl p-5 space-y-4">
             <div><h2 class="text-base font-extrabold">${t().recurringTitle}</h2><p class="text-xs text-[var(--muted)]">${t().recurringSub}</p></div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
@@ -1134,6 +1366,11 @@
             </div>
           </section>
         `;
+        c.querySelector('#salary-form').addEventListener('submit', e => {
+          e.preventDefault();
+          state.monthlySalary = Math.max(0, Number(c.querySelector('#salary-input').value) || 0);
+          saveState(); renderBudgets(); showToast(t().savedMsg, false);
+        });
         c.querySelector('#b-add-cat').addEventListener('click', () => { renderCustomCatModal(); openModal('cat-modal'); });
         c.querySelectorAll('[data-bcat]').forEach(i => i.addEventListener('change', e => { state.budgets[e.target.dataset.bcat] = Math.max(0, Number(e.target.value) || 0); saveState(); renderBudgets(); }));
         c.querySelector('#bill-form').addEventListener('submit', e => {
@@ -1350,7 +1587,7 @@
       }
       function switchTab(tab) {
         activeTab = tab;
-        ['overview', 'history', 'sms', 'budgets', 'goals'].forEach(id => document.getElementById(`view-${id}`).classList.toggle('hidden', id !== tab));
+        ['overview', 'history', 'sms', 'budgets'].forEach(id => { const el = document.getElementById(`view-${id}`); if (el) el.classList.toggle('hidden', id !== tab); });
         renderAll();
       }
       function renderAll() {
@@ -1359,7 +1596,6 @@
         if (activeTab === 'history') renderHistory();
         if (activeTab === 'sms') renderSmsView();
         if (activeTab === 'budgets') renderBudgets();
-        if (activeTab === 'goals') renderGoals();
       }
 
       // Event bindings
