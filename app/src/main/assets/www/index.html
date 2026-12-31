@@ -211,7 +211,7 @@
   </div>
 
   <!-- Clean 4-Item Mobile Bottom Nav + FAB -->
-  <nav id="mobile-bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[var(--surface)]/95 backdrop-blur-md border-t border-[var(--border)] flex items-center justify-around px-2 py-2"></nav>
+  <nav id="mobile-bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[var(--surface)]/95 backdrop-blur-md border-t border-[var(--border)] grid grid-cols-5 items-center justify-items-center px-1 py-2"></nav>
 
   <!-- Add Transaction Modal -->
   <div id="add-modal" class="fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/55 p-0 sm:p-4">
@@ -397,15 +397,15 @@
       const BASE_I18N = {
         am: {
           title: 'Kis Tebaki', tagline: 'ብልህ የኪስ ዘበኛ',
-          tabs: { overview: 'መነሻ', history: 'ቀናትና ታሪክ', sms: 'SMS / ክሪፕቶ', budgets: 'በጀትና ክፍያ', goals: 'ግብና ዕዳ' },
+          tabs: { overview: 'መነሻ', history: 'ታሪክ', sms: 'SMS', budgets: 'በጀት', goals: 'ግብና ዕዳ' },
           fab: 'ምዝገባ', remaining: 'የቀረ ገንዘብ', income: 'ገቢ', expense: 'ወጪ',
           safeDaily: 'በቀን የሚፈቀድ', daysLeft: (n) => `${n} ቀን ቀረ`, savingsRate: 'ቁጠባ',
-          walletsTitle: 'የተገኙ አካውንቶች', walletsHint: 'የምትጠቀማቸው ባንኮችና ክሪፕቶ እዚህ በራሳቸው ይመጣሉ።',
+          walletsTitle: 'የተገኙ አካውንቶች', walletsHint: 'የምትጠቀማቸው ባንኮችና ሞባይል ባንኪንጎች እዚህ በራሳቸው ይመጣሉ።',
           weekTitle: 'የ7 ቀን እንቅስቃሴ', allDays: 'ሁሉም', pickDate: 'ቀን ምረጥ',
           selectedDaySummary: (d) => `${d} — የዕለቱ እንቅስቃሴ`, noDayTx: 'በዚህ ቀን ምንም እንቅስቃሴ የለም።',
           whereMoneyWent: 'ገንዘቤ የት ሄደ?', noExpenseYet: 'ገና ወጪ አልተመዘገበም።',
           recent: 'የቅርብ ጊዜ', seeAll: 'ሁሉንም እይ',
-          smsTitle: 'ዓለም አቀፍ SMS / ክሪፕቶ አንባቢ',
+          smsTitle: 'የባንክ SMS አንባቢ',
           smsSub: 'የየትኛውንም ሀገር ባንክ፣ ሞባይል ባንኪንግ (Telebirr, CBE, M-Pesa, Revolut, Al Rajhi…) ወይም ክሪፕቶ (Binance, USDT, BTC…) መልዕክት እዚህ ይለጥፉ። አካውንቱ በራሱ ይጨመራል!',
           smsPlaceholder: 'SMS ወይም notification እዚህ Paste አድርግ...', parseBtn: 'ተንትንና አግኝ', sampleSmsLabel: 'ምሳሌ፡',
           parsedResultTitle: 'የተገኘው መረጃ', detectedWallet: 'የተገኘ አካውንት', merchantLabel: 'ቦታ / ሰው', balanceDetected: 'ቀሪ ሚዛን',
@@ -433,7 +433,7 @@
         },
         en: {
           title: 'Kis Tebaki', tagline: 'Smart Pocket Guard',
-          tabs: { overview: 'Home', history: 'Days & History', sms: 'SMS / Crypto', budgets: 'Budgets', goals: 'Goals & Debt' },
+          tabs: { overview: 'Home', history: 'Days & History', sms: 'SMS', budgets: 'Budgets', goals: 'Goals & Debt' },
           fab: 'Log', remaining: 'Remaining Balance', income: 'Income', expense: 'Expenses',
           safeDaily: 'Safe daily', daysLeft: (n) => `${n}d left`, savingsRate: 'Savings',
           walletsTitle: 'Active Wallets', walletsHint: 'Only banks, mobile wallets & crypto you actually use appear here.',
@@ -482,7 +482,7 @@
       const GLOBAL_LANG_PATCH = {
         fr: {
           tagline: 'Garde de poche intelligent',
-          tabs: { overview: 'Accueil', history: 'Historique', sms: 'SMS / Banques', budgets: 'Budget' },
+          tabs: { overview: 'Accueil', history: 'Historique', sms: 'SMS', budgets: 'Budget' },
           fab: 'Ajouter', remaining: 'Solde restant', income: 'Revenus', expense: 'Dépenses',
           safeDaily: 'Par jour', daysLeft: (n) => `${n}j restants`, savingsRate: 'Épargne',
           walletsTitle: 'Comptes actifs', walletsHint: 'Seules vos banques et crypto utilisées apparaissent ici.',
@@ -504,7 +504,7 @@
         },
         es: {
           tagline: 'Guardián inteligente',
-          tabs: { overview: 'Inicio', history: 'Historial', sms: 'SMS / Bancos', budgets: 'Presupuesto' },
+          tabs: { overview: 'Inicio', history: 'Historial', sms: 'SMS', budgets: 'Presupuesto' },
           fab: 'Registrar', remaining: 'Saldo restante', income: 'Ingresos', expense: 'Gastos',
           safeDaily: 'Diario seguro', daysLeft: (n) => `${n}d restantes`, savingsRate: 'Ahorro',
           walletsTitle: 'Cuentas activas', walletsHint: 'Solo aparecen los bancos y cripto que realmente usas.',
@@ -526,7 +526,7 @@
         },
         pt: {
           tagline: 'Guardião inteligente',
-          tabs: { overview: 'Início', history: 'Histórico', sms: 'SMS / Bancos', budgets: 'Orçamento' },
+          tabs: { overview: 'Início', history: 'Histórico', sms: 'SMS', budgets: 'Orçamento' },
           fab: 'Registrar', remaining: 'Saldo restante', income: 'Receitas', expense: 'Despesas',
           safeDaily: 'Diário seguro', daysLeft: (n) => `${n}d restantes`, savingsRate: 'Poupança',
           walletsTitle: 'Contas ativas', walletsHint: 'Apenas bancos e cripto que você usa aparecem aqui.',
@@ -548,7 +548,7 @@
         },
         sw: {
           tagline: 'Mlinzi wa mfuko wako',
-          tabs: { overview: 'Nyumbani', history: 'Historia', sms: 'SMS / Benki', budgets: 'Bajeti' },
+          tabs: { overview: 'Nyumbani', history: 'Historia', sms: 'SMS', budgets: 'Bajeti' },
           fab: 'Andika', remaining: 'Salio lililobaki', income: 'Mapato', expense: 'Matumizi',
           safeDaily: 'Kwa siku', daysLeft: (n) => `Siku ${n} zimebaki`, savingsRate: 'Akiba',
           walletsTitle: 'Akaunti zinazotumika', walletsHint: 'Benki na crypto unazotumia tu ndizo zinazoonekana hapa.',
@@ -570,7 +570,7 @@
         },
         hi: {
           tagline: 'स्मार्ट पॉकेट गार्ड',
-          tabs: { overview: 'होम', history: 'इतिहास', sms: 'SMS / बैंक', budgets: 'बजट' },
+          tabs: { overview: 'होम', history: 'इतिहास', sms: 'SMS', budgets: 'बजट' },
           fab: 'जोड़ें', remaining: 'शेष राशि', income: 'आय', expense: 'खर्च',
           safeDaily: 'दैनिक सीमा', daysLeft: (n) => `${n} दिन बाकी`, savingsRate: 'बचत',
           walletsTitle: 'सक्रिय खाते', walletsHint: 'केवल आपके उपयोग किए गए बैंक और क्रिप्टो यहाँ दिखते हैं।',
@@ -592,7 +592,7 @@
         },
         zh: {
           tagline: '智能记账管家',
-          tabs: { overview: '首页', history: '账单', sms: '短信/银行', budgets: '预算' },
+          tabs: { overview: '首页', history: '账单', sms: 'SMS', budgets: '预算' },
           fab: '记一笔', remaining: '剩余余额', income: '收入', expense: '支出',
           safeDaily: '每日可用', daysLeft: (n) => `剩 ${n} 天`, savingsRate: '储蓄率',
           walletsTitle: '已识别账户', walletsHint: '仅显示您实际使用的银行、钱包和加密账户。',
@@ -658,6 +658,9 @@
           activeScope: 'all',
           selectedDate: null,
           transactions: [],
+          profile: null,
+          simNumbers: [],
+          activeSim: 'all',
           monthlySalary: 0,
           budgets: {},
           bills: [],
@@ -825,7 +828,7 @@
         const isDebit = /(debited|spent|paid\s+to|transferred\s+to|withdrawn|withdrawal|purchase|charged|sent\s+to|payment\s+to|pos\s+purchase|atm\s+withdrawal|ተከፍሏል|ወጪ|ተልኳል|ተቀንሷል|سحب|خصم|شراء|مدفوعات|umetuma)/i.test(text);
         const type = (isCredit && !isDebit) ? 'income' : (isCredit && isDebit && /(credited|received|ተቀብለዋል|إيداع|استلمت)/i.test(text) ? 'income' : 'expense');
 
-        const CUR_CODES = 'ETB|Birr|ብር|SAR|AED|QAR|KWD|BHD|OMR|JOD|EGP|USD|EUR|GBP|CAD|AUD|NZD|CHF|JPY|CNY|INR|KES|NGN|GHS|ZAR|UGX|TZS|RWF|TRY|USDT|USDC|BTC|ETH|BNB|SOL|KSh|Shs|ر\\.س|د\\.إ';
+        const CUR_CODES = 'ETB|Birr|Br|ብር|SAR|AED|QAR|KWD|BHD|OMR|JOD|EGP|USD|EUR|GBP|CAD|AUD|NZD|CHF|JPY|CNY|INR|KES|NGN|GHS|ZAR|UGX|TZS|RWF|TRY|USDT|USDC|BTC|ETH|BNB|SOL|KSh|Shs|ر\\.س|د\\.إ';
         const CUR_SYMS = '\\$|€|£|¥|₹|₦|₺|₵';
         const amtMatch =
           text.match(new RegExp(`(?:${CUR_CODES})\\s*[:.]?\\s*([0-9][0-9,]*(?:\\.[0-9]{1,8})?)`, 'i'))
@@ -992,11 +995,11 @@
         const bottomLeft = ['overview', 'history'], bottomRight = ['sms', 'budgets'];
         const navBtn = id => {
           const active = id === activeTab;
-          return `<button type="button" data-tab="${id}" class="flex flex-col items-center gap-0.5 text-[10px] font-bold px-2.5 py-1 rounded-xl cursor-pointer ${active ? 'text-[var(--brand)]' : 'text-[var(--muted)]'}">${NAV_ICONS[id]}<span class="truncate max-w-[66px]">${t().tabs[id]}</span></button>`;
+          return `<button type="button" data-tab="${id}" class="w-full flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold px-1 py-1 rounded-xl cursor-pointer ${active ? 'text-[var(--brand)]' : 'text-[var(--muted)]'}">${NAV_ICONS[id]}<span class="truncate max-w-[66px]">${t().tabs[id]}</span></button>`;
         };
         document.getElementById('mobile-bottom-nav').innerHTML =
           bottomLeft.map(navBtn).join('') +
-          `<button type="button" id="mobile-fab-btn" class="btn-primary w-12 h-12 rounded-2xl flex items-center justify-center -mt-4 cursor-pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></button>` +
+          `<button type="button" id="mobile-fab-btn" class="btn-primary w-12 h-12 rounded-2xl flex items-center justify-center -mt-4 mx-auto cursor-pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></button>` +
           bottomRight.map(navBtn).join('');
 
         document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
@@ -1078,7 +1081,7 @@
               <div class="flex items-center justify-between gap-2 pt-1">
                 <div class="flex gap-2">
                   <button type="button" id="qa-add" class="btn-primary px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">+ ${t().fab}</button>
-                  <button type="button" id="qa-sms" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition cursor-pointer">SMS / Crypto</button>
+                  <button type="button" id="qa-sms" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition cursor-pointer">SMS</button>
                 </div>
                 ${!state.selectedDate ? `
                 <div class="text-end">
@@ -1588,7 +1591,15 @@
       function switchTab(tab) {
         activeTab = tab;
         ['overview', 'history', 'sms', 'budgets'].forEach(id => { const el = document.getElementById(`view-${id}`); if (el) el.classList.toggle('hidden', id !== tab); });
-        renderAll();
+        window._kisApi = {
+        parseBankSms,
+        ensureWallet,
+        addTransaction,
+        renderAll,
+        getState: () => state,
+        saveState: () => saveState()
+      };
+      renderAll();
       }
       function renderAll() {
         renderChrome();
@@ -1657,31 +1668,222 @@
       window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => {}); });
     }
   </script>
-
-  <script>
+<script>
     (function () {
-      const KNOWN_BANKS = [
-        { id: 'cbe', label: 'CBE (ንግድ ባንክ)' },
-        { id: 'telebirr', label: 'Telebirr' },
-        { id: 'abyssinia', label: 'Bank of Abyssinia' },
-        { id: 'awash', label: 'Awash Bank' },
-        { id: 'dashen', label: 'Dashen Bank' },
-        { id: 'mpesa', label: 'M-Pesa' },
-        { id: 'amole', label: 'Amole' },
-        { id: 'ahadu', label: 'Ahadu Bank' },
-        { id: 'binance', label: 'Binance / Crypto' }
+      const PROVIDER_PATTERNS = [
+        { id: 'cbe', label: 'CBE', re: /\bcbe\b|commercial bank|1000\d{3,}/i },
+        { id: 'telebirr', label: 'Telebirr', re: /telebirr|ቴሌብር/i },
+        { id: 'cbebirr', label: 'CBE Birr', re: /cbe\s*birr/i },
+        { id: 'abyssinia', label: 'Abyssinia Bank', re: /abyssinia|\bboa\b/i },
+        { id: 'awash', label: 'Awash Bank', re: /awash/i },
+        { id: 'dashen', label: 'Dashen Bank', re: /dashen|amole/i },
+        { id: 'mpesa', label: 'M-Pesa', re: /m-?pesa|safaricom/i },
+        { id: 'coop', label: 'Coopbank', re: /coop|cooperative bank|ebirr/i },
+        { id: 'zemen', label: 'Zemen Bank', re: /zemen/i },
+        { id: 'ahadu', label: 'Ahadu Bank', re: /ahadu/i },
+        { id: 'wegagen', label: 'Wegagen Bank', re: /wegagen/i },
+        { id: 'nib', label: 'Nib Bank', re: /\bnib\b/i },
+        { id: 'hibret', label: 'Hibret Bank', re: /hibret|united bank/i },
+        { id: 'enat', label: 'Enat Bank', re: /enat/i },
+        { id: 'bunna', label: 'Bunna Bank', re: /bunna/i },
+        { id: 'abay', label: 'Abay Bank', re: /abay/i }
       ];
 
       function isNative() {
         return Boolean(window.KisAndroid && typeof window.KisAndroid.isAndroid === 'function' && window.KisAndroid.isAndroid());
       }
-
       function getSelected() {
-        try { return JSON.parse(window.KisAndroid.getSelectedBanks() || '[]'); } catch (e) { return []; }
+        if (isNative()) {
+          try { return JSON.parse(window.KisAndroid.getSelectedBanks() || '[]'); } catch (e) { return []; }
+        }
+        try { return JSON.parse(localStorage.getItem('kis_selected_banks') || '[]'); } catch (e) { return []; }
       }
       function setSelected(arr) {
-        try { window.KisAndroid.setSelectedBanks(JSON.stringify(arr)); } catch (e) {}
+        if (isNative()) {
+          try { window.KisAndroid.setSelectedBanks(JSON.stringify(arr)); } catch (e) {}
+        }
+        try { localStorage.setItem('kis_selected_banks', JSON.stringify(arr)); } catch (e) {}
       }
+
+      function getDetectedBankList() {
+        try { return JSON.parse(localStorage.getItem('kis_detected_banks') || '[]'); } catch (e) { return []; }
+      }
+      function saveDetectedBanks(list) {
+        try { localStorage.setItem('kis_detected_banks', JSON.stringify(list)); } catch (e) {}
+      }
+      function recordDetectedBank(id, label) {
+        const list = getDetectedBankList();
+        if (!list.some(x => x.id === id)) {
+          list.push({ id, label });
+          saveDetectedBanks(list);
+        }
+      }
+
+      function sigOf(p) {
+        return [p.type, Number(p.amount).toFixed(2), p.walletId, p.date, p.time || '', (p.merchant || '').toLowerCase()].join('|');
+      }
+      function existingSigs() {
+        const api = window._kisApi;
+        if (!api) return new Set();
+        const st = api.getState();
+        const s = new Set();
+        (st.transactions || []).forEach(tx => {
+          s.add([tx.type, Number(tx.amount).toFixed(2), tx.wallet, tx.date, tx.time || '', (tx.note || '').toLowerCase()].join('|'));
+          if (tx._smsSig) s.add(tx._smsSig);
+        });
+        return s;
+      }
+
+      function dateTimeFromMs(ms) {
+        const d = new Date(Number(ms) || Date.now());
+        const iso = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        const tm = String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+        return { iso, tm };
+      }
+
+      function importSmsList(rawList, autoSave) {
+        const api = window._kisApi;
+        if (!api || !Array.isArray(rawList)) return { found: 0, added: 0, skipped: 0, parsed: [] };
+        const sigs = existingSigs();
+        const parsed = [];
+        let added = 0, skipped = 0;
+
+        rawList.forEach(item => {
+          const rawCombined = ((item.sender ? item.sender + ': ' : '') + (item.body || '')).trim();
+          PROVIDER_PATTERNS.forEach(pp => {
+            if (pp.re.test(rawCombined)) recordDetectedBank(pp.id, pp.label);
+          });
+
+          const p = api.parseBankSms(rawCombined) || api.parseBankSms(item.body || '');
+          if (!p || !p.amount || p.amount <= 0) { skipped++; return; }
+          if (p.walletId && p.walletId !== 'detected_bank') recordDetectedBank(p.walletId, p.walletLabel);
+          if (item.dateMs) {
+            const dt = dateTimeFromMs(item.dateMs);
+            if (!p.date) p.date = dt.iso;
+            if (!p.time) p.time = dt.tm;
+          }
+          const sig = sigOf(p);
+          if (sigs.has(sig)) return;
+          sigs.add(sig);
+          parsed.push({ p, sig });
+          if (autoSave) {
+            const wId = api.ensureWallet(p.walletId, p.walletLabel, p.walletKind);
+            api.addTransaction({
+              type: p.type,
+              amount: p.amount,
+              category: p.category || (p.type === 'income' ? 'side' : 'other'),
+              wallet: wId,
+              date: p.date,
+              time: p.time,
+              note: p.note || p.merchant || p.walletLabel,
+              _smsSig: sig
+            });
+            added++;
+          }
+        });
+        if (added > 0) { api.saveState(); api.renderAll(); }
+        return { found: parsed.length, added, skipped, parsed };
+      }
+
+      function drainLiveQueue() {
+        if (!isNative() || !window._kisApi) return;
+        try {
+          const raw = window.KisAndroid.drainPendingNotifications();
+          const list = JSON.parse(raw || '[]');
+          if (list.length > 0) importSmsList(list, true);
+        } catch (e) {}
+      }
+
+      function openProfileModal(forceRequired) {
+        if (document.getElementById('kis-profile-modal')) return;
+        const api = window._kisApi;
+        const st = api ? api.getState() : {};
+        const prof = st.profile || {};
+        const sims = Array.isArray(st.simNumbers) ? st.simNumbers : [];
+
+        const ov = document.createElement('div');
+        ov.id = 'kis-profile-modal';
+        ov.className = 'fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4';
+        ov.innerHTML = `
+          <div class="w-full max-w-md bento-card rounded-3xl p-6 space-y-4 max-h-[92vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h2 class="text-lg font-extrabold text-[var(--fg)]">${prof.fullName ? 'የእኔ መገለጫና ሲም' : 'እንኳን ወደ Kis Tebaki በደህና መጡ'}</h2>
+                <p class="text-xs text-[var(--muted)] mt-0.5">${prof.fullName ? 'መረጃህንና የSIM ቁጥሮችህን እዚህ አስተካክል' : 'ለመጀመር መረጃህን አስገባ (በዚህ ስልክ ላይ ብቻ ይቀመጣል)'}</p>
+              </div>
+              ${!forceRequired ? `<button type="button" id="kis-prof-close" class="p-1.5 rounded-xl text-[var(--muted)] hover:bg-[var(--surface-2)] cursor-pointer">✕</button>` : ''}
+            </div>
+            <form id="kis-profile-form" class="space-y-3">
+              <div>
+                <label class="block text-[11px] font-bold text-[var(--muted)] mb-1">ሙሉ ስም (እስከ አባት ስም) *</label>
+                <input id="kp-name" type="text" required value="${prof.fullName || ''}" placeholder="ለምሳሌ፡ አበበ ከበደ" class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 outline-none focus:border-[var(--brand)]" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-[var(--muted)] mb-1">ዋና ስልክ ቁጥር (SIM 1) *</label>
+                <input id="kp-phone" type="tel" required value="${prof.phone || ''}" placeholder="+251 9..." class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 outline-none focus:border-[var(--brand)]" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-[var(--muted)] mb-1">ሁለተኛ ስልክ ቁጥር (SIM 2 — አማራጭ)</label>
+                <input id="kp-phone2" type="tel" value="${sims[1] || ''}" placeholder="+251 7... (ሁለት ሲም ካለህ)" class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 outline-none focus:border-[var(--brand)]" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-[var(--muted)] mb-1">ኢሜይል *</label>
+                <input id="kp-email" type="email" required value="${prof.email || ''}" placeholder="name@gmail.com" class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 outline-none focus:border-[var(--brand)]" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-[var(--muted)] mb-1">ከተማ / አካባቢ</label>
+                <input id="kp-city" type="text" value="${prof.city || ''}" placeholder="ለምሳሌ፡ አዲስ አበባ፣ ቦሌ" class="w-full text-sm bg-[var(--surface-2)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 outline-none focus:border-[var(--brand)]" />
+              </div>
+              <button type="submit" class="btn-primary w-full font-extrabold text-sm py-3 rounded-2xl cursor-pointer mt-2">
+                ${prof.fullName ? 'አስቀምጥ' : 'መዝግበህ ጀምር →'}
+              </button>
+            </form>
+          </div>
+        `;
+        document.body.appendChild(ov);
+        ov.querySelector('#kis-prof-close')?.addEventListener('click', () => ov.remove());
+        ov.querySelector('#kis-profile-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const fullName = ov.querySelector('#kp-name').value.trim();
+          const phone = ov.querySelector('#kp-phone').value.trim();
+          const phone2 = ov.querySelector('#kp-phone2').value.trim();
+          const email = ov.querySelector('#kp-email').value.trim();
+          const city = ov.querySelector('#kp-city').value.trim();
+          if (!api) return;
+          const cur = api.getState();
+          cur.profile = { fullName, phone, email, city, savedAt: new Date().toISOString() };
+          cur.simNumbers = phone2 ? [phone, phone2] : [phone];
+          api.saveState();
+          ov.remove();
+          api.renderAll();
+          if (isNative() && !window.KisAndroid.hasSmsPermission()) {
+            setTimeout(() => window.KisAndroid.requestSmsPermission(), 250);
+          }
+        });
+      }
+
+      function enhanceSettingsModal() {
+        const sb = document.getElementById('settings-body');
+        if (!sb || document.getElementById('kis-prof-settings-card')) return;
+        const api = window._kisApi;
+        if (!api) return;
+        const st = api.getState();
+        const prof = st.profile || {};
+        const card = document.createElement('div');
+        card.id = 'kis-prof-settings-card';
+        card.className = 'bg-[var(--surface-2)] rounded-2xl p-3.5 flex items-center justify-between gap-2 mb-2';
+        card.innerHTML = `
+          <div class="min-w-0">
+            <div class="text-xs font-extrabold truncate">${prof.fullName || 'መገለጫ አስገባ'}</div>
+            <div class="text-[11px] text-[var(--muted)] truncate">${(st.simNumbers || []).join(' · ') || 'ስልክ ቁጥር አልገባም'}</div>
+          </div>
+          <button type="button" id="kis-edit-prof-btn" class="text-xs font-extrabold text-[var(--brand)] shrink-0 cursor-pointer">አስተካክል</button>
+        `;
+        sb.prepend(card);
+        card.querySelector('#kis-edit-prof-btn').addEventListener('click', () => openProfileModal(false));
+      }
+
+      let lastScanResult = null;
 
       function injectPanel() {
         if (!isNative()) return;
@@ -1689,38 +1891,44 @@
         if (!smsView || smsView.classList.contains('hidden')) return;
         if (document.getElementById('kis-native-panel')) return;
 
+        const api = window._kisApi;
+        const st = api ? api.getState() : {};
         const hasSms = window.KisAndroid.hasSmsPermission();
-        const hasNotif = window.KisAndroid.hasNotificationAccess();
         const selected = getSelected();
+        const detected = getDetectedBankList();
+        const sims = Array.isArray(st.simNumbers) ? st.simNumbers : [];
 
         const panel = document.createElement('section');
         panel.id = 'kis-native-panel';
         panel.className = 'hero-card rounded-3xl p-5 space-y-4';
         panel.innerHTML = `
           <div class="flex items-center justify-between flex-wrap gap-2">
-            <div class="text-sm font-extrabold text-cyan-300">⚡ Android Auto-Connect (100% Offline)</div>
-            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${hasSms && hasNotif ? 'bg-emerald-500/20 text-emerald-300' : 'bg-amber-500/20 text-amber-300'}">
-              ${hasSms && hasNotif ? '✓ ንቁ ነው' : 'ፈቃድ ያስፈልጋል'}
+            <div class="text-sm font-extrabold text-cyan-300">⚡ Android Auto-SMS (v9)</div>
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${hasSms ? 'bg-emerald-500/20 text-emerald-300' : 'bg-amber-500/20 text-amber-300'}">
+              ${hasSms ? '✓ አውቶማቲክ ንቁ ነው' : 'ፈቃድ ያስፈልጋል'}
             </span>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            <button type="button" id="kis-btn-sms" class="btn-primary text-xs font-extrabold py-3 px-4 rounded-2xl cursor-pointer">
-              ${hasSms ? '✓ 1. SMS ኢንቦክስ ቃኝ (Scan)' : '1. የSMS ፈቃድ ስጥ (READ_SMS)'}
-            </button>
-            <button type="button" id="kis-btn-notif" class="bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold py-3 px-4 rounded-2xl cursor-pointer">
-              ${hasNotif ? '✓ 2. የቀጥታ ክትትል ንቁ ነው' : '2. የNotification ፈቃድ ክፈት'}
-            </button>
-          </div>
+          ${sims.length > 0 ? `<div class="text-[11px] text-sky-100/80">📱 የSIM ቁጥር፡ <strong>${sims.join(' / ')}</strong></div>` : ''}
+          <button type="button" id="kis-btn-sms" class="btn-primary w-full text-xs font-extrabold py-3 px-4 rounded-2xl cursor-pointer">
+            ${hasSms ? '✓ ሁሉንም SMS ቃኝና ባንኮቼን አግኝ' : 'የSMS ፈቃድ ስጥ (READ_SMS)'}
+          </button>
+
           <div class="space-y-2">
-            <div class="text-[11px] text-sky-100/80 font-semibold">የምትከታተላቸውን ባንኮች ምረጥ (ባዶ ከተውከው ሁሉንም ያነባል)፦</div>
-            <div class="flex flex-wrap gap-1.5" id="kis-bank-chips">
-              ${KNOWN_BANKS.map(b => {
+            <div class="text-[11px] text-sky-100/80 font-semibold">
+              ${detected.length ? 'ስልክህ ላይ የተገኙ ባንኮች (የምትከታተላቸውን ምረጥ)፦' : 'ስልክህ ላይ ያሉ ባንኮች SMS ስትቃኝ እዚህ በራሳቸው ይመጣሉ (ወይም ከታች ጨምር)፦'}
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${detected.map(b => {
                 const on = selected.includes(b.id);
                 return `<button type="button" data-kbank="${b.id}" class="text-[11px] font-bold px-3 py-1 rounded-full cursor-pointer border ${on ? 'bg-cyan-400 text-[#07111f] border-cyan-300' : 'bg-white/10 text-white border-white/20'}">${on ? '✓ ' : '+ '}${b.label}</button>`;
               }).join('')}
             </div>
+            <form id="kis-add-bank-form" class="flex gap-2 pt-1">
+              <input id="kis-add-bank-inp" type="text" placeholder="ባንክ ስም ጨምር (ለምሳሌ Abyssinia)" class="flex-1 text-xs bg-white/10 border border-white/20 text-white placeholder:text-sky-100/50 rounded-xl px-3 py-2 outline-none" />
+              <button type="submit" class="text-xs font-extrabold px-3.5 py-2 rounded-xl bg-white/20 hover:bg-white/30 text-white cursor-pointer">+ ጨምር</button>
+            </form>
           </div>
-          <div id="kis-native-status" class="text-xs text-cyan-200"></div>
+          <div id="kis-native-status" class="text-xs font-bold text-cyan-200">${lastScanResult || ''}</div>
         `;
         smsView.prepend(panel);
 
@@ -1735,40 +1943,48 @@
           });
         });
 
+        panel.querySelector('#kis-add-bank-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = panel.querySelector('#kis-add-bank-inp').value.trim();
+          if (!name) return;
+          const id = name.toLowerCase().replace(/[^a-z0-9]/g, '');
+          if (!id) return;
+          recordDetectedBank(id, name);
+          const cur = getSelected();
+          if (!cur.includes(id)) { cur.push(id); setSelected(cur); }
+          panel.remove();
+          injectPanel();
+        });
+
         panel.querySelector('#kis-btn-sms').addEventListener('click', () => {
           if (!window.KisAndroid.hasSmsPermission()) {
             window.KisAndroid.requestSmsPermission();
             return;
           }
-          const raw = window.KisAndroid.scanSmsInbox(150);
+          const raw = window.KisAndroid.scanSmsInbox(300);
           const list = JSON.parse(raw || '[]');
-          const st = panel.querySelector('#kis-native-status');
-          if (!list.length) {
-            st.textContent = 'ምንም አዲስ የባንክ SMS አልተገኘም።';
-            return;
+          const res = importSmsList(list, true);
+          if (res.added > 0) {
+            lastScanResult = `✓ ${res.added} አዲስ የባንክ ግብይቶች በራሳቸው ተመዝግበዋል!`;
+          } else if (res.found === 0 && list.length > 0) {
+            lastScanResult = `ℹ ${list.length} መልዕክቶች ተቃኝተዋል፤ አዲስ መጠን ያለው የባንክ ግብይት አልተገኘም።`;
+          } else if (list.length === 0) {
+            lastScanResult = 'ℹ ምንም የባንክ SMS አልተገኘም።';
+          } else {
+            lastScanResult = '✓ ሁሉም የተገኙ የባንክ ግብይቶች ቀድሞ ተመዝግበዋል!';
           }
-          // Put newest message in parser box and show count
-          st.textContent = `✓ ${list.length} የባንክ/ሞባይል SMS ተገኝተዋል! የመጨረሻው ከታች ገብቷል።`;
-          const ta = document.getElementById('sms-textarea');
-          if (ta) {
-            ta.value = list[0].body;
-            ta.dispatchEvent(new Event('input', { bubbles: true }));
-            document.getElementById('parse-sms-btn')?.click();
-          }
-        });
-
-        panel.querySelector('#kis-btn-notif').addEventListener('click', () => {
-          window.KisAndroid.openNotificationAccessSettings();
+          panel.remove();
+          injectPanel();
         });
       }
 
-      window.onKisPermissionResult = function (granted) {
+      window.onKisPermissionResult = function () {
         const old = document.getElementById('kis-native-panel');
         if (old) old.remove();
         injectPanel();
       };
       window.onKisResume = function () {
-        if (!isNative()) return;
+        drainLiveQueue();
         const old = document.getElementById('kis-native-panel');
         if (old) old.remove();
         injectPanel();
@@ -1776,21 +1992,27 @@
       window.onKisLiveAlert = function (jsonStr) {
         try {
           const item = JSON.parse(jsonStr);
-          const ta = document.getElementById('sms-textarea');
-          if (ta) {
-            ta.value = item.body || '';
-            ta.dispatchEvent(new Event('input', { bubbles: true }));
-          }
+          importSmsList([item], true);
+          lastScanResult = `✓ አዲስ SMS በራሱ ተመዝግቧል (${item.sender || 'Bank'})!`;
+          const st = document.getElementById('kis-native-status');
+          if (st) st.textContent = lastScanResult;
         } catch (e) {}
       };
 
-      const obs = new MutationObserver(() => injectPanel());
+      const obs = new MutationObserver(() => {
+        injectPanel();
+        enhanceSettingsModal();
+      });
       window.addEventListener('DOMContentLoaded', () => {
         obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+        drainLiveQueue();
         injectPanel();
+        const api = window._kisApi;
+        if (api && !api.getState().profile) {
+          openProfileModal(true);
+        }
       });
     })();
   </script>
-
 </body>
 </html>

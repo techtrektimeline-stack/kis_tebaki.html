@@ -25,6 +25,17 @@
             </intent-filter>
         </activity>
 
+        <!-- Works on ALL Android phones including Android Go Edition -->
+        <receiver
+            android:name=".SmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Optional: for Crypto & Banking App push notifications -->
         <service
             android:name=".BankNotificationListener"
             android:label="Kis Tebaki Bank Alert Reader"

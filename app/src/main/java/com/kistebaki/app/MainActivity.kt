@@ -141,7 +141,7 @@ class MainActivity : AppCompatActivity() {
         fun scanSmsInbox(limit: Int): String {
             if (!hasSmsPermission()) return "[]"
             val results = JSONArray()
-            val moneyRegex = Regex("(etb|birr|usd|eur|gbp|sar|aed|qar|kwd|kes|usdt|btc|\\$|debited|credited|transferred|received|paid|purchase|balance|withdrawn|deposit)", RegexOption.IGNORE_CASE)
+            val moneyRegex = Regex("(etb|birr|\\bbr\\b|ብር|usd|eur|gbp|sar|aed|qar|kwd|kes|usdt|btc|\\$|debited|credited|transferred|received|paid|purchase|balance|withdrawn|deposit|ተቀብለዋል|ተከፍሏል|ገቢ|ወጪ)", RegexOption.IGNORE_CASE)
             val otpRegex = Regex("\\b(otp|verification code|verify|security code|one[- ]?time password)\\b", RegexOption.IGNORE_CASE)
 
             val prefs = ctx.getSharedPreferences("kis_tebaki_prefs", Context.MODE_PRIVATE)
