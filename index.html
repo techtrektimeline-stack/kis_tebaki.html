@@ -2,7 +2,7 @@
 <html lang="am" dir="ltr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>ኪስ ጠባቂ — Kis Tebaki</title>
   <meta name="theme-color" content="#0b1a2f" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -110,6 +110,33 @@
     @keyframes slideUp {
       from { opacity: 0; transform: translateY(16px); }
       to { opacity: 1; transform: translateY(0); }
+    }
+
+    html, body {
+      max-width: 100vw;
+      overflow-x: hidden;
+      overscroll-behavior-x: none;
+    }
+    .bento-card, .hero-card, main, section {
+      max-width: 100%;
+      min-width: 0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    #view-overview, #view-history, #view-sms, #view-budgets {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+    #mobile-bottom-nav {
+      max-width: 100vw;
+      padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+    }
+    header {
+      max-width: 100vw;
+      overflow-x: hidden;
+    }
+    select, input, textarea, button {
+      max-width: 100%;
     }
   </style>
 </head>
@@ -769,6 +796,15 @@
         const text = (rawText || '').trim();
         if (!text) return null;
         const lower = text.toLowerCase();
+
+        // BLOCK promos, lotteries, holiday greetings, OTPs, loan ads, telecom bundles
+        const SPAM_RE = /(lottery|ሎተሪ|ብሔራዊ\s*ሎተሪ|jackpot|prize|winner|ሽልማት|አሸናፊ|እንኳን\s*አደረ|መልካም\s*በዓል|holiday\s*greeting|congratulation|promo(?:tion)?|special\s*offer|discount|cashback\s*offer|package|bundle|ጥቅል|ኢንተርኔት\s*ጥቅል|subscribe|unsubscribe|opt[-\s]?out|otp|one[-\s]?time\s*password|verification\s*code|auth\s*code|security\s*code|do\s*not\s*share|never\s*share|አያጋሩ|ማረጋገጫ\s*ኮድ|register\s*now|apply\s*now|download\s*app|play\s*now|win\s*up\s*to|up\s*to\s*[0-9]|ሚሊዮን\s*(?:ብር|ሎተሪ|ሽልማት)|loan\s*offer|የብድር\s*አገልግሎት|advert)/i;
+        if (SPAM_RE.test(text)) return null;
+
+        // REQUIRE a real financial movement verb (debit/credit/transfer) OR explicit balance+ref
+        const REAL_TX_RE = /(credited|debited|transferred|withdrawn|withdrawal|deposited|deposit\s+of|received\s+(?:etb|br|birr|usd|eur|gbp|sar|aed|usdt|[0-9])|paid\s+(?:etb|br|birr|usd|eur|gbp|sar|aed|to\s+|[0-9])|sent\s+(?:etb|br|birr|usd|to\s+|[0-9])|spent|charged|purchase(?:d)?\s+(?:of|at|for)|payment\s+(?:of|to|from|received|completed)|pos\s+purchase|atm\s+withdrawal|refund(?:ed)?|ተከፍሏል|ተቀብለዋል|ተልኳል|ተቀንሷል|ገቢ\s*ሆኗል|ወጪ\s*ሆኗል|ወጥቷል|ተዛውሯል|إيداع|تحويل\s*وارد|استلمت|تم\s*إيداع|سحب|خصم|شراء|مدفوعات|umepokea|umetuma)/i;
+        const HAS_BAL_AND_REF = /(?:current|available|new|ending|spot)\s+balance|ቀሪ\s*ሂሳብ/i.test(text) && /(?:ref(?:erence)?|transaction\s*(?:number|id|no)|receipt\s*no|ft[0-9a-z]{6,}|txid)/i.test(text);
+        if (!REAL_TX_RE.test(text) && !HAS_BAL_AND_REF) return null;
 
         // Detect exact provider dynamically (zero hardcoded unused banks!)
         const PROVIDERS = [
@@ -1591,15 +1627,7 @@
       function switchTab(tab) {
         activeTab = tab;
         ['overview', 'history', 'sms', 'budgets'].forEach(id => { const el = document.getElementById(`view-${id}`); if (el) el.classList.toggle('hidden', id !== tab); });
-        window._kisApi = {
-        parseBankSms,
-        ensureWallet,
-        addTransaction,
-        renderAll,
-        getState: () => state,
-        saveState: () => saveState()
-      };
-      renderAll();
+        renderAll();
       }
       function renderAll() {
         renderChrome();
@@ -1660,6 +1688,14 @@
       document.getElementById('toast-undo').addEventListener('click', () => { if (!lastDeleted) return; state.transactions.splice(lastDeleted.idx, 0, lastDeleted.tx); lastDeleted = null; saveState(); renderAll(); document.getElementById('toast').classList.add('hidden'); });
       document.addEventListener('keydown', e => { if (e.key === 'Escape') { ['add-modal','cat-modal','accounts-modal','settings-modal','pro-modal'].forEach(closeModal); } });
 
+      window._kisApi = {
+        parseBankSms,
+        ensureWallet,
+        addTransaction,
+        renderAll,
+        getState: () => state,
+        saveState: () => saveState()
+      };
       renderAll();
     })();
   </script>
@@ -1748,15 +1784,23 @@
         const parsed = [];
         let added = 0, skipped = 0;
 
+        const selectedBanks = getSelected();
         rawList.forEach(item => {
           const rawCombined = ((item.sender ? item.sender + ': ' : '') + (item.body || '')).trim();
-          PROVIDER_PATTERNS.forEach(pp => {
-            if (pp.re.test(rawCombined)) recordDetectedBank(pp.id, pp.label);
-          });
-
           const p = api.parseBankSms(rawCombined) || api.parseBankSms(item.body || '');
           if (!p || !p.amount || p.amount <= 0) { skipped++; return; }
-          if (p.walletId && p.walletId !== 'detected_bank') recordDetectedBank(p.walletId, p.walletLabel);
+
+          // ONLY record a bank if it produced a REAL financial transaction (never lottery/promo/greetings!)
+          if (p.walletId && p.walletId !== 'detected_bank') {
+            recordDetectedBank(p.walletId, p.walletLabel);
+          }
+
+          // STRICT ALLOWLIST: ONLY import banks the user explicitly selected/permitted!
+          if (selectedBanks.length === 0 || !selectedBanks.includes(p.walletId)) {
+            skipped++;
+            return;
+          }
+
           if (item.dateMs) {
             const dt = dateTimeFromMs(item.dateMs);
             if (!p.date) p.date = dt.iso;
@@ -1903,7 +1947,7 @@
         panel.className = 'hero-card rounded-3xl p-5 space-y-4';
         panel.innerHTML = `
           <div class="flex items-center justify-between flex-wrap gap-2">
-            <div class="text-sm font-extrabold text-cyan-300">⚡ Android Auto-SMS (v9)</div>
+            <div class="text-sm font-extrabold text-cyan-300">⚡ Android Auto-SMS (v11)</div>
             <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${hasSms ? 'bg-emerald-500/20 text-emerald-300' : 'bg-amber-500/20 text-amber-300'}">
               ${hasSms ? '✓ አውቶማቲክ ንቁ ነው' : 'ፈቃድ ያስፈልጋል'}
             </span>
@@ -1915,7 +1959,7 @@
 
           <div class="space-y-2">
             <div class="text-[11px] text-sky-100/80 font-semibold">
-              ${detected.length ? 'ስልክህ ላይ የተገኙ ባንኮች (የምትከታተላቸውን ምረጥ)፦' : 'ስልክህ ላይ ያሉ ባንኮች SMS ስትቃኝ እዚህ በራሳቸው ይመጣሉ (ወይም ከታች ጨምር)፦'}
+              ${detected.length ? 'ስልክህ ላይ የተገኙ ባንኮች (የምትከታተላቸውን ምረጥ)፦' : 'የምትፈቅዳቸውን ባንኮች ብቻ እዚህ ጨምርና ምረጥ (✓) — ከመረጥካቸው ውጪ ምንም አይገባም፦'}
             </div>
             <div class="flex flex-wrap gap-1.5">
               ${detected.map(b => {
@@ -1928,7 +1972,8 @@
               <button type="submit" class="text-xs font-extrabold px-3.5 py-2 rounded-xl bg-white/20 hover:bg-white/30 text-white cursor-pointer">+ ጨምር</button>
             </form>
           </div>
-          <div id="kis-native-status" class="text-xs font-bold text-cyan-200">${lastScanResult || ''}</div>
+          <div id="kis-native-status" class="text-xs font-bold text-cyan-200 break-words">${lastScanResult || ''}</div>
+          ${detected.length ? `<button type="button" id="kis-reset-banks" class="text-[11px] font-bold text-red-300/90 hover:text-red-200 underline cursor-pointer">↺ የተገኙ ባንኮች ዝርዝር አጽዳ</button>` : ''}
         `;
         smsView.prepend(panel);
 
@@ -1956,18 +2001,33 @@
           injectPanel();
         });
 
+        panel.querySelector('#kis-reset-banks')?.addEventListener('click', () => {
+          saveDetectedBanks([]);
+          setSelected([]);
+          lastScanResult = '✓ የባንክ ዝርዝር ጸድቷል። አሁን እንደገና ቃኝ።';
+          panel.remove();
+          injectPanel();
+        });
+
         panel.querySelector('#kis-btn-sms').addEventListener('click', () => {
           if (!window.KisAndroid.hasSmsPermission()) {
             window.KisAndroid.requestSmsPermission();
+            return;
+          }
+          const selNow = getSelected();
+          if (selNow.length === 0) {
+            lastScanResult = '⚠ መጀመሪያ የምትፈቅዳቸውን ባንኮች ከታች ጨምርና ምረጥ (✓)!';
+            panel.remove();
+            injectPanel();
             return;
           }
           const raw = window.KisAndroid.scanSmsInbox(300);
           const list = JSON.parse(raw || '[]');
           const res = importSmsList(list, true);
           if (res.added > 0) {
-            lastScanResult = `✓ ${res.added} አዲስ የባንክ ግብይቶች በራሳቸው ተመዝግበዋል!`;
+            lastScanResult = `✓ ${res.added} እውነተኛ የባንክ ግብይቶች ተመዝግበዋል (${res.skipped} ማስታወቂያ/ያልተመረጡ ተዘለዋል)!`;
           } else if (res.found === 0 && list.length > 0) {
-            lastScanResult = `ℹ ${list.length} መልዕክቶች ተቃኝተዋል፤ አዲስ መጠን ያለው የባንክ ግብይት አልተገኘም።`;
+            lastScanResult = `ℹ ${list.length} መልዕክቶች ተቃኝተዋል (${res.skipped} ማስታወቂያ/ሎተሪ/ያልተመረጡ ተዘለዋል)።`;
           } else if (list.length === 0) {
             lastScanResult = 'ℹ ምንም የባንክ SMS አልተገኘም።';
           } else {
@@ -2003,7 +2063,8 @@
         injectPanel();
         enhanceSettingsModal();
       });
-      window.addEventListener('DOMContentLoaded', () => {
+      function bootKisBridge() {
+        if (!document.body) return;
         obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
         drainLiveQueue();
         injectPanel();
@@ -2011,7 +2072,12 @@
         if (api && !api.getState().profile) {
           openProfileModal(true);
         }
-      });
+      }
+      if (document.readyState === 'loading') {
+        window.addEventListener('DOMContentLoaded', bootKisBridge);
+      } else {
+        bootKisBridge();
+      }
     })();
   </script>
 </body>
